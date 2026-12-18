@@ -198,3 +198,6 @@ dialog#lightbox::backdrop{background:transparent}
   html.js [data-reveal-line]{opacity:1;transform:none;transition:none}
   .ribbon-track{animation:none}
 }
+
+/* corrige transbordo horizontal do carrossel */
+#galeria{overflow-x:clip}

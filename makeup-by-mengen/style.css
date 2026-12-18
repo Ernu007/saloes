@@ -225,3 +225,6 @@ dialog#lightbox::backdrop{background:transparent}
 .pw-close{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;padding:13px 18px;border-radius:4px;cursor:pointer}
 @media (max-width:1000px){.pw-wall{column-count:3}}
 @media (max-width:640px){.pw-wall{column-count:2;column-gap:10px}.pw-item{margin-bottom:10px}}
+
+/* corrige transbordo horizontal do carrossel */
+#galeria{overflow-x:clip}
