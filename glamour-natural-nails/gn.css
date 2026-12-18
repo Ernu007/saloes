@@ -32,7 +32,7 @@ html.js .hero h1>*{opacity:0;transform:translateY(40px);animation:up .8s cubic-b
 .tape{background:var(--a);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:30px -10px;padding:14px 0}
 .tape div{display:flex;gap:48px;width:max-content;animation:mq 30s linear infinite;font:800 22px 'Bricolage Grotesque'}
 .tape span:after{content:"✦";margin-left:48px;opacity:.6}@keyframes mq{to{transform:translateX(-50%)}}
-.senha{padding:100px 5vw;display:grid;grid-template-columns:1.2fr .8fr;gap:56px}.s-head{grid-column:1/-1;max-width:760px}.s-head p:last-child{color:var(--m);margin-top:16px;font-size:19px}
+.senha{padding:100px 5vw;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px}.steps,.st{min-width:0}.s-head{grid-column:1/-1;max-width:760px}.s-head p:last-child{color:var(--m);margin-top:16px;font-size:19px}
 .steps{list-style:none;display:grid;gap:34px}.st h3{font-size:26px;display:flex;align-items:center;gap:12px;margin-bottom:16px}
 .st h3 b{background:var(--i);color:var(--p);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:16px}
 .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
