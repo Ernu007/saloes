@@ -200,4 +200,4 @@ dialog#lightbox::backdrop{background:transparent}
 }
 
 /* corrige transbordo horizontal do carrossel */
-#galeria{overflow-x:clip}
+html,.am-gallery{overflow-x:clip}
