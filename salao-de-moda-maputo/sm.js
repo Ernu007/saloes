@@ -10,7 +10,7 @@ const mirrors=[...document.querySelectorAll('.mirror')];const doPlace=()=>mirror
 const mir=document.getElementById('mir'),mimg=document.getElementById('mimg'),bulbs=[...mir.querySelectorAll('.bulbs i')];
 const cards=[...document.querySelectorAll('.cd')];let cur=null;
 function show(cd){if(cur===cd)return;cur=cd;cards.forEach(x=>x.classList.toggle('act',x===cd));
- mimg.style.opacity=0;setTimeout(()=>{mimg.src=cd.dataset.s;mimg.alt=cd.dataset.n;mimg.style.opacity=1},200);
+ mimg.src=cd.dataset.s;mimg.alt=cd.dataset.n;mimg.classList.remove('sw');void mimg.offsetWidth;mimg.classList.add('sw');
  mir.classList.remove('flash');void mir.offsetWidth;mir.classList.add('flash');
  document.getElementById('mname').textContent=cd.dataset.n;document.getElementById('mdate').textContent='Feito a '+cd.dataset.d;
  document.getElementById('mwa').href='https://wa.me/258'+ph+'?text='+encodeURIComponent('Olá Salão de Moda Maputo! Quero este look: '+cd.dataset.n+' (a vossa foto de '+cd.dataset.d+'). Quanto fica e quando posso ir?');

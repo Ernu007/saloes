@@ -29,7 +29,7 @@ html.js .hero h1>*{opacity:0;transform:translateY(40px);animation:up .8s cubic-b
 .hero-ph img:nth-child(1){transform:rotate(-3deg)}.hero-ph img:nth-child(2){transform:translateY(-40px)}.hero-ph img:nth-child(3){transform:rotate(3deg)}
 .hero-ph:hover img{transform:none}
 .stamp{position:absolute;left:12px;top:-14px;background:var(--a);color:#fff;font-weight:700;font-size:13px;padding:8px 14px;border-radius:var(--r);transform:rotate(-4deg)}
-.tape{background:var(--a);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:30px -10px;padding:14px 0}
+.tape{background:var(--a);color:#fff;overflow:hidden;transform:rotate(-1.2deg);margin:30px 0;padding:14px 0}
 .tape div{display:flex;gap:48px;width:max-content;animation:mq 30s linear infinite;font:800 22px 'Bricolage Grotesque'}
 .tape span:after{content:"✦";margin-left:48px;opacity:.6}@keyframes mq{to{transform:translateX(-50%)}}
 .senha{padding:100px 5vw;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px}.steps,.st{min-width:0}.s-head{grid-column:1/-1;max-width:760px}.s-head p:last-child{color:var(--m);margin-top:16px;font-size:19px}
