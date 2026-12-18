@@ -1,0 +1,43 @@
+:root{--p:#f6f0e4;--i:#17120c;--a:#8a6418;--a2:#d9b65a;--m:#6d6252;--l:#ded3bf}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--p);color:var(--i);font:400 17px/1.6 'Space Grotesk',sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.02;letter-spacing:-.01em}em{font-style:italic;color:var(--a);font-weight:400}
+h2{font-size:clamp(36px,5vw,62px)}.tag{font:500 13px 'IBM Plex Mono';text-transform:uppercase;letter-spacing:.12em;color:var(--a);margin-bottom:16px}
+.sub{color:var(--m);font-size:18px;margin:16px 0 30px;max-width:560px}
+.bt{display:inline-block;background:var(--i);color:var(--p);text-decoration:none;font-weight:700;padding:12px 20px;border-radius:3px;border:0;cursor:pointer;font-size:15px}
+.bt:hover{background:var(--a)}.bt.big{padding:17px 28px;font-size:17px}
+.bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 5vw;background:var(--p);border-bottom:2px solid var(--i)}
+.br{font:600 26px 'Fraunces';text-decoration:none}.br em{color:var(--a)}.bar-m{font:400 13px 'IBM Plex Mono';color:var(--m)}
+.hi{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:center;padding:70px 5vw 90px}
+.hi h1{font-size:clamp(44px,6.2vw,92px)}.px{display:inline-flex;align-items:flex-start;background:var(--i);color:var(--a2);padding:0 .15em;border-radius:6px;transform:rotate(-2deg)}
+.px small{font:500 .28em 'IBM Plex Mono';margin:.4em 0 0 .2em}.hi-t>p:not(.tag){font-size:19px;color:var(--m);margin:26px 0 30px;max-width:560px}
+.hi-f{position:relative}.hi-f img{border-radius:3px;aspect-ratio:3/4;object-fit:cover;width:100%;border:10px solid #fff;box-shadow:0 30px 60px -30px #17120c88;transform:rotate(2deg)}
+.hi-f figcaption{position:absolute;left:-14px;bottom:30px;background:var(--a2);font:500 13px 'IBM Plex Mono';padding:8px 12px;transform:rotate(-3deg)}
+.tl{display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;padding:90px 5vw;background:#efe6d4;border-top:2px solid var(--i);border-bottom:2px solid var(--i)}
+.menu h3{font-size:26px;margin:30px 0 8px}.menu ul{list-style:none}
+.menu li{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed #c8b99c}
+.it{font-weight:500}.dots{border-bottom:2px dotted #b9a888;height:1px;align-self:end;margin-bottom:8px}.menu b{font:600 16px 'IBM Plex Mono'}
+.q{display:inline-flex;align-items:center;border:2px solid var(--i);border-radius:3px}.q button{width:34px;height:34px;border:0;background:none;font:700 18px 'Space Grotesk';cursor:pointer}
+.q button:hover{background:var(--a2)}.q output{width:28px;text-align:center;font:600 15px 'IBM Plex Mono'}.menu li.has{background:#fff8e6}
+.rc-w{position:sticky;top:90px;align-self:start}.printer{height:26px;background:var(--i);border-radius:6px 6px 2px 2px;position:relative;z-index:2;box-shadow:0 6px 0 #000}
+.rc{background:#fffdf7;margin:0 14px;padding:26px 22px 30px;font-family:'IBM Plex Mono',monospace;font-size:14px;box-shadow:0 20px 40px -20px #17120c55;
+ -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 10px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/20px 10px repeat-x;
+ mask:linear-gradient(#000,#000) top/100% calc(100% - 10px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/20px 10px repeat-x}
+.rc-h{font:600 26px 'Fraunces';text-align:center;letter-spacing:.1em}.rc-s,.rc-d{text-align:center;color:var(--m);font-size:12px}.rc-d{margin:8px 0 14px;border-bottom:1px dashed #aaa;padding-bottom:12px}
+#lines{list-style:none;min-height:60px}#lines li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;animation:type .45s steps(12)}
+#lines li.empty{color:var(--m);justify-content:center;text-align:center;animation:none}@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.rc-t{display:flex;justify-content:space-between;border-top:2px solid var(--i);border-bottom:2px solid var(--i);margin:14px 0;padding:10px 0;font-size:18px}
+.rc-t b{font-size:22px}.rc-t b.bump{animation:bump .4s}@keyframes bump{50%{transform:scale(1.15);color:var(--a)}}
+.rc-n{font-size:11px;color:var(--m);margin-bottom:16px}.rc .bt{width:100%;text-align:center;font-family:'Space Grotesk'}
+.clr{display:block;margin:12px auto 0;background:none;border:0;color:var(--m);text-decoration:underline;cursor:pointer;font:400 13px 'IBM Plex Mono'}
+.sty{display:grid;grid-template-columns:.8fr 1.2fr;gap:5vw;align-items:center;padding:100px 5vw}.sty figure img{aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 3px 3px;width:100%}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.gal img{aspect-ratio:3/4;object-fit:cover;border-radius:3px;transition:transform .4s}.gal img:hover{transform:translateY(-6px) rotate(-2deg)}
+.fq{max-width:860px;margin:0 auto;padding:20px 5vw 100px}.fq h2{margin-bottom:24px}.fq details{border-bottom:2px solid var(--i);padding:18px 0}
+.fq summary{font:600 22px 'Fraunces';cursor:pointer}.fq p{color:var(--m);margin-top:8px}
+.ed{background:var(--i);color:var(--p);text-align:center;padding:100px 5vw}.ed p{font:italic 400 clamp(40px,7vw,96px)/1.05 'Fraunces';color:var(--a2);margin-bottom:34px}.ed .bt{background:var(--a2);color:var(--i)}
+.ft{background:#0e0b07;color:#eadfca;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft-brand{font:600 28px 'Fraunces';color:var(--a2)}.ft h4{font:500 12px 'IBM Plex Mono';letter-spacing:.18em;text-transform:uppercase;color:var(--a2);margin-bottom:12px}
+.ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
+@media (max-width:900px){.hi,.tl,.sty{grid-template-columns:1fr}.rc-w{position:static}.bar-m{display:none}.gal{grid-template-columns:repeat(3,1fr)}.ft-grid{grid-template-columns:1fr}
+.menu li{grid-template-columns:1fr auto auto}.dots{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
