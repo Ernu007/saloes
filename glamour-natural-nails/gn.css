@@ -68,7 +68,7 @@ html.js .wl{opacity:0;transform:translateY(30px);transition:opacity .7s,transfor
 .ft-brand{font:800 26px 'Bricolage Grotesque'}.ft h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--a2);margin-bottom:12px}
 .ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.55}
 .fab{position:fixed;right:18px;bottom:18px;z-index:30;background:#1ea75a;color:#fff;font-weight:800;text-decoration:none;padding:14px 20px;border-radius:var(--r);box-shadow:0 10px 30px -10px #0008}
-dialog{border:0;border-radius:8px;padding:16px;max-width:min(560px,92vw);background:var(--p)}dialog::backdrop{background:#1d1113cc}
+dialog{margin:auto;border:0;border-radius:8px;padding:16px;max-width:min(560px,92vw);background:var(--p)}dialog::backdrop{background:#1d1113cc}
 dialog img{max-height:72vh;width:auto;margin:0 auto;border-radius:4px}dialog p{margin:10px 0;font-weight:700;text-align:center}dialog div{display:flex;gap:10px;justify-content:center}
 @media (max-width:900px){.hero,.senha,.srv{grid-template-columns:1fr}.hero-ph{gap:10px}.machine{position:static}.how-g,.ft-grid{grid-template-columns:1fr}.srv-r li{grid-template-columns:1fr}.live span{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.js .hero h1>*,html.js .wl{opacity:1;transform:none}.ticket{transform:none}}

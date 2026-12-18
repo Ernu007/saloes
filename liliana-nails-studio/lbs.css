@@ -11,7 +11,7 @@ h1,h2,h3{font-family:'Syne',sans-serif;font-weight:800;line-height:1;letter-spac
 .mybd b{background:#fff;color:var(--pk2);border-radius:20px;min-width:26px;padding:1px 7px}.mybd.pop{animation:pop .4s}@keyframes pop{50%{transform:scale(1.12)}}
 .hh{position:relative;min-height:92vh;display:grid;place-items:center;text-align:center;padding:60px 4vw;overflow:hidden}
 .hh-c{position:relative;z-index:2;max-width:760px;background:#fffdf9d9;padding:30px;border-radius:12px}
-.hh h1{font-size:clamp(42px,6.4vw,92px)}.hh h1 span{display:block;color:var(--pk2)}.hh h1 u{text-decoration-color:var(--g);text-decoration-thickness:6px;text-underline-offset:8px}
+.hh h1{font-size:clamp(36px,4.6vw,68px)}.hh h1 span{display:block;color:var(--pk2)}.hh h1 u{text-decoration-color:var(--g);text-decoration-thickness:6px;text-underline-offset:8px}
 .hh-c>p:not(.pill){font-size:19px;color:var(--m);margin:24px auto 30px;max-width:560px}
 .float img{position:absolute;width:clamp(110px,14vw,210px);aspect-ratio:3/4;object-fit:cover;border-radius:14px;box-shadow:0 24px 50px -20px #231a1255;animation:bob 6s ease-in-out infinite}
 .float img:nth-child(1){left:3%;top:10%;transform:rotate(-8deg)}.float img:nth-child(2){right:4%;top:8%;animation-delay:-1.5s;transform:rotate(6deg)}
@@ -38,7 +38,7 @@ html.js .pin{opacity:0;transform:translateY(24px) scale(.98);transition:opacity 
 .ft{background:var(--i);color:#f3e9de;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
 .ft-brand{font:800 24px 'Syne';color:var(--pk)}.ft h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
 .ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
-dialog{border:0;border-radius:16px;padding:24px;width:min(620px,94vw);max-height:88vh;background:#fff}dialog::backdrop{background:#231a12bb;backdrop-filter:blur(3px)}
+dialog{margin:auto;border:0;border-radius:16px;padding:24px;width:min(620px,94vw);max-height:88vh;background:#fff}dialog::backdrop{background:#231a12bb;backdrop-filter:blur(3px)}
 .dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.dh button{background:#f3ebe3;border:0;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:16px}
 .dg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.dg figure{position:relative}.dg img{aspect-ratio:3/4;object-fit:cover;border-radius:10px;width:100%}
 .dg button{position:absolute;top:6px;right:6px;background:#fff;border:0;border-radius:50%;width:28px;height:28px;cursor:pointer}
