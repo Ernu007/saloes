@@ -1,0 +1,68 @@
+{
+  "business": "Minwala RV",
+  "category": "Nail Salon / Nail's Spa",
+  "address": "Av. Guerra Popular, esquina com Av. Eduardo Mondlane, Nr. 1160, Maputo",
+  "phone_whatsapp": "+258 84 741 4473",
+  "instagram": "@minwala_rv (759 seguidores, 129 publicações)",
+  "tagline_real": "Das nossas mãos para as suas, com todo o glamour",
+  "source_primary": "https://www.beautynailhairsalons.com/MZ/Maputo/106821948411892/Minwala-rv",
+  "source_instagram": "https://www.instagram.com/minwala_rv",
+  "verified_own_website": "Nao. O campo 'Website' do directorio aponta para o proprio Instagram, nao para um dominio proprio. Confirmado por extracao directa do href antes de assumir.",
+  "prices_found": "Nenhum preco publicado foi encontrado no directorio nem no Instagram. Todos os servicos aparecem como 'sob consulta' no site, por honestidade.",
+  "hours_found": "Nenhum horario publicado foi encontrado. Nao inventado nenhum horario generico; secao de contacto usa 'Atendimento mediante marcacao'.",
+  "images": [
+    {
+      "file": "mw-1-interior.webp",
+      "source_url": "https://www.instagram.com/minwala_rv (post do grid, captura por zoom+screenshot)",
+      "description": "Interior real do salao: cadeiras de pedicure em veludo rosa com pernas douradas, prateleiras de vernizes, TV de parede",
+      "section": "hero / sobre"
+    },
+    {
+      "file": "mw-2-red-french.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "French manicure vermelha em unhas quadradas curtas",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-3-pink-art.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "Nail art rosa e branca em formato coffin com desenhos",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-4-nude-swirl.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "French nude com linha branca em espiral, unhas amendoadas",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-5-red-long.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "Unhas vermelhas longas em formato amendoado, publicacao 'Dia da Mulher Mocambicana'",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-6-yellow-coffin.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "Unhas amarelas em formato coffin",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-7-nude-goldring.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "French nude amendoado com anel dourado e desenho dourado numa unha, fundo preto e dourado do logotipo",
+      "section": "portfolio"
+    },
+    {
+      "file": "mw-8-black-matte.webp",
+      "source_url": "https://www.instagram.com/minwala_rv",
+      "description": "Unhas pretas foscas em formato quadrado longo",
+      "section": "portfolio"
+    }
+  ],
+  "gaps_declared": [
+    "Sem precario publicado: todos os servicos mostrados como 'sob consulta'.",
+    "Sem horario publicado: secao de contacto nao apresenta uma tabela de horario inventada.",
+    "Numero de anos em funcionamento nao confirmado: nao usado nenhum numero de 'anos de experiencia'."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "business": "Boho",
+ "category": "Hair salon (cabelo, braids, unhas)",
+ "address": "Rua Francisco Matange 43, 1 andar, Polana Cimento, Maputo",
+ "phone_whatsapp": "+258 86 120 5555",
+ "instagram": "@boho.mz (2972 seguidores, 20 publicacoes)",
+ "team_size": "Equipa de 6 pessoas (confirmado pelo Fresha)",
+ "tagline_real": "Um oasis onde cada detalhe celebra a tua beleza, que e unica. / be boho",
+ "hours_real": "Segunda a Sabado, 08:30 as 19:30 (confirmado no Instagram e no Fresha)",
+ "source_primary": "https://www.fresha.com/en-GB/a/boho-maputo-rua-francisco-matange-oztoy65g",
+ "source_instagram": "https://www.instagram.com/boho.mz",
+ "verified_own_website": "Nao. O unico link proprio e um linktr.ee/boho.mz; sem dominio proprio confirmado.",
+ "prices_found": [
+  "boho braids (servico assinatura) - 5h15 a 6h50 - a partir de 3200 MZN",
+  "Box Braids (com ou sem no) - 1h a 6h15 - a partir de 600 MZN",
+  "Mirabas / Cornrows - 1h a 3h - a partir de 300 MZN",
+  "Pedicure - 1h a 1h35 - a partir de 550 MZN",
+  "Lavagens - 30min a 55min - a partir de 350 MZN",
+  "Manipulacao Capilar - 30min a 1h40 - a partir de 300 MZN",
+  "Dreads - 2h15 - 1000 MZN",
+  "Combo Rubber based (2 servicos) - 1h45 - 800 MZN (poupanca de 45%)"
+ ],
+ "images": [
+  {
+   "file": "bh-9-francesinha-2026-12.webp",
+   "url": "https://www.instagram.com/boho.mz/reel/DhAJ31NM0MM/",
+   "page": "Instagram @boho.mz (perfil do próprio salão)",
+   "date": "2026-12-16",
+   "captured": "2026-12-18, fotograma capturado em ecrã (vídeo 540x960 / 360x640)",
+   "description": "fotograma do reel: francesinha amarela",
+   "section": "portfólio (mag-grid)",
+   "rights": "Publicado pelo próprio salão; demonstração local"
+  },
+  {
+   "file": "bh-8-trancas-salao-2026-12.webp",
+   "url": "https://www.instagram.com/boho.mz/reel/Dg-F3HIsQN1/",
+   "page": "Instagram @boho.mz (perfil do próprio salão)",
+   "date": "2026-12-15",
+   "captured": "2026-12-18, fotograma capturado em ecrã (vídeo 540x960 / 360x640)",
+   "description": "fotograma do reel: tranças nagô, logótipo boho na parede",
+   "section": "portfólio (mag-grid)",
+   "rights": "Publicado pelo próprio salão; demonstração local"
+  },
+  {
+   "file": "bh-7-trancas-coque-2026-12.webp",
+   "url": "https://www.instagram.com/boho.mz/reel/Dg-F3HIsQN1/",
+   "page": "Instagram @boho.mz (perfil do próprio salão)",
+   "date": "2026-12-15",
+   "captured": "2026-12-18, fotograma capturado em ecrã (vídeo 540x960 / 360x640)",
+   "description": "fotograma do reel: tranças nagô em coque",
+   "section": "portfólio (mag-grid)",
+   "rights": "Publicado pelo próprio salão; demonstração local"
+  },
+  {
+   "file": "bh-1-editorial-bw.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Retrato editorial a preto e branco de duas clientes com tranças longas, campanha de marca",
+   "section": "hero"
+  },
+  {
+   "file": "bh-2-interior-styling.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Interior real do salao, cliente sentada na cadeira enquanto a equipa trabalha o cabelo, espelho ao fundo",
+   "section": "sobre"
+  },
+  {
+   "file": "bh-3-blonde-braids.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Retrato real de tranca box braid loira com reflexos, fundo caramelo",
+   "section": "portfolio"
+  },
+  {
+   "file": "bh-4-wind-braids.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Retrato real de tranca castanha com movimento ao vento, fundo verde oliva",
+   "section": "portfolio"
+  },
+  {
+   "file": "bh-5-caramel-profile.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Perfil real de tranca box braid caramelo com brincos dourados",
+   "section": "portfolio"
+  },
+  {
+   "file": "bh-6-red-nails.webp",
+   "source_url": "https://www.instagram.com/boho.mz",
+   "description": "Manicure vinho/bordeaux real em unhas amendoadas",
+   "section": "portfolio"
+  }
+ ],
+ "gaps_declared": [
+  "Avaliacoes no Fresha ainda poucas (2, 5.0 estrelas); nao inflamado nem omitido, usado como esta.",
+  "Precos de 'Cabelo'/corte de cabelo tradicional nao encontrados; secao usa apenas servicos com preco confirmado."
+ ]
+}

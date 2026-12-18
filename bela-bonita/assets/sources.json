@@ -1,0 +1,142 @@
+{
+  "business_name": "Bela Bonita Beauty & Spa",
+  "research_date": "2026-12-12",
+  "primary_source": "https://www.beautynailhairsalons.com/MZ/Maputo/166322016841716/Bela-bonita",
+  "facebook_page_id": "166322016841716",
+  "images": [
+    {
+      "file": "bela-logo-limpo.webp",
+      "original_url": "https://graph.facebook.com/166322016841716/picture?width=960&height=960",
+      "dimensions": "731x730",
+      "description": "Logotipo real; cursor do rato gravado na captura anterior apagado (pixels pintados com a cor do fundo)",
+      "target_section": "header, espelho passo 0, footer, og:image",
+      "rights_status": "ativo público da página de Facebook do negócio"
+    },
+    {
+      "file": "bela-spa-pes.webp",
+      "original_url": "fotograma de vídeo publicado pelo negócio no directório beautynailhairsalons.com (post 07/10/2026), recortado abaixo do botão de play",
+      "dimensions": "435x268",
+      "description": "Cadeira de spa dos pés com o texto 'pé de bebé 500mt'",
+      "target_section": "spa dos pés",
+      "rights_status": "fotograma de vídeo publicado pelo próprio negócio"
+    },
+    {
+      "file": "espelho-moldura.webp",
+      "original_url": "https://www.pexels.com/photo/11363395/ (Medium 1280x1920, moldura recortada)",
+      "dimensions": "480x829",
+      "description": "Moldura de espelho dourada, objecto do mecanismo",
+      "target_section": "espelho",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    },
+    {
+      "file": "espelho-vidro.webp",
+      "original_url": "derivado de Pexels 11363395 (máscara do vidro)",
+      "dimensions": "480x829",
+      "description": "Máscara alfa do vidro do espelho",
+      "target_section": "espelho",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    },
+    {
+      "file": "reflexo-cabelo.webp",
+      "original_url": "https://www.pexels.com/photo/36441633/ (Nasiru othman, Medium, recortada)",
+      "dimensions": "600x1036",
+      "description": "Tranças a serem feitas num salão",
+      "target_section": "espelho passo 1",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    },
+    {
+      "file": "reflexo-unhas.webp",
+      "original_url": "https://www.pexels.com/photo/34299110/ (Kold Shots, Medium, recortada)",
+      "dimensions": "600x1036",
+      "description": "Mulher de tranças com manicure colorida, de costas",
+      "target_section": "espelho passo 2",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    },
+    {
+      "file": "reflexo-pes.webp",
+      "original_url": "https://www.pexels.com/photo/18441298/ (yaroslav, Medium, recortada)",
+      "dimensions": "600x1036",
+      "description": "Pedicure com gel rosa e lâmpada UV",
+      "target_section": "espelho passo 3",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    },
+    {
+      "file": "reflexo-rosto.webp",
+      "original_url": "https://www.pexels.com/photo/36497919/ (Taiye Salawu, Medium, recortada sem a toalha com marca 'DERMA')",
+      "dimensions": "600x1036",
+      "description": "Limpeza facial num spa",
+      "target_section": "espelho passo 4",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é trabalho do salão; rotulado no site como ilustrativo"
+    }
+  ],
+  "facts": {
+    "address": "Av. Marien Ngouabi, nº 1410, em frente à Universidade Católica de Moçambique, Maputo",
+    "phone_main": "+258 876 087 260",
+    "whatsapp": "+258 846 087 260",
+    "hours": {
+      "seg_sab": "08:00 - 19:30",
+      "dom": "10:00 - 19:30"
+    },
+    "facebook": "https://www.facebook.com/166322016841716/",
+    "services_real": [
+      {
+        "nome": "Cabelo em saia - tamanho 14",
+        "preco": "2.500 MT / saia"
+      },
+      {
+        "nome": "Cabelo em saia - tamanho 16",
+        "preco": "3.000 MT / saia"
+      },
+      {
+        "nome": "Cabelo em saia - pacote 3 saias (total c/ mão de obra)",
+        "preco": "9.600 MT"
+      },
+      {
+        "nome": "Cabelo humano 4C - material 2 saias",
+        "preco": "10.000 MT"
+      },
+      {
+        "nome": "Cabelo humano 4C - mão de obra",
+        "preco": "600 MT"
+      },
+      {
+        "nome": "Unhas acrílicas + gelish",
+        "preco": "preço sob consulta directa"
+      },
+      {
+        "nome": "Pedicure relaxante (escalda-pés + massagem + hidratação)",
+        "preco": "preço sob consulta directa"
+      },
+      {
+        "nome": "Depilação - axilas",
+        "preco": "400 MT"
+      },
+      {
+        "nome": "Depilação - virilha",
+        "preco": "600 MT"
+      },
+      {
+        "nome": "Depilação - perna completa",
+        "preco": "1.000 MT"
+      },
+      {
+        "nome": "Limpeza facial básica",
+        "preco": "850 MT"
+      },
+      {
+        "nome": "Limpeza facial profunda",
+        "preco": "1.500 MT"
+      }
+    ],
+    "promo_real": "20% OFF em depilação e limpeza facial durante Setembro (flyer oficial do negócio)."
+  },
+  "gaps_declared": [
+    "Sem fotos reais próprias de unhas/cabelo finalizados (apenas fotogramas de vídeo e o flyer de preços); secções de Unhas e Cabelo usam apenas texto e preços reais, sem imagem, para não forçar uma foto genérica nem reaproveitar uma foto de outra secção.",
+    "Promoção 20% de Setembro não mostrada: é antiga.",
+    "Sem avaliação pública encontrada; nenhuma inventada."
+  ],
+  "excluded": [
+    "Flyer de preços (bela-2-flyer-spa) não mostrado como imagem: o cursor do rato gravado na captura tapa letras de 'Depilação'; os preços entram como texto.",
+    "Foto 'Make by Mississi Studio' excluída: creditada a outro estúdio."
+  ]
+}

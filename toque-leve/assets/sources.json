@@ -1,0 +1,92 @@
+{
+  "business_name": "Toque Leve Estúdio de Beleza",
+  "research_date": "2026-12-12",
+  "primary_source": "https://www.salons10.com/MZ/Maputo/103522967804373/Toque-Leve-Est%C3%BAdio-de-Beleza",
+  "method": "Capturas de ecrã no browser (zoom) de material público publicado pelo próprio negócio; super-resolução FSRCNN 2x local sobre a mesma imagem real; nenhum conteúdo gerado ou inventado.",
+  "images": [
+    {
+      "file": "tl-antes.webp",
+      "original_url": "https://www.facebook.com/reel/1066882472788516/ (reel incorporado no directório, post 03/09/2026 'De liso a ondas perfeitas'), fotograma aos 1.0 s",
+      "dimensions": "787x1400 (fonte 720x1280)",
+      "description": "Cliente antes do serviço: cabelo solto, capa preta, no estúdio.",
+      "target_section": "antes/depois",
+      "rights_status": "vídeo público do próprio negócio; direitos de publicação a confirmar com o estúdio"
+    },
+    {
+      "file": "tl-depois-perfil.webp",
+      "original_url": "mesmo reel, fotograma aos 6.5 s",
+      "dimensions": "787x1400",
+      "description": "Depois: prótese com ondas, perfil, brincos de pérola, plantas e espelho dourado ao fundo.",
+      "target_section": "antes/depois",
+      "rights_status": "idem"
+    },
+    {
+      "file": "tl-depois-espelho.webp",
+      "original_url": "mesmo reel, fotograma aos 10.5 s",
+      "dimensions": "787x1400",
+      "description": "Depois: de frente, ondas definidas, reflexo no espelho redondo dourado, parede ripada de madeira.",
+      "target_section": "hero / antes-depois",
+      "rights_status": "idem"
+    },
+    {
+      "file": "tl-depois-ondas.webp",
+      "original_url": "mesmo reel, fotograma aos 12.2 s",
+      "dimensions": "787x1400",
+      "description": "Depois: ondas longas em movimento, casaco azul, estúdio com plantas.",
+      "target_section": "antes/depois",
+      "rights_status": "idem"
+    },
+    {
+      "file": "tl-noiva-sorriso.webp",
+      "original_url": "https://img3.salons10.com/612/105/1460148916121056.jpg (post 25/01/2026)",
+      "dimensions": "1202x1400 (fonte 720x838)",
+      "description": "Noiva real a sorrir, maquilhagem e penteado do estúdio, colar de pérolas, vestido de renda.",
+      "target_section": "noivas",
+      "rights_status": "foto publicada pelo próprio negócio no directório"
+    },
+    {
+      "file": "tl-noiva-tiara.webp",
+      "original_url": "https://www.facebook.com/reel/1421863829546926/ (post 25/01/2026), fotograma aos 1 s",
+      "dimensions": "787x1400 (fonte 576x1024)",
+      "description": "Noiva de costas: apanhado com tiara de strass, pérolas, renda.",
+      "target_section": "noivas",
+      "rights_status": "vídeo público do próprio negócio"
+    },
+    {
+      "file": "tl-curso-flyer.webp",
+      "original_url": "https://img3.salons10.com/121/883/1509171161218831.jpg",
+      "dimensions": "1535x1300 (fonte 851x720)",
+      "description": "Flyer real do curso completo de auto-maquiagem com Diloca Jacinto, 3.500 MT, 7 dias, logótipo Toque Leve. A modelo do flyer não é identificada no site.",
+      "target_section": "curso",
+      "rights_status": "flyer publicado pelo próprio negócio"
+    }
+  ],
+  "facts": {
+    "address": "Av. Ahmed Sekoutore, R/C, em frente ao prédio Tempo, Maputo",
+    "whatsapp": "+258 85 051 6394",
+    "chamadas": "+258 86 295 3093",
+    "outro_numero_publicado": "+258 82 536 8966 (post de 03/01/2026)",
+    "responsavel": "Diloca Jacinto, make-up artist e hairstylist (flyer do curso)",
+    "slogan": "Única com a sua beleza",
+    "precos_reais": [
+      "Prótese sem cola 400 MT",
+      "Prótese com cola 800 MT",
+      "Pestanas tufinho 350 MT",
+      "Prancha/tonga 10% de desconto (promoção publicada)",
+      "Curso completo de auto-maquiagem 3.500 MT (promo, 7 dias)"
+    ],
+    "cabelo_a_venda": [
+      "Vietnamita hair",
+      "HD lace",
+      "350 densidade",
+      "Full lace",
+      "tamanho 24"
+    ]
+  },
+  "gaps_declared": [
+    "Horário de funcionamento não publicado em nenhuma fonte consultada: o site pede marcação por contacto.",
+    "Sem fotos reais de nails: a especialidade aparece só em texto.",
+    "Facebook pede login: não foi usado. O negócio não aparece no Google Maps.",
+    "Preços de makeup, cabeleireiro e noivas não publicados: sob consulta."
+  ]
+}

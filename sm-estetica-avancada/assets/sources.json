@@ -1,0 +1,60 @@
+{
+  "business": "SM-Estética Avançada (Espaço Estética)",
+  "category": "Clínica de estética avançada",
+  "address": "Gloria Mall, Avenida da Marginal 4441, 1 andar, Loja 21, Sommershield, Maputo",
+  "phone": "+258 84 320 4240",
+  "instagram": "@sm_estetica.avancada (53 publicacoes, 1241 seguidores)",
+  "rating": "5.0 estrelas, 273 avaliacoes no Fresha",
+  "source_primary": "https://www.fresha.com/a/sm-estetica-avancada-maputo-gloria-mall-avenida-da-marginal-4441-1deg-andar-loja-21-m71bqu0s",
+  "source_instagram": "https://www.instagram.com/sm_estetica.avancada",
+  "verified_own_website": "Nao. Nenhum dominio proprio encontrado; presenca apenas via Fresha e Instagram.",
+  "hours_found": "Segunda a Quinta, 10:00 as 18:00 (confirmado no Fresha). Sexta, Sabado e Domingo nao confirmados nesta sessao; nao inventado horario para esses dias.",
+  "prices_found": [
+    "Facial Profunda com Extracao, Peeling ultrasonico, Hidrapeeling e Hidratacao - 1h45 - 5000 MZN",
+    "Integral (virilha total) Laser - 45min - 2600 MZN",
+    "Buco - 10min - 500 MZN",
+    "Corte e Limagem de unhas - 30min - 250 MZN",
+    "Manicure - a partir de 500 MZN",
+    "Gelish (inclui manicure russa) - 1h30 - 1300 MZN",
+    "Vacuoterapia com radiofrequencia Abdomen - 45min - a partir de 4050 MZN",
+    "Vacuoterapia, Lipolaser e Radiofrequencia Coxas - 1h20 - a partir de 5400 MZN",
+    "Bodyshock Celulite-Pernas - 2h30 - a partir de 7650 MZN"
+  ],
+  "images": [
+    {
+      "file": "sm-0-entrada.webp",
+      "source_url": "https://www.fresha.com/a/sm-estetica-avancada-...",
+      "description": "Entrada de vidro da clinica no Gloria Mall, com o logotipo SM Espaco Estetica e prateleiras de produtos ao fundo",
+      "section": "hero"
+    },
+    {
+      "file": "sm-1-peeling.webp",
+      "source_url": "https://www.instagram.com/sm_estetica.avancada",
+      "description": "Tratamento real de peeling facial em folha, mulher com os olhos fechados",
+      "section": "tratamentos"
+    },
+    {
+      "file": "sm-3-interior-wc.webp",
+      "source_url": "https://www.instagram.com/sm_estetica.avancada",
+      "description": "Interior real da sala de tratamento: lavatorio, espelho e armario de madeira",
+      "section": "sobre"
+    },
+    {
+      "file": "sm-4-hand-treatment.webp",
+      "source_url": "https://www.instagram.com/sm_estetica.avancada",
+      "description": "Aplicacao real de produto no rosto de uma cliente, mao da esteticista a aplicar serum",
+      "section": "tratamentos"
+    },
+    {
+      "file": "sm-5-microneedling.webp",
+      "source_url": "https://www.instagram.com/sm_estetica.avancada",
+      "description": "Tratamento real de microagulhamento, dispositivo em uso proximo a testa da cliente, mao com luva azul",
+      "section": "tratamentos"
+    }
+  ],
+  "gaps_declared": [
+    "Horario de sexta, sabado e domingo nao confirmado nesta sessao.",
+    "Nao foi encontrado material de antes/depois publicado pelo proprio negocio; a secao de resultados usa apenas descricao honesta dos beneficios, sem comparacao visual fabricada.",
+    "Uma sexta foto real (massagem modeladora, mesma fonte) foi descartada: a captura trazia o widget de 'Mensagens' do Instagram sobreposto diretamente sobre o rosto/ombro da cliente na foto, sem forma honesta de recuperar o conteudo por baixo. Preferido descartar a imagem a publicar uma reconstrucao inventada da zona coberta. Ficam 4 fotos reais de tratamento mais a foto da entrada, acima do minimo de 5 exigido pelo gatekeeper."
+  ]
+}

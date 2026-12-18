@@ -1,0 +1,454 @@
+{
+  "business_name": "Chico Beauty Nails (Chicoo, Belas Unhas)",
+  "research_date": "2026-12-12",
+  "primary_source": "https://www.beautynailhairsalons.com/MZ/Maputo/341482499679362/Chicoo",
+  "method": "Capturas de ecrã no browser (zoom) das fotos publicadas pelo próprio negócio no directório (o CDN recusa descarga directa); super-resolução FSRCNN 2x local sobre a mesma foto. A assinatura 'Chico unhas' nas fotos é da própria marca e foi mantida.",
+  "images": [
+    {
+      "file": "chicoo-logo.webp",
+      "original_url": "https://graph.facebook.com/341482499679362/picture?width=720&height=720",
+      "dimensions": "720x720",
+      "description": "Logótipo real: CHICO Beauty Nails, pincelada coral e rosa com moldura dourada.",
+      "target_section": "header/footer/og",
+      "rights_status": "foto de perfil pública da página"
+    },
+    {
+      "file": "ch-1-flor-caramelo.webp",
+      "original_url": "https://img4.beautynailhairsalons.com/496/382/1271502214963829.jpg (post 23/04/2026)",
+      "dimensions": "1119x1400",
+      "description": "Quadradas nude e caramelo com bordas tartaruga, flores 3D brancas e strass.",
+      "target_section": "hero / portfólio",
+      "rights_status": "foto publicada pelo próprio negócio"
+    },
+    {
+      "file": "ch-2-francesa-amarela.webp",
+      "original_url": "https://img3.beautynailhairsalons.com/613/065/1259833986130652.jpg",
+      "dimensions": "1119x1400",
+      "description": "Coffin longas nude com francesinha amarela.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    },
+    {
+      "file": "ch-3-lacos-rosa.webp",
+      "original_url": "https://img3.beautynailhairsalons.com/036/110/1250862780361106.jpg (post 26/03/2026)",
+      "dimensions": "1119x1400",
+      "description": "Quadradas nude com francesinha branca e laços 3D rosa com strass.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    },
+    {
+      "file": "ch-4-vermelho.webp",
+      "original_url": "https://img4.beautynailhairsalons.com/088/627/1245611080886276.jpg (post 20/03/2026)",
+      "dimensions": "1049x1400",
+      "description": "Amêndoa vermelho brilhante com francesinha invertida nude.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    },
+    {
+      "file": "ch-5-baby-boomer.webp",
+      "original_url": "beautynailhairsalons.com /768/428/1244297687684282.jpg",
+      "dimensions": "1049x1400",
+      "description": "Coffin longas em degradê nude para branco.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    },
+    {
+      "file": "ch-6-flor-vermelha.webp",
+      "original_url": "beautynailhairsalons.com /517/624/1236044695176248.jpg",
+      "dimensions": "1119x1400",
+      "description": "Quadradas branco leitoso com flor vermelha pintada à mão e strass, ring light ao lado.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    },
+    {
+      "file": "ch-7-amarela-flor-3d.webp",
+      "original_url": "beautynailhairsalons.com /523/929/1202080875239297.jpg",
+      "dimensions": "1119x1400",
+      "description": "Amêndoa nude com francesinha amarela e flor 3D transparente com strass.",
+      "target_section": "portfólio / monta a tua unha",
+      "rights_status": "idem"
+    }
+  ],
+  "facts": {
+    "address": "Bairro do Jardim, mercado Unidade 07, atrás da MOGAS, Maputo",
+    "phone": "+258 84 896 4596",
+    "phone_alt": "+258 87 096 4596",
+    "hours": "Segunda a sábado, 08:00 às 18:00 (domingo não publicado)",
+    "posts": [
+      "Belas Unhas",
+      "Amarelinho",
+      "Elegância numa só mão",
+      "É com muito carinho que transformamos suas mãos em obras de arte",
+      "Imagine suas mãos com este look",
+      "Não fique confusa na escolha"
+    ]
+  },
+  "gaps_declared": [
+    "Nenhum preço publicado: tudo sob consulta no WhatsApp.",
+    "Sem Instagram ou Google Maps confirmados.",
+    "Domingo não aparece no horário publicado; o site indica só segunda a sábado.",
+    "O desenho da unha no configurador é uma ilustração SVG; os looks reais são as fotos do portfólio."
+  ],
+  "ig_2026_12_18": [
+    {
+      "file": "ig-2025-10-27__dquvojsdm1p.webp",
+      "source": "https://www.instagram.com/p/DQUvOJsDM1P/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-27",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-24__dqnukw_dkqa.webp",
+      "source": "https://www.instagram.com/p/DQNUkW_DKqA/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-24",
+      "size": [
+        900,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-24__dqmxmaojkt4.webp",
+      "source": "https://www.instagram.com/p/DQMXMAojKT4/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-24",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "nao usado (cartaz/mapa)",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-24__dqmwdgtjief.webp",
+      "source": "https://www.instagram.com/p/DQMWDgTjIEF/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-24",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-19__dqapbbrdbzk.webp",
+      "source": "https://www.instagram.com/p/DQAPBBrDBzk/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-19",
+      "size": [
+        900,
+        1200
+      ],
+      "section": "nao usado (cartaz/mapa)",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-16__dp4nnq0dcxs.webp",
+      "source": "https://www.instagram.com/p/DP4nnQ0DCxs/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-16",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-13__dpw6yemdciq.webp",
+      "source": "https://www.instagram.com/p/DPw6yeMDCIQ/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-13",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-10-06__dpemwu8djaa.webp",
+      "source": "https://www.instagram.com/p/DPemWU8DJAa/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-10-06",
+      "size": [
+        900,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-27__dpgz6qvjnzs.webp",
+      "source": "https://www.instagram.com/p/DPGz6qvjNzs/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-27",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-26__dpfl3q-jhce.webp",
+      "source": "https://www.instagram.com/p/DPFL3q-jHce/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-26",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-25__dpcmrkldlkk.webp",
+      "source": "https://www.instagram.com/p/DPCmRkLDLKk/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-25",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-25__dpcinmxjanw.webp",
+      "source": "https://www.instagram.com/p/DPCiNMXjAnW/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-25",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-23__do8fuandgus.webp",
+      "source": "https://www.instagram.com/p/DO8fUanDGuS/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-23",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-21__do5ccj6djie.webp",
+      "source": "https://www.instagram.com/p/DO5CCJ6DJie/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-21",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-20__do0kcexjgjm.webp",
+      "source": "https://www.instagram.com/p/DO0kCEXjGJM/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-20",
+      "size": [
+        1200,
+        900
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-19__doy4dwljits.webp",
+      "source": "https://www.instagram.com/p/DOy4DWljITS/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-19",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-17__dot-b59jipg.webp",
+      "source": "https://www.instagram.com/p/DOt-B59jIPG/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-17",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-15__doo5om_daux.webp",
+      "source": "https://www.instagram.com/p/DOo5om_DAuX/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-15",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-13__doij6k2dpsw.webp",
+      "source": "https://www.instagram.com/p/DOij6k2DPSw/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-13",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-11__dodwj4idajy.webp",
+      "source": "https://www.instagram.com/p/DOdwJ4IDAjY/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-11",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-09-05__doormsjjdad.webp",
+      "source": "https://www.instagram.com/p/DOORMSJjDaD/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-09-05",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-27__dn391qidemn.webp",
+      "source": "https://www.instagram.com/p/DN391qIDEmn/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-27",
+      "size": [
+        900,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-26__dn2sgsh2i89.webp",
+      "source": "https://www.instagram.com/p/DN2SGsH2I89/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-26",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-24__dnwafuv2jta.webp",
+      "source": "https://www.instagram.com/p/DNwAfuv2Jta/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-24",
+      "size": [
+        1059,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-09__dnix9fzsi8f.webp",
+      "source": "https://www.instagram.com/p/DNIX9fzsI8f/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-09",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-07__dndhnyos1cr.webp",
+      "source": "https://www.instagram.com/p/DNDhnYos1cr/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-07",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-05__dm_tabys06y.webp",
+      "source": "https://www.instagram.com/p/DM_TAbys06y/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-05",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-08-01__dm0dwptscpl.webp",
+      "source": "https://www.instagram.com/p/DM0DwpTscpl/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-08-01",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-07-30__dmvu9p5szt5.webp",
+      "source": "https://www.instagram.com/p/DMvu9p5sZt5/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-07-30",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    },
+    {
+      "file": "ig-2025-07-30__dmuww53mren.webp",
+      "source": "https://www.instagram.com/p/DMuwW53MrEn/",
+      "page": "https://www.instagram.com/chicoo911/",
+      "published": "2025-07-30",
+      "size": [
+        901,
+        1200
+      ],
+      "section": "#trabalhos",
+      "rights": "Publicado pelo proprio negocio no Instagram; demo privada, autorizacao do dono antes de publicar."
+    }
+  ]
+}

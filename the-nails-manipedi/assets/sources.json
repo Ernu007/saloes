@@ -1,0 +1,174 @@
+{
+  "business_name": "The Nails ManiPedi",
+  "research_date": "2026-12-12",
+  "primary_source": "https://www.beautynailhairsalons.com/XX/Unknown/316554758205161/The-Nails-ManiPedi",
+  "instagram_handle": "thenails_manipedi",
+  "images": [
+    {
+      "file": "tn-logo.webp",
+      "original_url": "https://graph.facebook.com/316554758205161/picture?width=720&height=720",
+      "dimensions": "720x730",
+      "description": "Logotipo real",
+      "target_section": "header / footer",
+      "rights_status": "ativo publico da pagina de Facebook do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-depois-stiletto.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x), reel DXEzuLeDMrA",
+      "dimensions": "950x1562",
+      "description": "Stiletto nude com francesa branca e flor bordo pintada a mao (depois)",
+      "target_section": "hero (unhas) + antes/depois",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-antes-stiletto.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x), reel DXEzuLeDMrA",
+      "dimensions": "950x1562",
+      "description": "Mesma cliente antes do acabamento, ponta transparente",
+      "target_section": "antes/depois",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-bordo.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Amendoa bordo com brilho",
+      "target_section": "prateleira 1",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-nude-dourado.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Nude com fio dourado",
+      "target_section": "prateleira 1",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-rosa-laranja.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Rosa choque com francesa laranja",
+      "target_section": "prateleira 1",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-ombre.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Ombre nude e branco, maos entrelacadas",
+      "target_section": "prateleira 2",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-rosa-coracao.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Quadrada rosa com coracao",
+      "target_section": "prateleira 2",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-neon.webp",
+      "original_url": "Instagram @thenails_manipedi (reel publicado pelo negocio, fotograma capturado por ecra e ampliado FSRCNN 2x)",
+      "dimensions": "950x1562",
+      "description": "Neon tie dye",
+      "target_section": "prateleira 2",
+      "rights_status": "fotograma de video publicado pelo proprio negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-parede-vernizes.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "1080x901",
+      "description": "Parede de vernizes da loja",
+      "target_section": "hero (material)",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-mesa-manicure.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "900x1600",
+      "description": "Bancada de manicure",
+      "target_section": "hero (aprender)",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-interior.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "1080x721",
+      "description": "Interior: molduras brancas, cadeiras verdes, logotipo dourado",
+      "target_section": "loja",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-logotipo-parede.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "900x1600",
+      "description": "Parede com logotipo dourado e prateleiras",
+      "target_section": "loja",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-cadeiras-pedicure.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "1080x721",
+      "description": "Cadeiras de pedicure e bacias",
+      "target_section": "loja",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "tn-loja-fachada.webp",
+      "original_url": "Google Maps, ficha publica \"The Nails ManiPedi\", R. Fernao Veloso, Maputo (foto do proprietario/ficha, sufixo =s2000)",
+      "dimensions": "900x1600",
+      "description": "Entrada com letreiro rosa e dourado",
+      "target_section": "visita + formacao",
+      "rights_status": "foto publica da ficha do negocio",
+      "date": "2026-12-12"
+    },
+    {
+      "file": "lima.webp",
+      "original_url": "https://www.pexels.com/photo/5238134/ (tamanho Medium 1280x853, recortada)",
+      "dimensions": "74x609",
+      "description": "Lima de vidro com ponta rosa, objecto do mecanismo",
+      "target_section": "preloader, hero, tudo tem solucao, antes/depois",
+      "rights_status": "Licenca Pexels, banco de imagens, NAO e foto do negocio; rotulada no rodape",
+      "date": "2026-12-12"
+    }
+  ],
+  "facts": {
+    "founded": "2024",
+    "address": "Rua Fernão Veloso, 74, Maputo (2HQP+FR8)",
+    "phone": "+258 849 800 559",
+    "hours": "Segunda a sábado, 08:00 às 18:00 (fechado ao domingo)",
+    "instagram": "https://instagram.com/thenails_manipedi",
+    "services_real": [
+      "Manicure",
+      "Pedicure",
+      "Alongamento de unhas",
+      "Venda de material e suprimentos para unhas, para profissionais e uso doméstico",
+      "Formação Profissional Nail Designer, 3 semanas, com acompanhamento e material incluído, vagas limitadas"
+    ]
+  },
+  "gaps_declared": [
+    "Nenhum preço de manicure, pedicure, alongamento ou da formação profissional foi encontrado em fonte pública consultada; todos os serviços são apresentados sem valor fixo, com indicação explícita de 'preço sob consulta'.",
+    "Apenas 2 fotogramas de vídeo próprios foram recolhidos (mão com unhas e processo de limagem); sem fotos adicionais do espaço físico da loja."
+  ],
+  "excluded": [
+    "Foto da ficha Maps identica (aHash 0) a pink-me-up/assets/pink-12.webp: interior da Pink Me Up mal atribuido, excluida",
+    "Posts desenhados com maos de estudio: possivel stock, nao usados como trabalho real"
+  ]
+}

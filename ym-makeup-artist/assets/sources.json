@@ -1,0 +1,146 @@
+{
+  "business": "YM Makeup Artist",
+  "research_date": "2026-12-12",
+  "primary_source": "https://www.fresha.com/a/ym-makeup-artist-maputo-paulo-samuel-kankhomba-v6rglodc",
+  "note": "Fonte real: perfil Fresha da YM. Sem Instagram/Facebook próprios encontrados. Descrições revistas a 2026-12-12 contra o conteúdo real de cada ficheiro (as anteriores estavam desfasadas uma posição).",
+  "images": [
+    {
+      "file": "ym-1.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946849/70d12c75-d6da-471a-88e9-940d7b4c721d-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Glam de perto, lábio nude brilhante, caracóis",
+      "target_section": "O dia (fotografia fixa sob luz simulada) + portfólio + og:image",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-2.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946850/7dab18a8-939d-49a4-a55b-42d4c819cd5c-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Pele quente com tranças loiras e argolas",
+      "target_section": "portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-3.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946851/5c053826-6163-48ec-91d7-973fe4e60f0a-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1162x658",
+      "description": "Blush rosado e caracóis soltos",
+      "target_section": "portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-4.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946852/2fe0bb9f-ca0b-44cf-8ccd-2efb53c93684-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Maquilhagem de evento com flores amarelas no cabelo",
+      "target_section": "looks (Noiva) + portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-5.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946853/938f975c-081d-46de-8ca6-d2fc4add7642-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Glam com olhar marcado e brincos statement, dentro de um carro",
+      "target_section": "looks (Full Glam) + portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-6.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946854/bd34ce16-88ea-468b-a5e6-6ef6e50f1d28-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Maquilhagem suave, retrato de perfil",
+      "target_section": "looks (Soft Glam) + portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-7.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946855/35f6048b-05cf-4be7-a654-997b9c8868fd-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Glam com pele uniforme na zona de preparação (espelho e produtos ao fundo)",
+      "target_section": "hero + portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-8.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946856/822c1ea1-da81-46f2-a509-8ea1e5371caf-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Glam com olhar esfumado e cabelo puxado para trás",
+      "target_section": "portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "ym-9.webp",
+      "original_url": "https://images.fresha.com/locations/location-profile-images/1295489/6946857/8c5c6786-22cd-47d0-b2f6-ca85b76d2a6b-YMMakeupArtist-MZ-Maputo-Maputo-Fresha.jpg",
+      "provider_id": "1295489",
+      "dimensions_original": "1920x1087",
+      "description": "Glam leve, cabelo comprido, ombros à mostra",
+      "target_section": "portfólio",
+      "rights_status": "foto real publicada pelo próprio negócio no perfil Fresha oficial"
+    },
+    {
+      "file": "pincel.webp",
+      "original_url": "https://www.pexels.com/photo/205923/ (tamanho Medium 1280x774, recortado)",
+      "dimensions": "303x628",
+      "description": "Pincel de pó com cerdas castanhas e brancas, objecto do mecanismo (pinta cada título)",
+      "target_section": "hero + pincel viajante em todos os títulos",
+      "rights_status": "Licença Pexels, banco de imagens, NÃO é foto do negócio; rotulado no rodapé",
+      "date": "2026-12-12"
+    }
+  ],
+  "facts": {
+    "address": "Paulo Samuel Kankhomba, Maputo (morada completa não disponível na fonte; sem número de porta publicado)",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Paulo%20Samuel%20Kankhomba%2C%20Maputo",
+    "phone": "+258 86 931 9928",
+    "hours": "Segunda a Domingo 08:00-16:45 (Sábado 06:00-16:45)",
+    "price_range": "MZN 2.600 a MZN 16.500",
+    "services": [
+      {
+        "name": "Soft Glam",
+        "duration": "50min",
+        "price": "MZN 2.600"
+      },
+      {
+        "name": "Full Glam",
+        "duration": "1h",
+        "price": "MZN 2.800"
+      },
+      {
+        "name": "Pacote Noiva — Simples (1 dia)",
+        "duration": "1h30",
+        "price": "MZN 6.500"
+      },
+      {
+        "name": "Pacote Noiva — Glam (2 dias)",
+        "duration": "1h30",
+        "price": "MZN 12.000"
+      },
+      {
+        "name": "Pacote Noiva — Full (3 dias)",
+        "duration": "1h30",
+        "price": "MZN 16.500"
+      }
+    ],
+    "review_real": {
+      "author": "Leila Y",
+      "rating": 5,
+      "text": "Super. Make durou até às 21h."
+    },
+    "reviews_total_on_fresha": 2,
+    "description_source": "A arte da maquilhagem ganha vida com a YM Makeup Artist, um estúdio em Maputo que oferece uma variedade de estilos, desde o glamouroso ao natural.",
+    "disponibilidade": "Deslocação disponível sob consulta (confirmado na descrição de serviço Bride/Noiva)"
+  },
+  "gaps_declared": [
+    "Sem fotos/registo de antes-e-depois real (todas as 9 fotos são resultado final) — secção antes/depois do catálogo de efeitos foi omitida em vez de fabricada.",
+    "Morada sem número de porta/referência local — publicar nota de transparência no site em vez de inventar.",
+    "Apenas 2 avaliações reais no Fresha (mesma autora) — testemunho usado uma única vez, rotulado como avaliação real do Fresha, sem inflar com mais citações.",
+    "A luz da secção \"O dia\" é simulada (gradiente sobre a mesma foto real), rotulada no próprio site."
+  ]
+}

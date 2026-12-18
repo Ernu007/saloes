@@ -1,0 +1,21 @@
+{
+  "business_name": "Divine Beauty by Jessie",
+  "research_date": "2026-12-11",
+  "primary_source": "https://www.salons10.com/MZ/Maputo/111408551674757/divine_beauty_by_jessie",
+  "images": [
+    {"file": "divine-logo-jessie.webp", "original_url": "https://graph.facebook.com/111408551674757/picture?width=720&height=720", "description": "Fotografia real da propria Jessie, de uniforme preto com debrum rosa bordado 'Divine Beauty by Jessie', segurando um pincel de maquilhagem, fundo marmoreado.", "target_section": "hero/sobre", "rights_status": "ativo publico da pagina de Facebook do negocio"},
+    {"file": "divine-1-verde.webp", "original_url": "https://img4.salons10.com/508/146/977453895081466.jpg", "description": "Unhas reais em verde oliva brilhante, formato stiletto.", "target_section": "portfolio", "rights_status": "foto publicada pelo proprio negocio no directorio"},
+    {"file": "divine-2-holografico.webp", "original_url": "https://img4.salons10.com/280/555/966879642805558.jpg", "description": "Unhas reais em cromado holografico rosa/dourado, formato stiletto.", "target_section": "portfolio", "rights_status": "foto publicada pelo proprio negocio no directorio"},
+    {"file": "divine-3-vermelho.webp", "original_url": "https://img3.salons10.com/062/435/955358350624354.jpg", "description": "Unhas reais com francesinha vermelha sobre base nude, mao com luva preta de trabalho.", "target_section": "portfolio", "rights_status": "foto publicada pelo proprio negocio no directorio"},
+    {"file": "divine-4-rosa.webp", "original_url": "https://img3.salons10.com/062/480/955353840624805.jpg", "description": "Unhas reais em rosa com nail art floral em relevo e detalhe dourado.", "target_section": "portfolio", "rights_status": "foto publicada pelo proprio negocio no directorio"}
+  ],
+  "facts": {
+    "address": "Av. Vladimir Lenine, Pandora, Maputo",
+    "phone": "+258 842 554 569",
+    "services_real": ["Aplicação de unhas (especialidade)", "Aplicação de próteses", "Cílios fio a fio", "Make up"]
+  },
+  "gaps_declared": [
+    "Nenhum preco de servico foi encontrado em fonte publica consultada; todos os servicos aparecem como sob consulta.",
+    "Sem horario de funcionamento publicado; nao foi inventado nenhum horario."
+  ]
+}
