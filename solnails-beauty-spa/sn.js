@@ -1,7 +1,7 @@
 (()=>{const D=window.SN,sky=document.getElementById('sol'),sun=document.getElementById('sun'),wrap=document.querySelector('.arc-w'),N=D.s.length;let cur=-1,t=.75;
 function place(v){t=Math.max(0,Math.min(1,v));const a=Math.PI*(1-t),w=wrap.offsetWidth,sc=w/600;sun.style.left=(300+260*Math.cos(a))*sc+'px';sun.style.top=(280-260*Math.sin(a))*sc+'px';
  const i=Math.round(t*(N-1));if(i!==cur)set(i)}
-function set(i){cur=i;const S=D.s[i];sky.style.setProperty('--s1',S.a);sky.style.setProperty('--s2',S.b);sky.classList.toggle('dark',i===N-1);
+function set(i){cur=i;const S=D.s[i];sky.style.setProperty('--s1',S.a);sky.style.setProperty('--s2',S.b);sky.classList.toggle('dark',i===N-1);sky.classList.toggle('light',i<3);
  sun.setAttribute('aria-valuenow',i);sun.setAttribute('aria-valuetext',S.n);
  document.querySelectorAll('.labels button').forEach(b=>b.setAttribute('aria-current',+b.dataset.i===i?'true':'false'));
  const im=document.getElementById('limg');im.src=S.s;im.alt='Look de '+S.n.toLowerCase()+' da SolNails: '+S.d;im.style.animation='none';im.offsetWidth;im.style.animation='';

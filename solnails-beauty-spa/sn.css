@@ -7,7 +7,7 @@ h1,h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;line-height:1
 .hd{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:10px 5vw;background:#fff7efee;backdrop-filter:blur(8px)}
 .lo{display:flex;align-items:center;gap:10px;font:700 22px 'Bricolage Grotesque';text-decoration:none}.lo img{border-radius:50%}
 .sky{background:linear-gradient(180deg,var(--s1),var(--s2));color:#fff;padding:60px 5vw 90px;transition:background .8s;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 4vw}
-.sky.dark .k{color:#ffd36b}.sky .k{color:#fff}.sky em{color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+.sky.dark .k{color:#ffd36b}.sky.light{color:var(--i)}.sky.light .k{color:var(--a)}.sky.light em{color:var(--i);text-decoration-color:var(--a)}.sky.light .arc path{stroke:#24160f55}.sky.light .labels button{background:#24160f1a;color:var(--i)}.sky.light .labels button[aria-current=true]{background:var(--i);color:#fff}.sky.light .look{background:#ffffff80}.sky.light .look .bt{background:var(--i);color:#fff}.sky .k{color:#fff}.sky em{color:#fff;text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
 .sky h1{font-size:clamp(46px,6vw,92px);text-shadow:0 2px 20px #0002}.sky-t p:not(.k){font-size:19px;margin-top:20px;max-width:520px;opacity:.95}
 .arc-w{position:relative;align-self:end;aspect-ratio:2/1.15;width:100%;user-select:none}
 .arc{position:absolute;inset:0 0 auto 0;width:100%}
