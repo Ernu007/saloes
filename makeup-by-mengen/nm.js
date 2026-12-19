@@ -7,7 +7,7 @@ function upd(){const v=date.value;let n=null,txt;if(v){const d=new Date(v+'T00:0
  else{days.textContent=String(n).padStart(2,'0');days.classList.remove('tick');void days.offsetWidth;days.classList.add('tick');
   document.getElementById('dl').textContent=n===1?'dia':'dias';cl.textContent=ev+' a '+fmt(new Date(v+'T00:00:00'));
   msg.textContent=n<=7?'Falta muito pouco. Manda mensagem hoje para garantir a tua hora.':n<=30?'Ainda dás tempo, mas as boas datas voam. Reserva já.':'Tens tempo para planear com calma. Reserva e combina o look.'}
- const m=v&&n>0?'Olá Nini! O meu '+ev.toLowerCase()+' é a '+fmt(new Date(v+'T00:00:00'))+' (faltam '+n+' dias). Quero reservar a maquilhagem. Tens disponibilidade?':'Olá Nini! Vi o teu site e quero marcar uma maquilhagem.';
+ const ART={'Casamento':'O meu casamento','Formatura':'A minha formatura','Aniversário':'O meu aniversário','Sessão fotográfica':'A minha sessão fotográfica','Outro evento':'O meu evento'};const m=v&&n>0?'Olá Nini! '+ART[ev]+' é a '+fmt(new Date(v+'T00:00:00'))+' (faltam '+n+' dias). Quero reservar a maquilhagem. Tens disponibilidade?':'Olá Nini! Vi o teu site e quero marcar uma maquilhagem.';
  document.getElementById('send').href='https://wa.me/258'+ph+'?text='+encodeURIComponent(m)}
 date.addEventListener('input',upd);
 document.querySelectorAll('.ev button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.ev button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');ev=b.textContent;upd()}));
