@@ -1,0 +1,29 @@
+:root{--p:#fbf5f3;--i:#2b1418;--a:#b3263e;--m:#76605f;--g:#c9a24f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--p);color:var(--i);font:400 17px/1.6 'Mulish',sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2{font-family:'Bodoni Moda',serif;font-weight:700;line-height:1}h2{font-size:clamp(34px,4.4vw,60px)}em{font-style:italic;color:var(--a)}
+.k{font:800 12px 'Mulish';letter-spacing:.24em;text-transform:uppercase;color:var(--a);margin:18px 0 10px}
+.bt{display:inline-block;background:var(--i);color:#fff;text-decoration:none;font-weight:800;padding:12px 20px;border-radius:3px;transition:background .3s}.bt:hover{background:var(--a)}.bt.big{padding:17px 28px}
+.hd{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#fbf5f3ee;backdrop-filter:blur(8px)}
+.lo{font:700 24px 'Bodoni Moda';text-decoration:none;letter-spacing:.12em}.lo span{font:800 11px 'Mulish';letter-spacing:.3em;text-transform:uppercase;color:var(--g);margin-left:8px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:5vw;align-items:center;padding:50px 5vw 90px}.hero h1{font-size:clamp(60px,9vw,140px)}
+.hero p:not(.k){font-size:20px;color:var(--m);margin:22px 0 30px;max-width:540px}.hero img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:4px}
+.pd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4vw;padding:90px 5vw;background:var(--i);color:#fff;align-items:start}.pd .k{color:#f2a3b2}
+.hand{position:sticky;top:90px}#svg{width:100%;background:radial-gradient(ellipse at 50% 120%,#6a2b33,#2b1418 70%);border-radius:8px;cursor:crosshair}
+.nb{fill:#e9b8c0;stroke:#fff6;stroke-width:2;transition:fill .3s}.nl:hover .nb{fill:#f2c7ce}
+.gem{fill:url(#gm);stroke:#fff;stroke-width:1;animation:drop .35s cubic-bezier(.3,1.6,.5,1)}@keyframes drop{from{transform:translateY(-30px) scale(.3);opacity:0}}
+.ctl{display:flex;gap:10px;align-items:center;margin-top:14px}.sm{font:700 14px 'Mulish';background:none;color:#fff;border:1px solid #ffffff44;padding:8px 14px;border-radius:3px;cursor:pointer}#cnt{margin-left:auto;font-weight:800;color:var(--g)}
+.bss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.bs{display:flex;justify-content:space-between;gap:8px;font:600 15px 'Mulish';background:#ffffff0d;color:#fff;border:1px solid #ffffff22;border-radius:4px;padding:11px 13px;cursor:pointer;text-align:left}
+.bs b{color:var(--g)}.bs[aria-pressed=true]{background:#fff;color:var(--i)}.bs[aria-pressed=true] b{color:var(--a)}
+.ex{display:flex;gap:10px;align-items:center;cursor:pointer}.ex b{color:var(--g);margin-left:auto}.ex input{width:18px;height:18px;accent-color:var(--a)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #ffffff2a;margin-top:24px;padding-top:18px}.tot b{font:700 52px 'Bodoni Moda';color:#fff}
+.nt{font-size:13px;opacity:.6;margin:6px 0 22px}.pd .bt{background:var(--a)}.pd .bt:hover{background:#fff;color:var(--i)}
+.cb{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:5vw;align-items:center;padding:90px 5vw;background:#f3e1df}.cb img{border-radius:4px;width:100%}.cb p:not(.k){color:var(--m);font-size:19px;margin:14px 0 26px}
+.gl{padding:100px 5vw}.gl h2{margin-bottom:30px}.gg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.gg figure{position:relative}.gg img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:4px}
+.gg figcaption{position:absolute;left:6px;bottom:6px;background:#fff;font-size:11px;font-weight:800;padding:2px 6px;border-radius:2px}
+.fq{max-width:860px;margin:0 auto;padding:0 5vw 100px}.fq h2{margin-bottom:20px}.fq details{border-bottom:1px solid #ecd9d6;padding:18px 0}.fq summary{font:700 22px 'Bodoni Moda';cursor:pointer}.fq p{color:var(--m);margin-top:8px}
+.ft{background:var(--i);color:#f6e7e5;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft-brand{font:700 26px 'Bodoni Moda';color:var(--g)}.ft h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
+.ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
+@media (max-width:900px){.hero,.pd,.cb{grid-template-columns:1fr}.hand{position:static}.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
