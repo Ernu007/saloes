@@ -13,9 +13,9 @@ h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;line-height:.98;text-tra
 .fan-w{display:grid;place-items:center;min-height:460px;position:sticky;top:80px;align-self:start}
 .fan{position:relative;width:340px;height:420px}
 .bl{position:absolute;left:150px;bottom:20px;width:64px;height:380px;transform-origin:32px 350px;transform:rotate(calc((var(--k) - 1.5) * 16deg));
- background:linear-gradient(var(--c) 0 58%,#2a2326 58%);border:0;border-radius:32px 32px 10px 10px;cursor:pointer;transition:transform .5s cubic-bezier(.3,1.4,.5,1),box-shadow .3s;box-shadow:0 10px 30px #0008;padding:0}
+ background:linear-gradient(var(--c) 0 45%,#2a2326 45%);border:0;border-radius:32px 32px 10px 10px;cursor:pointer;transition:transform .5s cubic-bezier(.3,1.4,.5,1),box-shadow .3s;box-shadow:0 10px 30px #0008;padding:0}
 .bl span,.bl small{position:absolute;left:50%;transform:translateX(-50%) rotate(-90deg);white-space:nowrap;font:600 13px 'Rubik';color:#fff}
-.bl span{top:250px}.bl small{top:300px;font-weight:400;opacity:.7;font-size:11px}
+.bl span{top:290px;font-size:12px}.bl small{display:none}
 .bl[aria-pressed=true]{transform:rotate(calc((var(--k) - 1.5) * 16deg)) translateY(-40px);box-shadow:0 0 0 3px #fff,0 20px 40px #000a}
 .fan:not(.open) .bl{transform:rotate(0)}.pin{position:absolute;left:174px;bottom:58px;width:16px;height:16px;border-radius:50%;background:#bbb;box-shadow:inset 0 -3px 4px #0006}
 .fc{opacity:.7;margin:6px 0 22px}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:26px}
