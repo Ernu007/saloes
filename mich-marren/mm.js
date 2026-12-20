@@ -4,5 +4,5 @@ const L=[],T=[];for(let k=0;k<9;k++){const l=document.createElementNS(ns,'line')
 function set(i){const e=D.e[i];for(let k=0;k<9;k++){const p=pt(.1+k*.1),len=e.L[k]*6;let nx=p.dy,ny=-p.dx;const m=Math.hypot(nx,ny);nx/=m;ny/=m;if(ny>0){nx=-nx;ny=-ny}nx+=(k-4)*.06;
 L[k].setAttribute('x1',p.x);L[k].setAttribute('y1',p.y);L[k].setAttribute('x2',p.x+nx*len);L[k].setAttribute('y2',p.y+ny*len);T[k].setAttribute('x',p.x+nx*(len+12));T[k].setAttribute('y',p.y+ny*(len+12));T[k].textContent=e.L[k]}
 eo.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));en.textContent=e.n;et.textContent=e.t;
-go.href='https://wa.me/258'+D.phone+'?text='+encodeURIComponent('Olá Mich Marren! Vi o vosso site. Tenho olhos '+e.n.toLowerCase().replace('olhos ','')+' e quero marcar um desenho de pestanas feito para mim.')}
+go.href='https://wa.me/258'+D.phone+'?text='+encodeURIComponent('Olá Mich Marren! Vi o vosso site. Tenho olhos '+['amendoados','redondos','caídos','encapuzados','juntos'][i]+' e quero marcar um desenho de pestanas feito para mim.')}
 eo.forEach((b,k)=>b.addEventListener('click',()=>set(k)));set(0);})();
