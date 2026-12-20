@@ -1,0 +1,32 @@
+:root{--p:#f6efe7;--i:#2a1a12;--a:#c4572b;--m:#6f5d52;--l:#ead9c9}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--p);color:var(--i);font:400 17px/1.6 'Plus Jakarta Sans',sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2{font-family:'Rozha One',serif;font-weight:400;line-height:1.02}h2{font-size:clamp(34px,4.2vw,58px)}em{font-style:normal;color:var(--a)}
+.k{font:700 12px 'Plus Jakarta Sans';letter-spacing:.22em;text-transform:uppercase;color:var(--a);margin-bottom:14px}
+.bt{display:inline-block;background:var(--a);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:3px;transition:background .3s}.bt:hover{background:var(--i)}.bt.big{padding:15px 26px}
+.hd{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#f6efe7ee;backdrop-filter:blur(8px)}
+.lo{font:400 28px 'Rozha One';text-decoration:none}.lo span{color:var(--a);margin-left:6px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:5vw;align-items:center;padding:50px 5vw 90px}.hero h1{font-size:clamp(52px,6.8vw,108px)}.lead{font-size:20px;color:var(--m);max-width:540px;margin:24px 0 30px}
+.hf{position:relative;max-width:420px;justify-self:center}.hf img{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:8px}
+.ht{position:absolute;right:-24px;top:40px;background:#fff;padding:12px 18px 12px 26px;border-radius:4px 10px 10px 4px;box-shadow:0 14px 30px #2a1a1233;font-weight:700;transform-origin:0 50%;animation:sw 3s ease-in-out infinite}
+.ht:before{content:"";position:absolute;left:8px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--p);box-shadow:inset 0 0 0 2px var(--i)}.ht b{display:block;font:400 28px 'Rozha One';color:var(--a)}
+@keyframes sw{50%{transform:rotate(-4deg)}}
+.et{position:relative;padding:110px 0 110px 5vw;background:var(--i);color:#fff}.et-h{max-width:760px;margin-bottom:30px;padding-right:5vw}.et-h p:not(.k){color:#d9c9bd;font-size:19px;margin-top:14px}.et .k{color:#f29a71}
+.rod{height:8px;background:linear-gradient(#bfa58f,#7f6a59);border-radius:8px;margin-right:5vw;box-shadow:0 4px 8px #0006}
+.rail{display:flex;gap:18px;overflow-x:auto;padding:0 5vw 26px 6px;scrollbar-color:var(--a) transparent;scroll-snap-type:x mandatory}
+.tg{flex:0 0 210px;scroll-snap-align:start;position:relative;text-align:left;background:#fffaf4;color:var(--i);border:0;border-radius:4px 4px 12px 12px;padding:30px 12px 14px;cursor:pointer;font:inherit;transform-origin:50% -14px;animation:sw 4s ease-in-out infinite;animation-delay:var(--d);margin-top:16px;transition:box-shadow .3s,background .3s}
+.tg:before{content:"";position:absolute;left:50%;top:-18px;width:2px;height:22px;background:#bfa58f}.hole{position:absolute;left:50%;top:9px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--i)}
+.tg img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;margin-bottom:10px}.tg b{display:block;font-size:15px;line-height:1.25;min-height:38px}.tg small{display:block;font:400 22px 'Rozha One';color:var(--a);margin-top:4px}.tg em{display:block;font-size:11px;color:var(--m);margin-top:2px}
+.tg:hover{box-shadow:0 0 0 3px #f29a71}.tg[aria-pressed=true]{background:#ffe2d2;box-shadow:0 0 0 3px var(--a)}.tg[aria-pressed=true]:after{content:"No saco ✓";position:absolute;top:36px;right:18px;background:var(--a);color:#fff;font-size:12px;font-weight:700;padding:3px 8px;border-radius:3px}
+.bag{margin:30px 5vw 0 0;background:#fffaf4;color:var(--i);border-radius:6px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,.9fr);gap:24px;align-items:center}
+.bag-h .k{color:var(--a)}.tot{font-size:18px}.tot b{font:400 52px 'Rozha One';color:var(--a)}#bl{list-style:none;font-size:15px}#bl li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--l);padding:5px 0}#bl li.em{color:var(--m);font-style:italic;border:0}
+.ck{display:block;font-size:14px;color:var(--m);margin-bottom:12px}.ck input{accent-color:var(--a);margin-right:6px}.bag .bt{width:100%;text-align:center}
+.mr{padding:110px 5vw}.mr-h{margin-bottom:30px}.mg{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}.mg figure{overflow:hidden;border-radius:6px}.mg figure:nth-child(even){margin-top:36px}.mg img{width:100%;aspect-ratio:9/15;object-fit:cover}
+.ex{display:grid;grid-template-columns:minmax(0,.45fr) minmax(0,.45fr) minmax(0,1fr);gap:3vw;padding:100px 5vw;background:var(--l);align-items:center}.ex img{border-radius:6px}.ex p:not(.k){color:var(--m);font-size:18px;margin:14px 0 24px}
+.fq{max-width:860px;margin:0 auto;padding:100px 5vw}.fq h2{margin-bottom:20px}.fq details{border-bottom:1px solid var(--l);padding:18px 0}.fq summary{font:400 22px 'Rozha One';cursor:pointer}.fq p{color:var(--m);margin-top:8px}
+.fin{text-align:center;padding:110px 5vw;background:var(--a);color:#fff}.fin em{color:var(--i)}.fin h2{max-width:900px;margin:0 auto 34px;font-size:clamp(38px,5vw,76px)}.fin .bt{background:var(--i)}
+.ft{background:var(--i);color:#ecdccd;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft-brand{font:400 26px 'Rozha One';color:#f29a71}.ft h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#f29a71;margin-bottom:12px}
+.ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
+@media (max-width:900px){.hero,.ex,.bag{grid-template-columns:1fr}.ht{right:0}.mg{grid-template-columns:repeat(4,minmax(0,1fr))}.ft-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
