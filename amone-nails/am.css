@@ -17,7 +17,7 @@ html.js .hero h1{opacity:0;letter-spacing:.12em;transition:opacity 1.2s,letter-s
 .who{font:400 28px 'Marcellus';color:var(--r)}.nm,.hand select{font:inherit;padding:11px 12px;border-radius:3px;border:1px solid #ffffff33;background:#ffffff12;color:#fff}.hand select option{color:var(--i)}
 .pr{font:400 46px 'Marcellus';margin-top:auto}.was{color:#c9b2ae;text-decoration:line-through;min-height:26px}.was:empty{text-decoration:none}
 .link{display:grid;place-items:center}.link span{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--a);font:400 30px 'Marcellus'}
-.tot{background:var(--p);color:var(--i);border-radius:6px;padding:24px}.tot .k{color:var(--a)}.tot .big{font:400 56px 'Marcellus';line-height:1}.sv{color:var(--a);font-weight:700;min-height:28px;margin:8px 0 18px}.tot .bt{width:100%;text-align:center}.nt{font-size:13px;color:var(--m);margin-top:10px}
+.tot{background:var(--p);color:var(--i);border-radius:6px;padding:24px}.tot .k{color:var(--a)}.tot .ttl{font:400 56px 'Marcellus';line-height:1}.sv{color:var(--a);font-weight:700;min-height:28px;margin:8px 0 18px}.tot .bt{width:100%;text-align:center}.nt{font-size:13px;color:var(--m);margin-top:10px}
 .pf{max-width:420px;margin:50px auto 0;border-radius:6px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 30px 60px #0008}
 .am.over .pf,.am.over .was{display:none}
 .mn{padding:110px 5vw}.mn-h{max-width:700px;margin-bottom:40px}.mn-h p:not(.k){color:var(--m);font-size:18px;margin-top:12px}
