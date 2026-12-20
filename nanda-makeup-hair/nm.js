@@ -1,0 +1,6 @@
+(()=>{const D=window.NM,im=[...document.querySelectorAll('.ph img')],tb=[...document.querySelectorAll('.tb')],tn=document.getElementById('tn'),tp=document.getElementById('tp'),ct=document.getElementById('ct'),go=document.getElementById('go');let i=0;
+function show(n){const prev=i;i=(n+im.length)%im.length;im.forEach((x,k)=>{x.classList.remove('on','out');if(k===prev&&k!==i)x.classList.add('out')});im[i].loading='eager';void im[i].offsetWidth;im[i].classList.add('on');
+tb.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const w=D.w[i];tn.textContent=w.n;tp.textContent=w.p;ct.textContent=(i+1)+' / '+im.length;
+go.href='https://wa.me/258'+D.phone+'?text='+encodeURIComponent('Olá Nanda! Vi o vosso site e quero a '+w.n.toLowerCase()+(/MT/.test(w.p)?' ('+w.p+')':'')+' que a Orlanda mostrou. Ainda está disponível?')}
+document.getElementById('nx').addEventListener('click',()=>show(i+1));document.getElementById('pv').addEventListener('click',()=>show(i-1));tb.forEach((b,k)=>b.addEventListener('click',()=>show(k)));
+let x0=null;const ph=document.getElementById('ph');ph.addEventListener('pointerdown',e=>x0=e.clientX);ph.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40)show(i+(e.clientX<x0?1:-1));x0=null});show(0);})();
