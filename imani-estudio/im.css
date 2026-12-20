@@ -21,8 +21,8 @@ html.js .hero h1{animation:fd 1.2s ease both}@keyframes fd{from{opacity:0;letter
 .ck{display:block;margin:18px 0;color:#ddd}.ck input{accent-color:var(--g);margin-right:8px}
 .out{border-left:2px solid var(--g);padding-left:14px;margin:20px 0 26px}.out p{font-size:18px}.out b{color:var(--g)}
 .cl .bt{background:var(--g);color:var(--i)}.cl .bt:hover{background:#fff}
-.cal{background:#352a20;border-radius:4px;padding:22px}.cal-h{font:500 26px 'Cormorant Garamond';margin-bottom:12px;text-transform:capitalize}
-.cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal-g span{aspect-ratio:1;display:grid;place-items:center;font-size:14px;border-radius:3px;color:#cfc3b4;transition:background .3s,color .3s}
+.cal{background:#352a20;border-radius:4px;padding:22px}.cal-h{font:500 26px 'Cormorant Garamond';margin-bottom:12px}
+.cal-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.cal-g span{height:36px;display:grid;place-items:center;font-size:14px;border-radius:3px;color:#cfc3b4;transition:background .3s,color .3s}
 .cal-g .wd{aspect-ratio:auto;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#988b7c}
 .cal-g .d1{background:#fff;color:var(--i);font-weight:700}.cal-g .du{background:#b98a4b55;color:#fff}.cal-g .mt{background:var(--g);color:var(--i);font-weight:700}
 .lgd{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:#cfc3b4}.lgd span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}

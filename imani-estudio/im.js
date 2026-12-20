@@ -5,7 +5,7 @@ const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+Stri
 const fmt=d=>d.toLocaleDateString('pt-PT',{day:'numeric',month:'long'});const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
 const now=new Date();now.setHours(12,0,0,0);dia.value=ymd(add(now,1));dia.min=ymd(now);
 function cal(d0,dA,dB,dM){cg.innerHTML='';const first=new Date(d0.getFullYear(),d0.getMonth(),1),end=add(dB,1);
- ch.textContent=first.toLocaleDateString('pt-PT',{month:'long',year:'numeric'})+(dB.getMonth()!==d0.getMonth()?' e seguinte':'');
+ const mt=first.toLocaleDateString('pt-PT',{month:'long',year:'numeric'});ch.textContent=mt[0].toUpperCase()+mt.slice(1)+(dB.getMonth()!==d0.getMonth()?' e o mês seguinte':'');
  ['seg','ter','qua','qui','sex','sáb','dom'].forEach(w=>{const s=document.createElement('span');s.className='wd';s.textContent=w;cg.appendChild(s)});
  const pad=(first.getDay()+6)%7;for(let i=0;i<pad;i++)cg.appendChild(document.createElement('span'));
  const last=new Date(end.getFullYear(),end.getMonth()+1,0);for(let d=new Date(first);d<=last;d=add(d,1)){const s=document.createElement('span');s.textContent=d.getDate();
