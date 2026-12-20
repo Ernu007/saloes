@@ -1,0 +1,5 @@
+(()=>{const D=window.DR,fo=[...document.querySelectorAll('.fo')],rr=document.getElementById('rr'),fd=document.getElementById('fade'),ln=document.getElementById('ln'),fn=document.getElementById('fn'),ft=document.getElementById('ft'),go=document.getElementById('go');
+const order=[0,4,1,2,3];/* régua de baixo para cima: zero, taper, low, mid, high */let cur=2;
+function msg(){const f=D.f[cur],c=document.querySelector('input[name=lc]:checked').value==='c';go.href='https://wa.me/258'+D.phone+'?text='+encodeURIComponent('Olá Derula! Vi o vosso site e quero um '+f.n.toLowerCase()+(c?', ao domicílio. Estou no bairro: ':', na barbearia. Que horas têm vaga?'))}
+function set(i){cur=i;const y=Math.round(D.f[i].y*380);fd.setAttribute('y',y);ln.setAttribute('y1',y);ln.setAttribute('y2',y);fo.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));fn.textContent=D.f[i].n;ft.textContent=D.f[i].t;rr.value=order.indexOf(i);msg()}
+fo.forEach((b,k)=>b.addEventListener('click',()=>set(k)));rr.addEventListener('input',()=>set(order[+rr.value]));document.querySelectorAll('input[name=lc]').forEach(r=>r.addEventListener('change',msg));set(2);})();
