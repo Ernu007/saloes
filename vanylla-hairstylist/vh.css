@@ -1,0 +1,39 @@
+:root{--p:#fbf3f1;--i:#1e1216;--a:#c8285f;--d:#8f1d44;--m:#6c5a60;--l:#f3e2e3;--f:#e9a8bb}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--p);color:var(--i);font:400 17px/1.6 'DM Sans',sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2{font-family:'Instrument Serif',serif;font-weight:400;line-height:1}h2{font-size:clamp(38px,4.6vw,66px)}em{color:var(--a)}
+.k{font:700 12px 'DM Sans';letter-spacing:.22em;text-transform:uppercase;color:var(--a);margin-bottom:14px}
+.bt{display:inline-block;background:var(--i);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:3px;border:0;transition:background .3s}.bt:hover{background:var(--a)}.bt.big{padding:15px 26px}.bt:focus-visible,button:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.hd{position:fixed;inset:0 0 auto;z-index:10;display:flex;gap:24px;align-items:center;padding:14px 5vw;color:#fff;background:linear-gradient(#1e121699,#0000)}
+.lo{font:400 32px 'Instrument Serif';text-decoration:none;margin-right:auto}.lo i{color:var(--f)}.hd nav{display:flex;gap:22px}.hd nav a{text-decoration:none;font-weight:600;font-size:15px}.hd .bt{background:var(--a)}
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:120px 5vw 70px;color:#fff;overflow:hidden}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1e1216ee 0,#1e121699 45%,#0000 75%)}
+.hx{position:relative;z-index:1;max-width:720px}.hero h1{font-size:clamp(54px,7.4vw,124px)}.hero h1 span{display:block}.hero h1 em{color:var(--f);display:block}
+html.js .hero h1>*{animation:up 1s cubic-bezier(.2,.8,.2,1) both}html.js .hero h1>*:nth-child(2){animation-delay:.12s}html.js .hero h1>*:nth-child(3){animation-delay:.24s}@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.lead{font-size:20px;max-width:540px;margin:22px 0 30px;color:#f4e6ea}
+.agenda{position:absolute;z-index:1;right:5vw;top:120px;background:var(--p);color:var(--i);padding:14px 18px;border-radius:3px;max-width:230px;transform:rotate(3deg);box-shadow:0 18px 40px #0005}.agenda b{display:block;font:400 28px 'Instrument Serif';color:var(--a)}
+.cb{padding:110px 5vw 90px;position:relative}.cb-h{max-width:780px}.cb-h p:not(.k){color:var(--m);font-size:19px;margin-top:14px}
+.sw{display:inline-flex;margin-top:34px;border:1px solid var(--i);border-radius:3px;overflow:hidden}.sw button{font:700 16px 'DM Sans';padding:12px 22px;border:0;background:none;color:var(--i);cursor:pointer}.sw button small{display:block;font-weight:400;font-size:12px;opacity:.7}.sw button[aria-selected=true]{background:var(--i);color:#fff}
+.rail{height:6px;border-radius:3px;background:linear-gradient(90deg,#b98a5a,#e8c898,#b98a5a);margin:50px 0 0;box-shadow:0 4px 10px #0002}
+.rack{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;align-items:start}.rack[hidden]{display:none!important}#re{grid-template-columns:repeat(3,minmax(0,1fr));max-width:760px}
+.tag{position:relative;background:#fff;border:0;border-radius:4px;padding:8px 8px 12px;text-align:left;cursor:pointer;transform-origin:50% -26px;box-shadow:0 14px 30px #1e121622;margin-top:34px;font:inherit;color:inherit;transition:box-shadow .3s}
+html.js .tag{animation:sw 3.4s ease-in-out var(--d) infinite alternate}@keyframes sw{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.hook{position:absolute;left:50%;top:-34px;width:22px;height:36px;margin-left:-11px;border:3px solid #9b7a55;border-bottom:0;border-radius:11px 11px 0 0}
+.tag img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}.tag b{display:block;font-size:14px;line-height:1.3;margin-top:8px}.tag i{display:block;font-style:normal;font:400 22px 'Instrument Serif';color:var(--a)}
+.tag[aria-pressed=true]{box-shadow:0 0 0 3px var(--a),0 18px 40px #c8285f44;animation-play-state:paused}
+.tk{margin-top:40px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 30px;background:var(--i);color:#fff;padding:26px 30px;border-radius:4px}
+.tk-k{grid-column:1;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--f)}.tk-n{grid-column:1;font:400 34px 'Instrument Serif'}.tk-p{grid-column:1;color:#e9d9de}.tk .bt{grid-column:2;grid-row:1/4;background:var(--a)}.tk .bt:hover{background:#fff;color:var(--i)}
+.nt{margin-top:14px;color:var(--m);font-size:15px}
+.rz{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:5vw;align-items:center;padding:100px 5vw;background:var(--l)}
+.rz ul{list-style:none;margin:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}.rz li{background:#fff;padding:12px 14px;border-radius:3px;font-weight:600}.rz li:before{content:"✦ ";color:var(--a)}.rz p{color:var(--m);font-size:18px}
+.rz figure{max-width:420px;justify-self:center;transform:rotate(-2deg)}.rz img{border-radius:4px;box-shadow:0 30px 60px #1e121640}
+.gl{padding:110px 5vw}.gl-h{margin-bottom:34px}.gg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.gg figure{position:relative;overflow:hidden;border-radius:4px}.gg figure:nth-child(odd){margin-top:40px}
+.gg img{width:100%;aspect-ratio:3/4.3;object-fit:cover;transition:transform .8s}.gg figure:hover img{transform:scale(1.06)}.gg figcaption{position:absolute;left:6px;bottom:6px;background:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:3px}
+.tu{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:5vw;align-items:center;padding:0 5vw 100px}.tu figure{max-width:340px}.tu img{border-radius:4px}.tu p:not(.k){color:var(--m);font-size:19px;margin:14px 0 24px;max-width:520px}
+.av{background:var(--a);color:#fff;padding:34px 5vw;text-align:center;font-size:20px}.av b{font-family:'Instrument Serif';font-weight:400;font-size:30px;display:block}
+.on{padding:110px 5vw;text-align:center}.on p:not(.k){color:var(--m);font-size:19px;margin:16px 0 28px}
+.ft{background:var(--i);color:#f1e3e7;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft-brand{font:400 34px 'Instrument Serif';color:var(--f)}.ft h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--f);margin-bottom:12px}
+.ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
+@media (max-width:900px){.hd nav{display:none}.rack{grid-template-columns:repeat(2,minmax(0,1fr))!important}.agenda{position:relative;top:auto;right:auto;margin-top:20px}.hero{flex-direction:column;align-items:flex-start;justify-content:flex-end}.rz,.tu{grid-template-columns:1fr}.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.tk{grid-template-columns:1fr}.tk .bt{grid-column:1;grid-row:auto}.ft-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
