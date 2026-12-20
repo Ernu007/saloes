@@ -1,0 +1,41 @@
+:root{--p:#f6f1ea;--i:#22172a;--a:#5a2d6e;--g:#c9a85a;--m:#655b68;--l:#e8dfd3}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--p);color:var(--i);font:400 17px/1.6 'Jost',sans-serif}img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:'Cinzel',serif;font-weight:500;line-height:1.08}h2{font-size:clamp(30px,3.8vw,54px)}em{color:var(--a);font-style:normal}
+.k{font:500 12px 'Jost';letter-spacing:.28em;text-transform:uppercase;color:var(--a);margin-bottom:14px}
+.bt{display:inline-block;background:var(--a);color:#fff;text-decoration:none;font-weight:500;padding:12px 20px;border-radius:3px;transition:background .3s}.bt:hover{background:var(--i)}.bt.big{padding:15px 26px}
+.bt:focus-visible,.gm:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.hd{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#f6f1eaee;backdrop-filter:blur(8px)}
+.lo{font:500 22px 'Cinzel';text-decoration:none}.lo i{color:var(--a);font-style:normal}
+.hero{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:5vw;align-items:center;padding:40px 5vw 70px}
+.hf{max-width:420px;justify-self:center;position:relative}.hf img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:210px 210px 4px 4px}
+.hf:after{content:"";position:absolute;inset:-14px;border:1px solid var(--g);border-radius:224px 224px 8px 8px;pointer-events:none}
+.hero h1{font-size:clamp(48px,6vw,96px)}html.js .hero h1{animation:rv 1.2s cubic-bezier(.2,.8,.2,1) both}@keyframes rv{from{clip-path:inset(0 0 100% 0);transform:translateY(30px)}to{clip-path:inset(0);transform:none}}
+.lead{font-size:20px;color:var(--m);max-width:520px;margin:24px 0 30px}
+.sv{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;padding:26px 5vw;background:var(--i);color:#efe6f2;font-size:16px;letter-spacing:.04em}
+.cr{padding:110px 5vw;text-align:center}.cr-h{max-width:720px;margin:0 auto}.cr-h p:not(.k){color:var(--m);font-size:19px;margin-top:14px}
+.crown{width:min(620px,100%);margin:40px auto 10px;display:block;overflow:visible}.cb-line{fill:#efe4cf;stroke:var(--g);stroke-width:3;stroke-linejoin:round}
+.gm{cursor:pointer;transition:transform .3s}.gm path{fill:#fff;stroke:var(--a);stroke-width:2.5;transition:fill .3s}.gm .fc{fill:none;stroke-width:1.2;opacity:.6}
+.gm text{font:500 15px 'Cinzel';fill:var(--i);text-anchor:middle}.gm:hover path:first-child{fill:#eadff0}.gm.on path:first-child{fill:var(--a)}.gm.on .fc{stroke:#fff}
+html.js .gm.on{animation:sh 2.4s ease-in-out infinite}@keyframes sh{50%{opacity:.82}}
+.cards{position:relative;max-width:900px;margin:20px auto 34px;min-height:340px}
+.cb{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:34px;align-items:center;text-align:left;background:#fff;border:1px solid var(--l);border-radius:4px;padding:22px;position:absolute;inset:0;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .4s,transform .5s,visibility .4s}
+.cb.on{opacity:1;visibility:visible;transform:none;position:relative}.cb img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;max-height:300px}
+.noimg{aspect-ratio:4/5;max-height:300px;display:grid;place-items:center;background:var(--l);font:500 70px 'Cinzel';color:var(--a);border-radius:3px}
+.cb h3{font-size:clamp(22px,2.2vw,30px);margin-bottom:10px}.cb p:not(.k){color:var(--m)}.cb .pr{font:500 46px 'Cinzel';color:var(--a)!important;margin-top:16px}.cb .pr small{font-size:16px}
+.lp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.55fr);gap:5vw;padding:110px 5vw;background:var(--i);color:#fff;align-items:center}.lp .k,.lp em{color:var(--g)}
+.lp p:not(.k){color:#d8cfdc;font-size:18px;margin:14px 0}.lp figure img{border-radius:4px;width:100%;aspect-ratio:9/14;object-fit:cover}
+.dz{margin:28px 0 10px}.dz span{display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--g)}.dz b{font:500 clamp(70px,9vw,140px)/1 'Cinzel';display:block}.dz small{color:#bdb2c2}
+#yr{width:100%;max-width:440px;accent-color:var(--g);height:28px}.yrs{display:flex;justify-content:space-between;max-width:440px;font-size:13px;color:#bdb2c2;margin-bottom:20px}
+.nt{font-size:15px!important;border-left:2px solid var(--g);padding-left:12px}.lp .bt{background:var(--g);color:var(--i);margin-top:10px}.lp .bt:hover{background:#fff}
+.gl{padding:100px 5vw}.gl-h{margin-bottom:30px}.gg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.gg figure{position:relative;overflow:hidden;border-radius:4px}.gg figure:nth-child(odd){margin-top:40px}
+.gg img{width:100%;aspect-ratio:3/4.6;object-fit:cover;transition:transform .6s}.gg figure:hover img{transform:scale(1.05)}.gg figcaption{position:absolute;left:8px;right:8px;bottom:8px;background:#fff;font-size:11px;padding:3px 7px;border-radius:3px}
+.ps{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:5vw;padding:90px 5vw;background:var(--l);align-items:center}.ps img{border-radius:4px;max-height:640px;width:auto;margin:auto}.ps p:not(.k){color:var(--m);font-size:19px;margin-top:14px}
+.ch{text-align:center;padding:100px 5vw}.ch p:not(.k){color:var(--m);font-size:19px;margin:14px 0 26px}
+.fq{max-width:860px;margin:0 auto;padding:40px 5vw 100px}.fq h2{margin-bottom:20px}.fq details{border-bottom:1px solid var(--l);padding:18px 0}.fq summary{font:500 20px 'Cinzel';cursor:pointer}.fq p{color:var(--m);margin-top:8px}
+.fin{text-align:center;padding:110px 5vw;background:var(--a);color:#fff}.fin em{color:var(--g)}.fin h2{font-size:clamp(40px,5.6vw,84px);margin-bottom:34px}.fin .bt{background:#fff;color:var(--i)}
+.ft{background:var(--i);color:#ece3ef;padding:70px 5vw 30px}.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ft-brand{font:500 24px 'Cinzel';color:var(--g)}.ft h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
+.ft ul{list-style:none}.ft a{display:block;margin-bottom:6px;opacity:.85}.ft p{opacity:.8}.ft-sign{margin-top:50px;font-size:13px;opacity:.5}
+@media (max-width:900px){.hero,.lp,.ps,.cb{grid-template-columns:1fr}.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.gg figure{margin-top:0!important}.ft-grid{grid-template-columns:1fr}.cards{min-height:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
