@@ -15,7 +15,7 @@ html.js .hg figure{animation:ri 1s cubic-bezier(.2,.8,.2,1) both}html.js .hg .b{
 .pv{padding:110px 5vw;background:var(--i);color:#fff}.pv .k{color:var(--g)}.pv em{color:#f08bab}.pv-h{max-width:760px}.pv-h p:not(.k){color:#dacfcc;font-size:19px;margin-top:14px}
 .pv-ui{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:4vw;margin-top:44px;align-items:start}
 .hand{position:sticky;top:90px}.hand svg{width:100%;height:auto;background:#2a2120;border-radius:4px}
-.fn{fill:#a8705a}.nl{fill:#f2b8c6;stroke:#00000022;stroke-width:1;transition:d .45s cubic-bezier(.2,.8,.2,1)}.tip{fill:#fff}
+.fn{fill:#a8705a}.nl{filter:drop-shadow(0 2px 2px #0003)}.nl{fill:#f2b8c6;stroke:#00000022;stroke-width:1;transition:d .45s cubic-bezier(.2,.8,.2,1)}.tip{fill:#fff}
 .ctl{margin-top:22px}.shp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.shp button{font:700 15px 'DM Sans';background:transparent;color:#fff;border:1px solid #ffffff35;border-radius:3px;padding:11px 4px;cursor:pointer}.shp button.on{background:#f08bab;border-color:#f08bab;color:var(--i)}
 .ln{display:flex;align-items:center;gap:14px;margin:20px 0 10px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#cbbfbc}.ln input{flex:1;accent-color:#f08bab}.ln span{min-width:60px;color:#fff;text-transform:none;letter-spacing:0;font-weight:700}
 .fr{display:block;margin-bottom:22px;color:#ddd}.fr input{accent-color:#f08bab;margin-right:8px}.pv .bt{background:#f08bab;color:var(--i)}.pv .bt:hover{background:#fff}
