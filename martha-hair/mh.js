@@ -1,0 +1,6 @@
+(()=>{const D=window.MH,hb=[...document.querySelectorAll('.hd-b')],im=[...document.querySelectorAll('.ph img')],vn=document.getElementById('vn'),vd=document.getElementById('vd'),dots=document.getElementById('dots'),go=document.getElementById('go');let s=1,j=0;
+function msg(){const o=document.querySelector('input[name=o]:checked').value;go.href='https://wa.me/258'+D.phone+'?text='+encodeURIComponent('Olá Martha! Vi o vosso site e quero '+o+': prótese estilo '+D.s[s].n.toLowerCase()+' (como a foto '+(j+1)+'). Quando posso ir?')}
+function show(){const L=im.filter(x=>+x.dataset.s===s);im.forEach(x=>x.classList.remove('on'));if(L[j]){L[j].loading='eager';L[j].classList.add('on')}
+dots.innerHTML='';L.forEach((x,k)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Foto '+(k+1));b.setAttribute('aria-pressed',k===j);const t=document.createElement('img');t.src=x.src;t.alt='';b.appendChild(t);b.addEventListener('click',()=>{j=k;show()});dots.appendChild(b)});msg()}
+function pick(i){s=i;j=0;hb.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===s));vn.textContent=D.s[s].n;vd.textContent=D.s[s].d+'. Personalizada e aplicada no salão.';show()}
+hb.forEach(b=>b.addEventListener('click',()=>pick(+b.dataset.i)));document.querySelectorAll('input[name=o]').forEach(r=>r.addEventListener('change',msg));pick(1);})();
