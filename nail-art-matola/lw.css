@@ -13,7 +13,7 @@ html.js .hg img{opacity:0;transform:translateY(50px);transition:opacity .9s,tran
 .fx{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4vw;padding:110px 5vw;background:var(--b);align-items:center}
 .fx-t p:not(.k):not(.count){color:var(--m);font-size:19px;margin:16px 0 22px}.ctl{display:flex;gap:10px;flex-wrap:wrap}.count{margin-top:20px;font-size:18px}.count b{font:400 44px 'Yeseva One';color:var(--a);margin-right:6px}
 .eye{background:#fff;border-radius:12px;padding:16px;box-shadow:0 30px 60px #9b2f6a22}.eye svg{width:100%;height:auto;touch-action:manipulation}
-#lashes line{stroke:#140b08;stroke-width:3.4;stroke-linecap:round;animation:ln .35s cubic-bezier(.2,.8,.2,1) both}@keyframes ln{from{opacity:0;transform:scale(.2)}}
+#lashes path{fill:none;stroke:#140b08;stroke-width:2.6;stroke-linecap:round;animation:ln .35s cubic-bezier(.2,.8,.2,1) both}@keyframes ln{from{opacity:0;transform:scale(.2)}}
 .lg{grid-column:span 2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.lg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
 .tp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.5fr);gap:30px;padding:110px 5vw}.tp-h{grid-column:span 2;margin-bottom:10px}.tys{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .ty{font:700 16px 'Mulish';padding:10px 20px;border-radius:3px;border:2px solid var(--i);background:none;color:inherit;cursor:pointer}.ty[aria-pressed=true]{background:var(--i);color:#fff}
