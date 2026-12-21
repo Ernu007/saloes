@@ -36,7 +36,7 @@
     revealEls.forEach(function(el){ el.classList.add('in'); });
   }
 
-  /* ===================== Diagnostico Dreamz (mecanismo unico) ===================== */
+  /* ===================== Diagnóstico Dreamz (mecanismo unico) ===================== */
   var diag = document.querySelector('.diag-box');
   if (diag){
     var steps = Array.prototype.slice.call(diag.querySelectorAll('.diag-step'));
@@ -49,30 +49,30 @@
     var MATRIX = {
       cabelo: {
         label: 'Cabelo',
-        hidratar:  { service:'Halal Smoothing hidratante', brand:'Strictly Curls', tip:'para fios com definicao e brilho natural' },
+        hidratar:  { service:'Halal Smoothing hidratante', brand:'Strictly Curls', tip:'para fios com definição e brilho natural' },
         alisar:    { service:'Alisamento e Brushing', brand:'Mizani', tip:'para um liso que dura e protege a fibra' },
-        brilho:    { service:'Coloracao e Highlights', brand:'Mizani', tip:'para cor viva com cuidado profissional' },
-        relaxar:   { service:'Lavagem e tratamento capilar', brand:'Strictly Curls', tip:'um momento so teu, do coro cabeludo as pontas' }
+        brilho:    { service:'Coloração e Highlights', brand:'Mizani', tip:'para cor viva com cuidado profissional' },
+        relaxar:   { service:'Lavagem e tratamento capilar', brand:'Strictly Curls', tip:'um momento só teu, do couro cabeludo às pontas' }
       },
       unhas: {
         label:'Unhas e pes',
-        hidratar:  { service:'Pedicure spa completa', brand:'Sorbet', tip:'pes renovados com esfoliacao e hidratacao' },
-        alisar:    { service:'Manicure com alinhamento perfeito', brand:'Sorbet', tip:'cuticulas tratadas e verniz duradouro' },
+        hidratar:  { service:'Pedicure spa completa', brand:'Sorbet', tip:'pés renovados com esfoliação e hidratação' },
+        alisar:    { service:'Manicure com alinhamento perfeito', brand:'Sorbet', tip:'cutículas tratadas e verniz duradouro' },
         brilho:    { service:'Verniz gel com brilho prolongado', brand:'Sorbet', tip:'cor intensa que acompanha o teu ritmo' },
-        relaxar:   { service:'Manicure e pedicure a dois', brand:'Sorbet', tip:'ideal para relaxar de maos e pes ao mesmo tempo' }
+        relaxar:   { service:'Manicure e pedicure a dois', brand:'Sorbet', tip:'ideal para relaxar de mãos e pés ao mesmo tempo' }
       },
       rosto: {
         label:'Rosto e pele',
         hidratar:  { service:'Limpeza facial profunda', brand:'CeraVe', tip:'pele visivelmente mais luminosa e hidratada' },
-        alisar:    { service:'Dermaplaning', brand:'La Roche-Posay', tip:'textura macia e produtos com absorcao total' },
-        brilho:    { service:'Limpeza facial com mascara iluminadora', brand:'La Roche-Posay', tip:'efeito glow para o teu proximo evento' },
-        relaxar:   { service:'Limpeza facial calmante', brand:'CeraVe', tip:'para peles sensiveis que precisam de uma pausa' }
+        alisar:    { service:'Dermaplaning', brand:'La Roche-Posay', tip:'textura macia e produtos com absorção total' },
+        brilho:    { service:'Limpeza facial com mascara iluminadora', brand:'La Roche-Posay', tip:'efeito glow para o teu próximo evento' },
+        relaxar:   { service:'Limpeza facial calmante', brand:'CeraVe', tip:'para peles sensíveis que precisam de uma pausa' }
       },
       corpo: {
         label:'Corpo e spa',
-        hidratar:  { service:'Spa corporal hidratante', brand:'CeraVe', tip:'pele do corpo nutrida da cabeca aos pes' },
-        alisar:    { service:'Massagem de relaxamento muscular', brand:'CeraVe', tip:'alivio para tensao do dia a dia' },
-        brilho:    { service:'Combo spa e maquilhagem', brand:'Sorbet', tip:'pronta para brilhar em qualquer ocasiao' },
+        hidratar:  { service:'Spa corporal hidratante', brand:'CeraVe', tip:'pele do corpo nutrida da cabeça aos pés' },
+        alisar:    { service:'Massagem de relaxamento muscular', brand:'CeraVe', tip:'alívio para tensão do dia a dia' },
+        brilho:    { service:'Combo spa e maquilhagem', brand:'Sorbet', tip:'pronta para brilhar em qualquer ocasião' },
         relaxar:   { service:'Massagem e spa completo', brand:'CeraVe', tip:'o teu momento de pausa total' }
       }
     };
@@ -117,7 +117,7 @@
         resultBox.querySelector('.r-service').textContent = pick.service;
         resultBox.querySelector('.r-brand').textContent = 'Boutique: ' + pick.brand;
         resultBox.querySelector('.r-tip').textContent = pick.tip + '.';
-        var msg = 'Ola! Fiz o Diagnostico Dreamz no site e recomendaram-me ' + pick.service + ' com produtos ' + pick.brand + '. Quero marcar.';
+        var msg = 'Olá! Fiz o Diagnóstico Dreamz no site e recomendaram-me ' + pick.service + ' com produtos ' + pick.brand + '. Quero marcar.';
         var a = resultBox.querySelector('.btn');
         if (a) a.href = 'https://wa.me/258845555940?text=' + encodeURIComponent(msg);
       }
