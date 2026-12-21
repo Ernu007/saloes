@@ -27,6 +27,13 @@
   const card = document.getElementById('qcard');
   const go = document.getElementById('go');
   const bt = document.getElementById('bt');
+  const heroQuizBtn = document.getElementById('heroQuizBtn');
+
+  if (heroQuizBtn) heroQuizBtn.addEventListener('click', () => {
+    const q = document.getElementById('quiz');
+    if (q) q.scrollIntoView({ behavior: 'smooth' });
+  });
+
   if (!card || !go || !bt) return;
 
   function waLink(text) {
