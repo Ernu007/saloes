@@ -19,24 +19,36 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%231a1420%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%2730%27%20text-anchor%3D%27middle%27%20fill%3D%27%238b5cf6%27%3ED%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dm.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dm.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NailSalon", "name": "Deisymira Nails", "image": "assets/ig-01.webp", "url": "https://ernu007.github.io/saloes/deisymira-nails/", "address": {"@type": "PostalAddress", "streetAddress": "Av. Mahomed Siad Barre, nº 508", "addressLocality": "Maputo", "addressCountry": "MZ"}, "sameAs": ["https://www.instagram.com/deisymira_nails"]}</script>
 </head>
 <body>
 <header class="hd">
   <a class="lo" href="#"><b>Deisymira</b> Nails</a>
-  <span class="br">Nail Artist · Educator · Acrylic only</span>
-  <a class="bt" href="https://wa.me/message/NMQRQLTUN3BTO1" target="_blank" rel="noopener">WhatsApp</a>
+  <nav class="hd-nav">
+    <a href="#escolha">Marcar / Curso</a>
+    <a href="#galeria">Trabalhos</a>
+    <a href="#onde">Onde estamos</a>
+  </nav>
+  <a class="wa-dot" href="https://wa.me/message/NMQRQLTUN3BTO1" target="_blank" rel="noopener" aria-label="Abrir WhatsApp da Deisymira Nails">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.6 1.9 6.6L3 29l7.2-2.1c1.9 1 4.1 1.6 6.4 1.6 7 0 12.7-5.6 12.7-12.5C29 8.6 23 3 16 3zm0 22.8c-2 0-4-.5-5.6-1.5l-.4-.2-4.3 1.2 1.2-4.1-.3-.4a10.2 10.2 0 0 1-1.7-5.6C5 10 10 5 16 5c6 0 10.7 4.9 10.7 10.5S22 25.8 16 25.8z"/><path d="M21.5 18.1c-.3-.2-1.9-1-2.2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6 0-.2-.7-1.8-1-2.4-.3-.6-.5-.6-.7-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1 2.9 1.2 3.1c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5z"/></svg>
+  </a>
 </header>
 
 <section class="hero">
-  <img class="hb" src="assets/ig-01.webp" alt="Unhas acrílicas com nail art de corações feitas pela Deisymira Nails" width="350" height="424">
+  <p class="side-k">Nail Artist &middot; Educator &middot; Acrylic only</p>
+  <div class="word" aria-hidden="true">Deisy</div>
+  <figure class="hero-ph">
+    <img src="assets/ig-01.webp" alt="Unhas acrílicas com nail art de corações feitas pela Deisymira Nails" width="1200" height="1620" fetchpriority="high">
+  </figure>
   <div class="hx">
-    <p class="k">Deisymira Nails · Maputo</p>
     <h1>Unhas que <em>contam uma história</em></h1>
-    <p class="lead">Corações pintados à mão, pedrarias, cromado e glitter holográfico em unhas 100% acrílicas. Deisy é nail artist e também educator, por isso aqui decides se queres marcar umas unhas novas ou aprender a fazê-las.</p>
-    <a class="bt big" href="#escolha">Ver as opções</a>
+    <p class="lead">Corações pintados à mão, pedrarias, cromado e glitter holográfico em unhas 100% acrílicas. Deisy é nail artist e também educator.</p>
+  </div>
+  <div class="mec" role="group" aria-label="Escolher entre marcar unhas ou curso">
+    <button class="mec-btn" id="btn-fazer" aria-pressed="true" type="button"><span class="mi">01</span>Quero fazer as unhas</button>
+    <button class="mec-btn" id="btn-aprender" aria-pressed="false" type="button"><span class="mi">02</span>Quero aprender (curso)</button>
   </div>
 </section>
 
@@ -47,11 +59,6 @@
     <p>Um só lugar para quem quer umas unhas novas e para quem quer aprender a técnica com a Deisy.</p>
   </div>
 
-  <div class="mec" role="group" aria-label="Escolher entre marcar unhas ou curso">
-    <button class="mec-btn" id="btn-fazer" aria-pressed="true" type="button">Quero fazer as unhas</button>
-    <button class="mec-btn" id="btn-aprender" aria-pressed="false" type="button">Quero aprender (curso)</button>
-  </div>
-
   <div class="panel show" id="panel-fazer">
     <div class="chips">
       <button class="ch" data-w="coracoes" aria-pressed="false" type="button">Corações</button>
@@ -59,27 +66,30 @@
       <button class="ch" data-w="glitter" aria-pressed="false" type="button">Glitter</button>
       <button class="ch" data-w="cromado" aria-pressed="false" type="button">Cromado</button>
     </div>
-    <div class="cards" id="cards">
-      <div class="cd" style="--o:0" data-w="coracoes">
-        <img src="assets/ig-01.webp" width="350" height="424" alt="Unhas acrílicas com corações vermelhos pintados à mão, Deisymira Nails" loading="lazy">
-        <div><h3>Corações</h3><p class="q">Base nude com corações pintados à mão e pedra em destaque</p><p class="m"></p>
-        <button class="pk" data-i="0" data-l="Corações" aria-pressed="false" type="button">Marcar este estilo</button></div>
+    <div class="track-wrap">
+      <div class="cards" id="cards">
+        <div class="cd" style="--o:0" data-w="coracoes">
+          <img src="assets/ig-01.webp" width="1200" height="1620" alt="Unhas acrílicas com corações vermelhos pintados à mão, Deisymira Nails" loading="lazy">
+          <div><h3>Corações</h3><p class="q">Base nude com corações pintados à mão e pedra em destaque</p><p class="m"></p>
+          <button class="pk" data-i="0" data-l="Corações" aria-pressed="false" type="button">Marcar este estilo</button></div>
+        </div>
+        <div class="cd" style="--o:1" data-w="pedrarias">
+          <img src="assets/ig-02.webp" width="1200" height="1454" alt="Unhas acrílicas cobertas de pedrarias coloridas e glitter dourado, Deisymira Nails" loading="lazy">
+          <div><h3>Pedrarias</h3><p class="q">Pedrarias coloridas e glitter dourado em toda a unha</p><p class="m"></p>
+          <button class="pk" data-i="1" data-l="Pedrarias" aria-pressed="false" type="button">Marcar este estilo</button></div>
+        </div>
+        <div class="cd" style="--o:2" data-w="glitter">
+          <img src="assets/ig-03.webp" width="1200" height="555" alt="Unhas acrílicas francesinha rosa com glitter e pedra, Deisymira Nails" loading="lazy">
+          <div><h3>Glitter</h3><p class="q">Francesinha rosa com glitter e pedra em destaque</p><p class="m"></p>
+          <button class="pk" data-i="2" data-l="Glitter" aria-pressed="false" type="button">Marcar este estilo</button></div>
+        </div>
+        <div class="cd" style="--o:3" data-w="cromado">
+          <img src="assets/ig-04.webp" width="1200" height="884" alt="Unhas acrílicas stiletto com efeito cromado dourado, Deisymira Nails" loading="lazy">
+          <div><h3>Cromado</h3><p class="q">Stiletto com efeito cromado dourado de ponta a ponta</p><p class="m"></p>
+          <button class="pk" data-i="3" data-l="Cromado" aria-pressed="false" type="button">Marcar este estilo</button></div>
+        </div>
       </div>
-      <div class="cd" style="--o:1" data-w="pedrarias">
-        <img src="assets/ig-02.webp" width="350" height="424" alt="Unhas acrílicas cobertas de pedrarias coloridas e glitter dourado, Deisymira Nails" loading="lazy">
-        <div><h3>Pedrarias</h3><p class="q">Pedrarias coloridas e glitter dourado em toda a unha</p><p class="m"></p>
-        <button class="pk" data-i="1" data-l="Pedrarias" aria-pressed="false" type="button">Marcar este estilo</button></div>
-      </div>
-      <div class="cd" style="--o:2" data-w="glitter">
-        <img src="assets/ig-03.webp" width="350" height="162" alt="Unhas acrílicas francesinha rosa com glitter e pedra, Deisymira Nails" loading="lazy">
-        <div><h3>Glitter</h3><p class="q">Francesinha rosa com glitter e pedra em destaque</p><p class="m"></p>
-        <button class="pk" data-i="2" data-l="Glitter" aria-pressed="false" type="button">Marcar este estilo</button></div>
-      </div>
-      <div class="cd" style="--o:3" data-w="cromado">
-        <img src="assets/ig-04.webp" width="220" height="162" alt="Unhas acrílicas stiletto com efeito cromado dourado, Deisymira Nails" loading="lazy">
-        <div><h3>Cromado</h3><p class="q">Stiletto com efeito cromado dourado de ponta a ponta</p><p class="m"></p>
-        <button class="pk" data-i="3" data-l="Cromado" aria-pressed="false" type="button">Marcar este estilo</button></div>
-      </div>
+      <div class="track-dots" id="trackDots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     </div>
     <div class="bar" id="bar" aria-live="polite">
       <div>
@@ -100,17 +110,17 @@
   </div>
 </section>
 
-<section class="gl">
+<section class="gl" id="galeria">
   <div class="gl-h"><p class="k">Feitas por nós</p><h2>Trabalhos <em>reais</em></h2></div>
-  <div class="gg">
-    <figure><img src="assets/ig-01.webp" width="350" height="424" alt="Unhas acrílicas com corações, Deisymira Nails" loading="lazy"><figcaption>Corações</figcaption></figure>
-    <figure><img src="assets/ig-02.webp" width="350" height="424" alt="Unhas acrílicas com pedrarias e glitter dourado, Deisymira Nails" loading="lazy"><figcaption>Pedrarias</figcaption></figure>
-    <figure><img src="assets/ig-03.webp" width="350" height="162" alt="Unhas acrílicas francesinha rosa com glitter, Deisymira Nails" loading="lazy"><figcaption>Glitter</figcaption></figure>
-    <figure><img src="assets/ig-04.webp" width="220" height="162" alt="Unhas acrílicas com efeito cromado dourado, Deisymira Nails" loading="lazy"><figcaption>Cromado</figcaption></figure>
+  <div class="gg-list">
+    <figure class="row"><img src="assets/ig-01.webp" width="1200" height="1620" alt="Unhas acrílicas com corações, Deisymira Nails" loading="lazy"><figcaption><b>Corações</b><span>Pintados à mão, pedra em destaque</span></figcaption></figure>
+    <figure class="row rev"><img src="assets/ig-02.webp" width="1200" height="1454" alt="Unhas acrílicas com pedrarias e glitter dourado, Deisymira Nails" loading="lazy"><figcaption><b>Pedrarias</b><span>Glitter dourado em toda a unha</span></figcaption></figure>
+    <figure class="row"><img src="assets/ig-03.webp" width="1200" height="555" alt="Unhas acrílicas francesinha rosa com glitter, Deisymira Nails" loading="lazy"><figcaption><b>Glitter</b><span>Francesinha rosa com pedra</span></figcaption></figure>
+    <figure class="row rev"><img src="assets/ig-04.webp" width="1200" height="884" alt="Unhas acrílicas com efeito cromado dourado, Deisymira Nails" loading="lazy"><figcaption><b>Cromado</b><span>Stiletto cromado de ponta a ponta</span></figcaption></figure>
   </div>
 </section>
 
-<section class="lc">
+<section class="lc" id="onde">
   <div><p class="k">Onde e quando</p><h2>Vem conhecer <em>o trabalho</em></h2></div>
   <div class="two">
     <article><b>4.281</b><h3>seguidores no Instagram</h3><p>Acompanha o trabalho diário em @deisymira_nails.</p></article>
@@ -135,6 +145,6 @@
 </footer>
 
 <script>window.DM={wa:"https://wa.me/message/NMQRQLTUN3BTO1",labels:["Corações","Pedrarias","Glitter","Cromado"]}</script>
-<script src="dm.js?v=1" defer></script>
+<script src="dm.js?v=2" defer></script>
 </body>
 </html>
