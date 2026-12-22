@@ -1,0 +1,72 @@
+{
+  "business": "Sal & Grafia - Restaurante e Catering",
+  "instagram": "https://www.instagram.com/salegrafia_restaurante/",
+  "files": [
+    {
+      "file": "sal-prato-especial-gochujang.webp",
+      "source_file": "foto1.png",
+      "origin_url": "https://www.instagram.com/salegrafia_restaurante/",
+      "page": "Instagram, destaque Prato Especial",
+      "date": "aprox. abril/maio 2026 (post com 34 semanas à data da recolha, 2026-12-22)",
+      "original_px": [454, 809],
+      "final_px": [1200, 1670],
+      "description": "Prato Especial: frango grelhado ao molho gochujang, batata frita, salada de pepino e cebola roxa.",
+      "section": "Prato Especial",
+      "rights": "Material publicado pelo proprio Sal & Grafia. Captura de ecra recortada para remover o cabecalho e a barra de resposta do Instagram.",
+      "edits": "crop (remove UI do Instagram), upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "sal-mesa-posta-esplanada.webp",
+      "source_file": "foto2.png",
+      "origin_url": "https://www.instagram.com/salegrafia_restaurante/",
+      "page": "Instagram, post de despedida de 2026",
+      "date": "2026-12-19",
+      "original_px": [585, 520],
+      "final_px": [1200, 927],
+      "description": "Mesa posta na esplanada, copos de vinho, guardanapo decorado, vaso com flores secas.",
+      "section": "Hero, Catering",
+      "rights": "Material publicado pelo proprio Sal & Grafia.",
+      "edits": "crop (remove cursor do rato visivel no canto), upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "sal-interior-jardim.webp",
+      "source_file": "foto3.png",
+      "origin_url": "https://www.instagram.com/salegrafia_restaurante/",
+      "page": "Instagram, cartaz Pratos da Semana 14-18 dez",
+      "date": "2026-12-15",
+      "original_px": [291, 294],
+      "final_px": [1200, 1212],
+      "description": "Interior do restaurante com mesas de toalha branca, quadros de arte e vista para o jardim.",
+      "section": "O espaco",
+      "rights": "Material publicado pelo proprio Sal & Grafia.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "sal-equipa-patio.webp",
+      "source_file": "foto4.png",
+      "origin_url": "https://www.instagram.com/salegrafia_restaurante/",
+      "page": "Instagram, video Dia do Cliente",
+      "date": "2026-09-15",
+      "original_px": [441, 783],
+      "final_px": [1200, 2131],
+      "description": "Equipa de garcons e garconete no patio coberto, decorado com luminarias de fibra trancada e vegetacao tropical.",
+      "section": "O espaco, Quem te recebe",
+      "rights": "Material publicado pelo proprio Sal & Grafia, incluindo o logotipo e a legenda 'Vejam... e o nosso cliente favorito!' que fazem parte da propria publicacao.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "sal-cafe-duplo.webp",
+      "source_file": "foto5.png",
+      "origin_url": "https://www.instagram.com/salegrafia_restaurante/",
+      "page": "Instagram",
+      "date": "2026-10-01",
+      "original_px": [585, 488],
+      "final_px": [1200, 1001],
+      "description": "Cafe em copo de vidro duplo com camada de leite condensado, servido em pires com padrao geometrico.",
+      "section": "Para fechar a refeicao",
+      "rights": "Material publicado pelo proprio Sal & Grafia, incluindo o texto 'Vem tomar um cafe!' que faz parte da propria publicacao.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    }
+  ],
+  "note": "Nenhuma imagem foi gerada por inteligencia artificial. Todas as fotografias sao capturas de ecra do Instagram publico do proprio negocio, nunca descarregadas directamente do CDN, sem login efectuado pelo agente."
+}
