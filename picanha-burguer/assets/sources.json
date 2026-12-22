@@ -1,0 +1,57 @@
+{
+  "negocio": "Picanha Burguer",
+  "instagram": "https://www.instagram.com/picanhaburguermoz/",
+  "fotos": [
+    {
+      "ficheiro": "pb-promo-combo-200mzn.webp",
+      "origem": "Instagram @picanhaburguermoz",
+      "pagina": "post \"So aqui no Picanhaburguer\"",
+      "dimensoes_originais": "280x264",
+      "dimensoes_finais": "1200x1131",
+      "descricao": "Combo Batata Frita + 1 Burger Duplo + Refresco 350ml por 200 MZN",
+      "seccao": "configurador / combos",
+      "direitos": "Propriedade da Picanha Burguer, uso ilustrativo em proposta de demonstração GBS"
+    },
+    {
+      "ficheiro": "pb-promo-super-combo-180mzn.webp",
+      "origem": "Instagram @picanhaburguermoz",
+      "pagina": "post \"Super Combo\"",
+      "dimensoes_originais": "278x264",
+      "dimensoes_finais": "1200x1140",
+      "descricao": "Super Combo com hamburguer, queijo, cebola roxa e batata frita por 180 MZN",
+      "seccao": "configurador / combos",
+      "direitos": "Propriedade da Picanha Burguer, uso ilustrativo em proposta de demonstração GBS"
+    },
+    {
+      "ficheiro": "pb-promo-pague1leve2.webp",
+      "origem": "Instagram @picanhaburguermoz",
+      "pagina": "post \"Pague 1 Leve 2\"",
+      "dimensoes_originais": "280x264",
+      "dimensoes_finais": "1200x1131",
+      "descricao": "Promocao Pague 1 Leve 2, burger duplo de carne moida por 150 MZN, stock limitado",
+      "seccao": "configurador / combos",
+      "direitos": "Propriedade da Picanha Burguer, uso ilustrativo em proposta de demonstração GBS"
+    },
+    {
+      "ficheiro": "pb-promo-combo-rei.webp",
+      "origem": "Instagram @picanhaburguermoz",
+      "pagina": "post \"Combo Rei\"",
+      "dimensoes_originais": "280x264 (icone de chat Messenger removido digitalmente por clonagem de textura vizinha, sem alterar o logotipo)",
+      "dimensoes_finais": "1200x1131",
+      "descricao": "Combo Rei, hamburguer duplo 350 MZN ou simples 250 MZN, com batata frita e refrigerante",
+      "seccao": "configurador / combos",
+      "direitos": "Propriedade da Picanha Burguer, uso ilustrativo em proposta de demonstração GBS"
+    },
+    {
+      "ficheiro": "pb-logo-recorte.webp",
+      "origem": "Instagram @picanhaburguermoz",
+      "pagina": "recorte da foto de perfil, cabecalho do Instagram",
+      "dimensoes_originais": "205x225",
+      "dimensoes_finais": "500x549",
+      "descricao": "Logotipo oficial Picanha Burguer (circulo preto e branco com caligrafia da marca)",
+      "seccao": "marca",
+      "direitos": "Propriedade da Picanha Burguer, uso ilustrativo em proposta de demonstração GBS"
+    }
+  ],
+  "nota": "Nao existem fotos reais publicadas separadas por tipo de carne (Picanha/Camarao/Frango/Carne Moida): o configurador usa icone e texto para cada opcao, sem foto de produto por carne, lacuna declarada no relatorio."
+}
