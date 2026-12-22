@@ -27,13 +27,14 @@
     chicken: {
       name: "Chicken Supreme",
       img: "assets/bliss-chicken-supreme.webp",
-      desc: "Peito de frango grelhado, mozzarella, fiambre e r\u00facula, servida com batata frita.",
+      desc: "Peito de frango grelhado, mozzarella, fiambre e r\u00facula, servida com batata frita. Esta ficha t\u00e9cnica j\u00e1 vem desenhada pela pr\u00f3pria Bliss na foto original.",
+      skipMarkers: true,
       ingredients: [
-        { label: "Peito de frango grelhado", x: 46, y: 50 },
-        { label: "Mozzarella", x: 66, y: 32 },
-        { label: "Fiambre", x: 28, y: 40 },
-        { label: "R\u00facula", x: 50, y: 70 },
-        { label: "Batata frita (acompanhamento)", x: 80, y: 78 }
+        { label: "Peito de frango grelhado" },
+        { label: "Mozzarella" },
+        { label: "Fiambre" },
+        { label: "R\u00facula" },
+        { label: "Batata frita (acompanhamento)" }
       ]
     },
     shawarma: {
@@ -87,7 +88,13 @@
 
     var labels = document.getElementById("diagramLabels");
     labels.innerHTML = "";
-    dish.ingredients.forEach(function(ing){
+    if(dish.skipMarkers){
+      var note = document.createElement("div");
+      note.className = "diagram__native-note";
+      note.textContent = "Setas originais da Bliss, publicadas no pr\u00f3prio post.";
+      labels.appendChild(note);
+    }
+    (dish.skipMarkers ? [] : dish.ingredients).forEach(function(ing){
       var dot = document.createElement("div");
       dot.className = "diagram__dot";
       dot.style.left = ing.x + "%";
