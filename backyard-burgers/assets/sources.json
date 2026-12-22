@@ -1,0 +1,85 @@
+{
+  "business": "Backyard Burgers (Backyard Bar & Restaurant)",
+  "instagram": "https://www.instagram.com/backyard_mz/",
+  "files": [
+    {
+      "file": "backyard-torre-10-no-carro.webp",
+      "source_file": "foto1.png",
+      "origin_url": "https://www.instagram.com/p/DgpALLrRLBl/",
+      "page": "Instagram @backyard_mz",
+      "date": "2026-12-07",
+      "original_px": [480, 824],
+      "final_px": [1200, 1900],
+      "description": "Cliente a comer a torre de 10 hamburgueres do Desafio CalordeMoz, dentro do carro.",
+      "section": "Hero",
+      "rights": "Material publicado pelo proprio Backyard Burgers.",
+      "edits": "crop (remove icones de UI do Instagram no rodape), upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "backyard-torre-10-zoom.webp",
+      "source_file": "foto2.png",
+      "origin_url": "https://www.instagram.com/p/DgpALLrRLBl/",
+      "page": "Instagram @backyard_mz",
+      "date": "2026-12-07",
+      "original_px": [440, 794],
+      "final_px": [1200, 2165],
+      "description": "Close-up em corte transversal da torre de 10 hamburgueres do Desafio CalordeMoz.",
+      "section": "Torre empilhada cinematografica",
+      "rights": "Material publicado pelo proprio Backyard Burgers.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "backyard-cliente-petiscando.webp",
+      "source_file": "foto3.png",
+      "origin_url": "https://www.instagram.com/backyard_mz/",
+      "page": "Instagram @backyard_mz, grid principal",
+      "date": "aprox. dezembro 2026",
+      "original_px": [350, 318],
+      "final_px": [1200, 864],
+      "description": "Cliente a petiscar dentro do carro, still de video/reel.",
+      "section": "Prova real",
+      "rights": "Material publicado pelo proprio Backyard Burgers.",
+      "edits": "crop (remove icone de mensagem do Instagram), upscale Lanczos + unsharp mask, recomprimido .webp q88. Icone de reproducao (canto superior direito) permanece visivel: limitacao conhecida, nao removido por risco de distorcer o rosto do cliente."
+    },
+    {
+      "file": "backyard-cheeseburger-boca.webp",
+      "source_file": "foto4.png",
+      "origin_url": "https://www.instagram.com/p/DfzQy2YoJ3y/",
+      "page": "Instagram @backyard_mz",
+      "date": "2026-11-16",
+      "original_px": [353, 445],
+      "final_px": [1200, 1513],
+      "description": "Close-up de duplo cheeseburger com queijo derretido, cliente a dar uma dentada.",
+      "section": "Prova real",
+      "rights": "Material publicado pelo proprio Backyard Burgers.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "backyard-promo-compra2-600mt.webp",
+      "source_file": "foto5.png",
+      "origin_url": "https://www.instagram.com/backyard_mz/",
+      "page": "Instagram @backyard_mz",
+      "date": "aprox. dezembro 2026",
+      "original_px": [350, 376],
+      "final_px": [1200, 1289],
+      "description": "Grafico promocional Compra 2 a 600MT sobreposto a foto real da esplanada e dois hamburgueres com batata frita.",
+      "section": "Promocoes",
+      "rights": "Material publicado pelo proprio Backyard Burgers, incluindo o texto promocional que faz parte da propria publicacao.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "backyard-cliente-ar-livre.webp",
+      "source_file": "foto6.png",
+      "origin_url": "https://www.instagram.com/backyard_mz/",
+      "page": "Instagram @backyard_mz",
+      "date": "aprox. 2026-11-16",
+      "original_px": [353, 376],
+      "final_px": [1200, 1183],
+      "description": "Cliente a comer um hamburguer ao ar livre, com boné e oculos escuros.",
+      "section": "Prova real",
+      "rights": "Material publicado pelo proprio Backyard Burgers.",
+      "edits": "crop (remove icone de reproducao do Instagram), upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    }
+  ],
+  "note": "Nenhuma imagem foi gerada por inteligencia artificial. Todas as fotografias sao capturas de ecra do grid publico do Instagram do proprio negocio, nunca descarregadas directamente do CDN, sem login efectuado pelo agente. As camadas da torre empilhada no mecanismo interativo sao ilustracoes graficas (CSS), nao fotografias, representando de forma simbolica o Desafio real dos 10 Burgers."
+}
