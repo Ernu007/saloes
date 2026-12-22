@@ -1,0 +1,72 @@
+{
+  "business": "Smokin' Burgers",
+  "instagram": "https://www.instagram.com/smokinburgers.mz/",
+  "files": [
+    {
+      "file": "smokin-lagrimas-de-frango.webp",
+      "source_file": "foto1.png",
+      "origin_url": "https://www.instagram.com/p/DgcyQOVt57x/",
+      "page": "Instagram @smokinburgers.mz",
+      "date": "2026-12-02",
+      "original_px": [440, 794],
+      "final_px": [1200, 2165],
+      "description": "Tira Lagrimas de Frango: hamburguer de frango grelhado picante com queijo derretido, foto de produto profissional.",
+      "section": "Hero, Termometro de picante (nivel maximo)",
+      "rights": "Material publicado pelo proprio Smokin' Burgers.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "smokin-horario-funcionamento.webp",
+      "source_file": "foto2.png",
+      "origin_url": "https://www.instagram.com/smokinburgers.mz/",
+      "page": "Instagram @smokinburgers.mz",
+      "date": "aprox. dezembro 2026",
+      "original_px": [350, 468],
+      "final_px": [1200, 1605],
+      "description": "Grafico Horario de Funcionamento 11h-2h, sexta e sabado, sobreposto a foto real de dois hamburgueres de carne empilhados com batata frita.",
+      "section": "Horario e delivery",
+      "rights": "Material publicado pelo proprio Smokin' Burgers, incluindo o texto promocional que faz parte da propria publicacao.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    },
+    {
+      "file": "smokin-cliente-real.webp",
+      "source_file": "foto3.png",
+      "origin_url": "https://www.instagram.com/smokinburgers.mz/",
+      "page": "Instagram @smokinburgers.mz",
+      "date": "aprox. dezembro 2026",
+      "original_px": [353, 468],
+      "final_px": [1200, 1503],
+      "description": "Still de video real de cliente jovem a comer um hamburguer Smokin Burgers em casa (845 gostos, 17 comentarios).",
+      "section": "Prova real",
+      "rights": "Material publicado pelo proprio Smokin' Burgers.",
+      "edits": "crop (remove icone de reproducao do Instagram no canto superior), upscale Lanczos + unsharp mask, recomprimido .webp q88. Os numeros de gostos/comentarios sobrepostos pelo Instagram permanecem visiveis no centro da imagem: limitacao conhecida, nao removidos para evitar artefactos visiveis de edicao sobre o rosto do cliente."
+    },
+    {
+      "file": "smokin-burger-squad.webp",
+      "source_file": "foto4.png",
+      "origin_url": "https://www.instagram.com/smokinburgers.mz/",
+      "page": "Instagram @smokinburgers.mz",
+      "date": "aprox. dezembro 2026",
+      "original_px": [353, 468],
+      "final_px": [1200, 1591],
+      "description": "Burger Squad: tres hamburgueres de queijo alinhados lado a lado, foto de produto.",
+      "section": "Termometro de picante (nivel equilibrado), Prova real",
+      "rights": "Material publicado pelo proprio Smokin' Burgers.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88. Os numeros de gostos/comentarios sobrepostos pelo Instagram permanecem visiveis sobre o texto SQUAD: limitacao conhecida."
+    },
+    {
+      "file": "smokin-traditional-bbq.webp",
+      "source_file": "foto5.png",
+      "origin_url": "https://www.instagram.com/smokinburgers.mz/",
+      "page": "Instagram @smokinburgers.mz",
+      "date": "aprox. dezembro 2026",
+      "original_px": [350, 468],
+      "final_px": [1200, 1605],
+      "description": "Traditional BBQ: hamburguer com queijo, batata frita e lata de Coca-Cola, casal a conversar ao fundo.",
+      "section": "Termometro de picante (nivel agradavel)",
+      "rights": "Material publicado pelo proprio Smokin' Burgers.",
+      "edits": "upscale Lanczos + unsharp mask, recomprimido .webp q88"
+    }
+  ],
+  "note": "Nenhuma imagem foi gerada por inteligencia artificial. Todas as fotografias sao capturas de ecra do Instagram publico do proprio negocio, nunca descarregadas directamente do CDN, sem login efectuado pelo agente. Classic Chicken Burger e Crispy Tower nao tem foto real capturada nesta recolha; sao mostrados com icone ilustrativo e texto, conforme a regra da casa para servicos sem foto real disponivel."
+}
