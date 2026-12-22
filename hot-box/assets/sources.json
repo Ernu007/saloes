@@ -1,0 +1,62 @@
+{
+  "negocio": "Hot Box",
+  "instagram": "https://www.instagram.com/hot.box_mz/",
+  "capturado_em": "2026-12-22",
+  "ficheiros": [
+    {
+      "ficheiro": "equipa-cozinha.webp",
+      "origem": "Instagram @hot.box_mz",
+      "pagina": "Instagram @hot.box_mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1400x2526",
+      "descricao": "Funcionario de costas na cozinha, camisola amarela com o logo e slogan Eat the best, leave the rest",
+      "seccao": "galeria",
+      "direitos": "Material publicado pela propria Hot Box",
+      "edicao": "Remocao de icone de som e fragmentos de texto no rodape (patch de area uniforme); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "caixa-loaded-fries.webp",
+      "origem": "Instagram @hot.box_mz",
+      "pagina": "Instagram @hot.box_mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1400x1856",
+      "descricao": "Caixa de comida com batata frita coberta de queijo cheddar e carne desfiada, hamburguer e frango empanado",
+      "seccao": "fritas",
+      "direitos": "Material publicado pela propria Hot Box",
+      "edicao": "Remocao de icone de reproducao de video do Instagram (patch de area uniforme); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "hot-box-video-still.webp",
+      "origem": "Instagram @hot.box_mz",
+      "pagina": "Instagram @hot.box_mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1400x1872",
+      "descricao": "Still de video promocional Quem nao quer um Hot Box, mao com luva segurando um hamburguer",
+      "seccao": "galeria",
+      "direitos": "Material publicado pela propria Hot Box",
+      "edicao": "Remocao de icone de reproducao de video e icone de chat do Instagram (patch de area uniforme); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "queijo-derretido.webp",
+      "origem": "Instagram @hot.box_mz",
+      "pagina": "Instagram @hot.box_mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1400x1856",
+      "descricao": "Queijo cheddar liquido a verter sobre hamburguer de carne em mesa de madeira",
+      "seccao": "construtor",
+      "direitos": "Material publicado pela propria Hot Box",
+      "edicao": "Remocao de icone de reproducao de video do Instagram (patch de area uniforme); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "doritos-burger.webp",
+      "origem": "https://www.instagram.com/p/DdRKFDSsbTk/",
+      "pagina": "Instagram @hot.box_mz",
+      "data_post": "2026-09-14",
+      "dimensoes_finais": "1400x1872",
+      "descricao": "Doritos Burger, 310 MT: hamburguer coberto de nachos Doritos esmagados e queijo derretido",
+      "seccao": "construtor",
+      "direitos": "Material publicado pela propria Hot Box",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    }
+  ]
+}
