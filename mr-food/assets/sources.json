@@ -1,0 +1,62 @@
+{
+  "negocio": "Mr. Food",
+  "instagram": "https://www.instagram.com/mrfood.mz/",
+  "capturado_em": "2026-12-22",
+  "ficheiros": [
+    {
+      "ficheiro": "mrfood-funcionaria-batatas-natal.webp",
+      "origem": "https://www.instagram.com/p/Dg1-YVOoD50/",
+      "pagina": "Instagram @mrfood.mz",
+      "data_post": "2026-12-12",
+      "dimensoes_finais": "1200x2165",
+      "descricao": "Funcionaria em uniforme laranja da marca a descascar batatas na cozinha, decoracao natalicia ao fundo",
+      "seccao": "bastidores",
+      "direitos": "Material publicado pela propria Mr. Food",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    },
+    {
+      "ficheiro": "mrfood-duas-socias-cozinha.webp",
+      "origem": "Instagram @mrfood.mz",
+      "pagina": "Instagram @mrfood.mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1462",
+      "descricao": "As duas socias fundadoras da Mr. Food, Haider Weng e Mia Guimaraes, na cozinha com luvas de preparacao de alimentos",
+      "seccao": "bastidores",
+      "direitos": "Material publicado pela propria Mr. Food",
+      "edicao": "Remocao com desfoque local (feather blur) do icone de reproducao de video do Instagram, canto superior direito; upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "mrfood-funcionaria-chifres-natal.webp",
+      "origem": "Instagram @mrfood.mz",
+      "pagina": "Instagram @mrfood.mz",
+      "data_post": "desconhecida (2026, dezembro)",
+      "dimensoes_finais": "1200x1440",
+      "descricao": "Funcionaria com adereco natalicio (chifres de rena), uniforme rosa, legenda Ja esta em festas",
+      "seccao": "bastidores",
+      "direitos": "Material publicado pela propria Mr. Food",
+      "edicao": "Recorte da barra de progresso do topo; remocao com desfoque local do balao de mensagem do Instagram, canto inferior direito; upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "mrfood-funcionario-logo-parede.webp",
+      "origem": "Instagram @mrfood.mz",
+      "pagina": "Instagram @mrfood.mz",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1663",
+      "descricao": "Funcionario em frente ao logotipo Mr. Food na parede, still de video promocional",
+      "seccao": "nao usada na pagina final",
+      "direitos": "Material publicado pela propria Mr. Food",
+      "edicao": "Recorte da barra de progresso do topo e da coluna direita (removendo o icone de marcador do Instagram); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "mrfood-combos-menu-precos.webp",
+      "origem": "Instagram @mrfood.mz",
+      "pagina": "Instagram @mrfood.mz, destaque Menu",
+      "data_post": "desconhecida (ha cerca de 30 semanas)",
+      "dimensoes_finais": "1200x1645",
+      "descricao": "Story do menu com os combos reais Mr. Frango (300 MT) e Happy Family (1.800 MT)",
+      "seccao": "combos",
+      "direitos": "Material publicado pela propria Mr. Food",
+      "edicao": "Recorte do cabecalho do story do Instagram (avatar, legenda e barra de progresso); upscaling Lanczos + unsharp mask"
+    }
+  ]
+}
