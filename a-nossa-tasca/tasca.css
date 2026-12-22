@@ -40,7 +40,7 @@ html:not(.js) #preloader{display:none}
 #preloader.gone{opacity:0;pointer-events:none;transition:opacity .5s ease}
 
 /* header */
-.top{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:16px 5vw;background:linear-gradient(to bottom,rgba(32,26,22,.78),transparent 110%);}
+.top{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:16px 5vw;background:var(--ink);box-shadow:0 1px 0 rgba(251,245,232,.08);}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream);font:700 20px var(--disp);letter-spacing:.01em}
 .brand b{color:var(--accent)}
 .nav{display:flex;gap:22px;font:600 13px var(--sans);letter-spacing:.04em}
