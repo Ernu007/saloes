@@ -1,0 +1,73 @@
+{
+  "negocio": "Flaming Dogs & Burgers",
+  "instagram": "https://www.instagram.com/flamingdogsmz/",
+  "capturado_em": "2026-12-22",
+  "ficheiros": [
+    {
+      "ficheiro": "equipa-natal.webp",
+      "origem": "https://www.instagram.com/p/DhM76CXI4-h/",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "2026-12-22",
+      "dimensoes_finais": "1400x2526",
+      "descricao": "Equipa em trajes natalicios atras do balcao, anunciando pedido recebido",
+      "seccao": "promo",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers; usado como ilustracao real do negocio",
+      "edicao": "Remocao do icone de som do Instagram (patch de area uniforme); sem outras alteracoes de conteudo"
+    },
+    {
+      "ficheiro": "certificado-halal.webp",
+      "origem": "Instagram @flamingdogsmz (story arquivada)",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "desconhecida (certificado valido 29/09/2022 a 29/09/2023)",
+      "dimensoes_finais": "1400x1642",
+      "descricao": "Certificado Halal fisico da Flaming Dogs, Sociedade Unipessoal, Lda",
+      "seccao": "halal",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers",
+      "edicao": "Remocao do icone de pin do Instagram (patch de area uniforme); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "menu-precos.webp",
+      "origem": "Instagram @flamingdogsmz",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "2026-12",
+      "dimensoes_finais": "1400x1656",
+      "descricao": "Menu oficial com precos: Lite 210, Classic 265, Grand 315, Mozzarella 370, Chimichurri Express 390, Chimichurri Furioooso (preco nao visivel)",
+      "seccao": "cardapio",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    },
+    {
+      "ficheiro": "burger-duplo.webp",
+      "origem": "Instagram @flamingdogsmz",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "2026-12",
+      "dimensoes_finais": "1400x1642",
+      "descricao": "Hamburguer duplo com bacon, queijo derretido e molho de abacate, foto de produto profissional",
+      "seccao": "galeria",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers",
+      "edicao": "Remocao do icone de pin do Instagram (preenchimento com cor local); upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "hotdog-molhos.webp",
+      "origem": "Instagram @flamingdogsmz",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "2026-12",
+      "dimensoes_finais": "1400x1701",
+      "descricao": "Hotdog gourmet com carne desfiada e tres molhos (mostarda, ketchup, maionese)",
+      "seccao": "cardapio/galeria",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    },
+    {
+      "ficheiro": "burger-bacon-batatas.webp",
+      "origem": "Instagram @flamingdogsmz",
+      "pagina": "Instagram @flamingdogsmz",
+      "data_post": "2026-12",
+      "dimensoes_finais": "1400x1701",
+      "descricao": "Hamburguer com bacon e batatas fritas condimentadas",
+      "seccao": "galeria",
+      "direitos": "Material publicado pela propria Flaming Dogs & Burgers",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    }
+  ]
+}
