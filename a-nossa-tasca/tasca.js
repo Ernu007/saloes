@@ -135,26 +135,37 @@
   if (prevBtn) prevBtn.addEventListener("click", function () { goTo(activeIndex - 1); });
   if (nextBtn) nextBtn.addEventListener("click", function () { goTo(activeIndex + 1); });
 
-  /* drag support (pointer events), generous threshold, snaps to nearest dish */
-  var dragging = false, startX = 0, startRotation = 0;
+  /* drag support (pointer events). A plain tap/click never moves past the
+     threshold, so it never calls goTo here: the button's own click handler
+     is the only thing that runs, avoiding any race with it. */
+  var dragging = false, dragMoved = false, startX = 0, startRotation = 0, activePointerId = null;
+  var DRAG_THRESHOLD = 6;
   wheel.addEventListener("pointerdown", function (e) {
     dragging = true;
+    dragMoved = false;
     startX = e.clientX;
     startRotation = currentRotation;
-    wheel.setPointerCapture(e.pointerId);
+    activePointerId = e.pointerId;
   });
   wheel.addEventListener("pointermove", function (e) {
     if (!dragging) return;
     var dx = e.clientX - startX;
+    if (!dragMoved && Math.abs(dx) > DRAG_THRESHOLD) {
+      dragMoved = true;
+      try { wheel.setPointerCapture(activePointerId); } catch (err) { /* ignore */ }
+    }
+    if (!dragMoved) return;
     var preview = startRotation + dx * 0.4;
     wheel.style.transform = "rotate(" + preview + "deg)";
   });
   function endDrag(e) {
     if (!dragging) return;
     dragging = false;
+    if (!dragMoved) return;
     var dx = e.clientX - startX;
     var preview = startRotation + dx * 0.4;
     var nearest = Math.round(-preview / 72);
+    dragMoved = false;
     goTo(nearest);
   }
   wheel.addEventListener("pointerup", endDrag);
