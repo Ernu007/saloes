@@ -1,0 +1,76 @@
+{
+  "business": "Maputo Sushi Bar",
+  "rights": "Fotografias publicadas pelo proprio Maputo Sushi Bar (@maputosushibar) no Instagram. Capturadas por screenshot (nunca download directo do CDN), recortadas para remover a interface do Instagram, e ampliadas (Lanczos + unsharp mask) para pelo menos 1200px de largura. Nenhuma imagem gerada por IA.",
+  "images": [
+    {
+      "file": "assets/sushi-pedido.webp",
+      "source_url": "https://www.instagram.com/p/DhCsvrwnY2o/",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-18",
+      "captured_original_screenshot_px": "1536x674",
+      "cropped_px": "496x628",
+      "final_px": "1280x1621",
+      "desc": "Mulher a saborear sushi com pauzinhos, prato completo, grafismo com contactos reais",
+      "section": "hero / como pedir",
+      "edits": "recorte da interface do Instagram (barra lateral e painel de comentarios), upscaling Lanczos + unsharp mask"
+    },
+    {
+      "file": "assets/sushi-festivo.webp",
+      "source_url": "https://www.instagram.com/p/DhM_8uuqjke/",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-22",
+      "captured_original_screenshot_px": "1536x674",
+      "cropped_px": "496x628",
+      "final_px": "1280x1621",
+      "desc": "Grafismo Especial Festivo, combo de 26 pecas por 1900 MT, valido em Dezembro de 2026",
+      "section": "menu",
+      "edits": "recorte da interface do Instagram, upscaling Lanczos + unsharp mask"
+    },
+    {
+      "file": "assets/sushi-degustacao.webp",
+      "source_url": "https://www.instagram.com/p/Dgt_KEvhEVe/",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-09",
+      "captured_original_screenshot_px": "1536x674",
+      "cropped_px": "496x375 (recorte adicional, removida faixa inferior com cursor do rato gravado sobre o texto)",
+      "final_px": "1280x968",
+      "desc": "Mao com pauzinhos a pegar um nigiri, prato variado com rolos empanados",
+      "section": "sobre",
+      "edits": "recorte da interface do Instagram, recorte da faixa de texto inferior (continha cursor do rato gravado), upscaling Lanczos + unsharp mask"
+    },
+    {
+      "file": "assets/sushi-molho.webp",
+      "source_url": "https://www.instagram.com/p/DgpPQeQHJOI/",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-07",
+      "captured_original_screenshot_px": "1536x674",
+      "cropped_px": "496x628",
+      "final_px": "1280x1621",
+      "desc": "Rolos de sushi com molho a ser regado por cima, fundo verde",
+      "section": "menu / og:image (recorte central)",
+      "edits": "recorte da interface do Instagram, upscaling Lanczos + unsharp mask"
+    },
+    {
+      "file": "assets/sushi-variedade.webp",
+      "source_url": "https://www.instagram.com/p/Dg-YXYio_oH/",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-16",
+      "captured_original_screenshot_px": "1536x674",
+      "cropped_px": "496x452 (recorte adicional, removida faixa inferior com cursor do rato gravado sobre o numero de telefone)",
+      "final_px": "1280x1166",
+      "desc": "Vista de cima de varios pratos pretos com diferentes tipos de sushi, mais de 44 opcoes",
+      "section": "menu",
+      "edits": "recorte da interface do Instagram, recorte da faixa de texto inferior (continha cursor do rato gravado), upscaling Lanczos + unsharp mask"
+    },
+    {
+      "file": "assets/og-sushi.webp",
+      "source_url": "derivado de assets/sushi-molho.webp (ver acima)",
+      "source_page": "Instagram @maputosushibar",
+      "published": "2026-12-07",
+      "final_px": "1200x630",
+      "desc": "Recorte central do rolo com molho, dimensionado para og:image / twitter:image",
+      "section": "meta social",
+      "edits": "recorte central 1200x630 a partir da versao ja ampliada"
+    }
+  ]
+}
