@@ -1,0 +1,62 @@
+{
+  "negocio": "Calu's Fast Food",
+  "instagram": "https://www.instagram.com/calus_fast_food/",
+  "capturado_em": "2026-12-22",
+  "ficheiros": [
+    {
+      "ficheiro": "calus-cliente-hamburguer-esplanada.webp",
+      "origem": "https://www.instagram.com/p/DhN3u0JGkZu/",
+      "pagina": "Instagram @calus_fast_food",
+      "data_post": "ha cerca de 10 horas no momento da recolha",
+      "dimensoes_finais": "1200x2018",
+      "descricao": "Cliente real sorridente a segurar um hamburguer numa esplanada, batatas fritas na mesa, logotipo Calus em marca d'agua propria",
+      "seccao": "viral",
+      "direitos": "Material publicado pela propria Calu's Fast Food",
+      "edicao": "Recorte da faixa de pontos de paginacao do Instagram no rodape; remocao com desfoque local do cursor do rato que ficou gravado durante a captura, lado esquerdo; upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "calus-bandeira-mocambique-entrada.webp",
+      "origem": "Instagram @calus_fast_food",
+      "pagina": "Instagram @calus_fast_food",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1598",
+      "descricao": "Entrada da loja Calus com bandeira de Mocambique pendurada, funcionaria a apresentar o espaco",
+      "seccao": "lojas",
+      "direitos": "Material publicado pela propria Calu's Fast Food",
+      "edicao": "Remocao com desfoque local do icone de reproducao de video do Instagram, canto superior direito; upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "calus-menu-tres-cachorros.webp",
+      "origem": "Instagram @calus_fast_food",
+      "pagina": "Instagram @calus_fast_food, menu oficial",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1611",
+      "descricao": "Menu real dos 3 cachorros-quentes (Spicy Hot Dog, Cachorro a Calu best seller da casa, Cachorro Classico), com contactos de delivery e moradas das duas lojas",
+      "seccao": "ranking",
+      "direitos": "Material publicado pela propria Calu's Fast Food",
+      "edicao": "Upscaling Lanczos + unsharp mask; sem recorte"
+    },
+    {
+      "ficheiro": "calus-montra-fachada-loja.webp",
+      "origem": "Instagram @calus_fast_food",
+      "pagina": "Instagram @calus_fast_food",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1523",
+      "descricao": "Montra de vidro da loja central com o logotipo ilustrado Calus, telefone e morada Av. Zedequias Manganhela Nr 748",
+      "seccao": "talho",
+      "direitos": "Material publicado pela propria Calu's Fast Food",
+      "edicao": "Remocao com desfoque local do icone de reproducao de video do Instagram, canto superior direito; upscaling Lanczos + unsharp mask"
+    },
+    {
+      "ficheiro": "calus-funcionarios-cozinha-vitrine.webp",
+      "origem": "Instagram @calus_fast_food",
+      "pagina": "Instagram @calus_fast_food",
+      "data_post": "desconhecida (2026)",
+      "dimensoes_finais": "1200x1536",
+      "descricao": "Dois funcionarios reais da Calus na cozinha a apontar para a camera, vitrine de paes e produtos em exposicao",
+      "seccao": "lojas",
+      "direitos": "Material publicado pela propria Calu's Fast Food",
+      "edicao": "Remocao com desfoque local do icone de reproducao de video do Instagram, canto superior direito; upscaling Lanczos + unsharp mask"
+    }
+  ]
+}
