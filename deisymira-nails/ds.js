@@ -38,22 +38,13 @@
     if (!G) { root.classList.add('nog'); return; }
     const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
     if (RM) {
-      tl.to('.wl', { opacity: 1, y: 0, duration: .9, stagger: .03 })
-        .to('.win', { opacity: 1, y: 0, duration: 1 }, .1)
-        .from('.hero-b > *, .hero-k span', { opacity: 0, duration: .8, stagger: .06 }, .2)
-        .from('.hero .obj img', { opacity: 0, duration: 1 }, .3);
+      tl.from('.hero-ph', { opacity: 0, duration: 1 }).from('.hero-tx > *', { opacity: 0, duration: .8, stagger: .06 }, .1);
       return;
     }
-    tl.to('.wl', { y: 0, opacity: 1, duration: 1.2, stagger: .05 })
-      .to('.win', { y: 0, opacity: 1, duration: 1.4, stagger: .12 }, .2)
-      .from('.hero .obj img', { opacity: 0, scale: .6, rotate: '-=25', duration: 1.5, stagger: .14 }, .45)
-      .from('.hero-k span', { y: 16, opacity: 0, duration: .8, stagger: .08 }, .4)
-      .from('.hero-b > *', { y: 30, opacity: 0, duration: 1, stagger: .1 }, .5)
-      .from('.seal', { scale: .6, opacity: 0, duration: 1 }, .8);
-    $$('.win img').forEach((im, i) => {
-      gsap.to(im, { yPercent: [-8, -16, -11][i] || -10, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-    });
-    gsap.to('.word', { xPercent: -6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    tl.from('.hero-ph', { clipPath: 'inset(0 0 0 100%)', duration: 1.4, ease: 'expo.inOut' })
+      .from('.hero-ph img', { scale: 1.18, duration: 2 }, 0)
+      .from('.hero-tx > *', { y: 28, opacity: 0, duration: 1, stagger: .08 }, .35);
+    gsap.to('.hero-ph img', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
   }
 
   libs.then(boot);
@@ -66,7 +57,7 @@
     const hd = $('#hd'), fab = $('#fab');
     const vis = new Set();
     const onScroll = () => {
-      hd.classList.toggle('is-solid', scrollY > innerHeight * .85);
+      hd.classList.toggle('is-solid', scrollY > (innerWidth < 760 ? $('.hero-ph').offsetHeight - 70 : innerHeight * .85));
       fab.classList.toggle('on', scrollY > innerHeight * .9 && !vis.size);
     };
     if ('IntersectionObserver' in window) {
@@ -92,23 +83,6 @@
       if (!RM) gsap.to($$('.w', man), { opacity: 1, ease: 'none', stagger: .08, scrollTrigger: { trigger: man, start: 'top 82%', end: 'bottom 48%', scrub: true } });
       else gsap.to($$('.w', man), { opacity: 1, duration: 1.2, stagger: .02, scrollTrigger: { trigger: man, start: 'top 80%' } });
     }
-
-    /* real-object parallax: one owner (this loop) for every .obj transform */
-    const objs = $$('.obj');
-    let mx = 0, my = 0, tmx = 0, tmy = 0;
-    if (!RM) addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; tmx = e.clientX / innerWidth - .5; tmy = e.clientY / innerHeight - .5; }, { passive: true });
-    const par = () => {
-      mx += (tmx - mx) * .06; my += (tmy - my) * .06;
-      const vh = innerHeight, k = (RM ? .25 : 1) * (innerWidth < 760 ? .55 : 1);
-      for (const o of objs) {
-        const r = o.parentElement.getBoundingClientRect();
-        if (r.bottom < -300 || r.top > vh + 300) continue;
-        const dp = +o.dataset.d * k, c = r.top + r.height / 2 - vh / 2;
-        o.style.transform = 'translate3d(' + (mx * dp * -30).toFixed(1) + 'px,' + (-c * dp * .2 + my * dp * -20).toFixed(1) + 'px,0) rotate(' + (c * dp * -.008).toFixed(2) + 'deg)';
-      }
-      requestAnimationFrame(par);
-    };
-    requestAnimationFrame(par);
 
     /* the circle wave (reference n05): new colour grows from the object outwards */
     const wave = (el, color, x, y, done) => {
