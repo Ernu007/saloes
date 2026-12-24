@@ -31,7 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/magenta-close.webp" fetchpriority="high">
-<link rel="stylesheet" href="ds.css?v=16">
+<link rel="stylesheet" href="ds.css?v=19">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NailSalon","@id":"https://ernu007.github.io/saloes/deisymira-nails/#negocio","name":"Deisymira Nails","description":"Unhas acrílicas de autor em Maputo: cromado com filigrana, pedrarias, corações pintados à mão, relevo esculpido 3D e holográfico. Formação em unhas acrílicas.","url":"https://ernu007.github.io/saloes/deisymira-nails/","image":["https://ernu007.github.io/saloes/deisymira-nails/assets/og-deisymira.jpg","https://ernu007.github.io/saloes/deisymira-nails/assets/magenta-close.webp"],"logo":"https://ernu007.github.io/saloes/deisymira-nails/assets/deisy-perfil.webp","address":{"@type":"PostalAddress","streetAddress":"Av. Mahomed Siad Barre, nº 508","addressLocality":"Maputo","addressCountry":"MZ"},"areaServed":{"@type":"City","name":"Maputo"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Sunday","https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday","https://schema.org/Thursday","https://schema.org/Friday"]}],"sameAs":["https://www.instagram.com/deisymira_nails/"],"knowsAbout":["Unhas acrílicas","Cromado","Pedrarias","Nail art pintada à mão","Esculpido 3D","Holográfico"],"founder":{"@type":"Person","name":"Deisy","jobTitle":"Nail artist e educator"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Sets de unhas acrílicas","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cromado magenta com filigrana dourada"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corações pintados à mão"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pedrarias de ponta a ponta"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Relevo esculpido em 3D"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Holográfico lilás"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Formação em unhas acrílicas"}}]}},{"@type":"WebSite","@id":"https://ernu007.github.io/saloes/deisymira-nails/#site","url":"https://ernu007.github.io/saloes/deisymira-nails/","name":"Deisymira Nails","inLanguage":"pt-MZ","publisher":{"@id":"https://ernu007.github.io/saloes/deisymira-nails/#negocio"}}]}</script>
 </head>
 <body>
@@ -157,26 +157,14 @@
   <div class="st-head">
     <p class="k">O meu estúdio</p>
     <h2 id="st-h">Monta a <em>tua</em> unha.</h2>
-    <p>Escolhe a forma e o acabamento, arrasta pedras, corações e pérolas para qualquer uma das cinco unhas e envia-me o desenho. Eu respondo com o resto.</p>
+    <p>Escolhe a forma e o acabamento, arrasta pedras, corações, pérolas e folhas para onde quiseres e envia-me o desenho. Eu respondo com o resto.</p>
   </div>
 
   <div class="st-app" id="st-app">
-    <div class="st-stage" id="st-stage">
-      <div class="hand-wrap" id="hand-wrap">
-        <canvas id="hand" width="1300" height="1320" tabindex="0" role="img" aria-label="Mão com cinco unhas acrílicas a serem montadas"></canvas>
-        <div class="tb" id="tb" hidden role="toolbar" aria-label="Detalhe seleccionado">
-          <button type="button" data-a="rot" aria-label="Rodar 30 graus">↻ Rodar</button>
-          <button type="button" data-a="dup" aria-label="Duplicar">⧉ Duplicar</button>
-          <button type="button" data-a="del" aria-label="Apagar" class="del">✕ Apagar</button>
-        </div>
-      </div>
-      <p class="st-out" id="st-out" role="status" aria-live="polite"></p>
-    </div>
-
     <div class="st-ctrl">
       <fieldset class="st-step">
         <legend><b>1</b> Forma</legend>
-        <div class="opts" role="radiogroup" aria-label="Forma das unhas">
+        <div class="opts" role="radiogroup" aria-label="Forma da unha">
           <button type="button" class="op" role="radio" aria-checked="true" data-shape="stiletto">Stiletto</button>
           <button type="button" class="op" role="radio" aria-checked="false" data-shape="coffin">Coffin</button>
           <button type="button" class="op" role="radio" aria-checked="false" data-shape="almond">Amêndoa</button>
@@ -185,38 +173,90 @@
       <fieldset class="st-step">
         <legend><b>2</b> Acabamento</legend>
         <div class="fins" role="radiogroup" aria-label="Acabamento">
-          <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="nude"><i style="--sw:linear-gradient(135deg,#f1c5b2,#d39a84)"></i>Nude</button>
+          <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="nude"><i style="--sw:linear-gradient(135deg,#efc7b6,#d39a84)"></i>Nude</button>
           <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="franc"><i style="--sw:linear-gradient(180deg,#fff 0 32%,#f3b8c4 33%)"></i>Francesinha rosa</button>
           <button type="button" class="fbtn" role="radio" aria-checked="true" data-fin="magenta"><i style="--sw:linear-gradient(135deg,#ff8ad0,#d6339c 40%,#5a0a3e 70%,#e05cb0)"></i>Cromado magenta</button>
-          <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="gold"><i style="--sw:linear-gradient(135deg,#8a5a3a,#f0c49a 45%,#c79052 70%,#6b4128)"></i>Rosé dourado</button>
+          <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="gold"><i style="--sw:linear-gradient(135deg,#8a5a3a,#e7b98f 45%,#c79052 70%,#6b4128)"></i>Rosé dourado</button>
           <button type="button" class="fbtn" role="radio" aria-checked="false" data-fin="holo"><i style="--sw:linear-gradient(135deg,#c9c2e8,#f4e9ff 35%,#a9d9e8 60%,#e7b7e9)"></i>Holográfico</button>
         </div>
         <label class="tg"><input type="checkbox" id="filig" checked> Filigrana dourada por cima</label>
       </fieldset>
       <fieldset class="st-step">
-        <legend><b>3</b> Detalhes <span class="hint">toca para juntar, arrasta de unha em unha</span></legend>
+        <legend><b>3</b> Detalhes <span class="hint">toca para juntar, arrasta para mover</span></legend>
         <div class="pal">
-          <button type="button" class="pa" data-it="gem"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 L26 16 L16 29 L6 16 Z" fill="#c3123b"/><path d="M16 3 L20 16 L16 29 L12 16 Z" fill="#fff" opacity=".3"/></svg>Pedra</button>
-          <button type="button" class="pa" data-it="heart"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27 C1 17 4 4 12 5.5 C14.4 6 16 8.5 16 10 C16 8.5 17.6 6 20 5.5 C28 4 31 17 16 27 Z" fill="#8e1230"/></svg>Coração</button>
-          <button type="button" class="pa" data-it="pearl"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="8" fill="#d9ad52"/><circle cx="13.5" cy="13" r="2.2" fill="#fff6d8"/></svg>Pérola</button>
-          <button type="button" class="pa" data-it="strass"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="6.5" fill="#cfd6e4"/><path d="M16 5 V27 M5 16 H27" stroke="#fff" stroke-width="1.2"/></svg>Strass</button>
-          <button type="button" class="pa" data-it="leaf"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 C27 8 27 24 16 30 C5 24 5 8 16 2 Z" fill="#5d9a3c"/><path d="M16 4 V28" stroke="#1f3d16" stroke-width="1"/></svg>Folha 3D</button>
+          <button type="button" class="pa" data-it="gem"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#sym-gem" x="-16" y="-16" width="32" height="32"/></svg>Pedra</button>
+          <button type="button" class="pa" data-it="heart"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#sym-heart" x="-16" y="-16" width="32" height="32"/></svg>Coração</button>
+          <button type="button" class="pa" data-it="pearl"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#sym-pearl" x="-16" y="-16" width="32" height="32"/></svg>Pérola</button>
+          <button type="button" class="pa" data-it="strass"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#sym-strass" x="-16" y="-16" width="32" height="32"/></svg>Strass</button>
+          <button type="button" class="pa" data-it="leaf"><svg viewBox="-16 -16 32 32" aria-hidden="true"><use href="#sym-leaf" x="-16" y="-16" width="32" height="32"/></svg>Folha 3D</button>
         </div>
         <button type="button" class="clear" id="clear">Limpar detalhes</button>
       </fieldset>
+    </div>
 
-      <div class="send">
+    <div class="st-stage" id="st-stage">
+      <svg id="nail" viewBox="0 0 200 440" role="img" aria-labelledby="nail-t">
+        <title id="nail-t">Pré-visualização da tua unha</title>
+        <defs>
+          <linearGradient id="g-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a6248"/><stop offset=".35" stop-color="#7f4c34"/><stop offset=".8" stop-color="#6c3d28" stop-opacity=".85"/><stop offset="1" stop-color="#6c3d28" stop-opacity="0"/></linearGradient>
+          <linearGradient id="g-nude" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3cfbf"/><stop offset=".55" stop-color="#e2ab95"/><stop offset="1" stop-color="#c98c76"/></linearGradient>
+          <linearGradient id="g-franc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8c7d0"/><stop offset="1" stop-color="#eaa1b1"/></linearGradient>
+          <linearGradient id="g-magenta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8ad0"/><stop offset=".3" stop-color="#d6339c"/><stop offset=".55" stop-color="#5a0a3e"/><stop offset=".78" stop-color="#c0257f"/><stop offset="1" stop-color="#ff9fd8"/></linearGradient>
+          <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0c9a6"/><stop offset=".4" stop-color="#d79f7d"/><stop offset=".7" stop-color="#b9805e"/><stop offset="1" stop-color="#efc29b"/></linearGradient>
+          <linearGradient id="g-holo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfc6ef"/><stop offset=".3" stop-color="#f6ecff"/><stop offset=".55" stop-color="#a9dbe6"/><stop offset=".8" stop-color="#e9b6ea"/><stop offset="1" stop-color="#c8c0ee"/></linearGradient>
+          <linearGradient id="g-shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <linearGradient id="g-ruby" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a7a"/><stop offset=".5" stop-color="#c3123b"/><stop offset="1" stop-color="#5e0218"/></linearGradient>
+          <radialGradient id="g-pearl" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff6d8"/><stop offset=".45" stop-color="#e0b65a"/><stop offset="1" stop-color="#8a6420"/></radialGradient>
+          <radialGradient id="g-strass" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#cfd6e4"/><stop offset="1" stop-color="#6d7486"/></radialGradient>
+          <linearGradient id="g-leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9d98c"/><stop offset="1" stop-color="#3f7a2c"/></linearGradient>
+          <pattern id="p-glit" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.1" r=".55" fill="#e7a3b8"/><circle cx="3.7" cy="2.6" r=".45" fill="#c9bdf0"/><circle cx="2.2" cy="4.1" r=".4" fill="#ffffff"/><circle cx="4.4" cy="4.6" r=".3" fill="#f0c48a"/></pattern>
+          <linearGradient id="g-tipw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fbe9ef"/></linearGradient>
+          <clipPath id="nail-clip"><path id="nail-clip-p" d="M58 360 C58 250 74 120 100 18 L100 18 C126 120 142 250 142 360 Q100 392 58 360 Z"/></clipPath>
+          <symbol id="sym-gem" viewBox="-16 -16 32 32" overflow="visible"><path d="M0 -13 L10 0 L0 13 L-10 0 Z" fill="url(#g-ruby)"/><path d="M0 -13 L4 0 L0 13 L-4 0 Z" fill="#fff" opacity=".28"/><path d="M-10 0 H10" stroke="#fff" stroke-opacity=".35" stroke-width=".8"/></symbol>
+          <symbol id="sym-heart" viewBox="-16 -16 32 32" overflow="visible"><path d="M0 10 C-15 0 -12 -13 -4 -11.5 C-1.6 -11 0 -8.5 0 -7 C0 -8.5 1.6 -11 4 -11.5 C12 -13 15 0 0 10 Z" fill="#8e1230"/><path d="M-7 -7 C-5 -9 -3 -8.5 -2.5 -7.5" stroke="#ff8fa6" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".8"/></symbol>
+          <symbol id="sym-pearl" viewBox="-16 -16 32 32" overflow="visible"><circle r="6.5" fill="url(#g-pearl)"/><circle cx="-2" cy="-2.4" r="1.6" fill="#fff" opacity=".8"/></symbol>
+          <symbol id="sym-strass" viewBox="-16 -16 32 32" overflow="visible"><circle r="5" fill="url(#g-strass)"/><path d="M0 -8 V8 M-8 0 H8" stroke="#fff" stroke-width=".9" opacity=".85"/></symbol>
+          <symbol id="sym-leaf" viewBox="-16 -16 32 32" overflow="visible"><path d="M0 -14 C11 -8 11 8 0 14 C-11 8 -11 -8 0 -14 Z" fill="url(#g-leaf)" stroke="#1f3d16" stroke-width="1"/><path d="M0 -12 V12 M0 -4 L5 -8 M0 2 L-5 -2 M0 7 L5 3" stroke="#1f3d16" stroke-width=".8" fill="none"/></symbol>
+        </defs>
+        <path class="finger" d="M26 440 C26 396 32 350 58 336 Q100 314 142 336 C168 350 174 396 174 440 Z" fill="url(#g-skin)"/>
+        <g clip-path="url(#nail-clip)">
+          <path id="nail-fill" d="M58 360 C58 250 74 120 100 18 L100 18 C126 120 142 250 142 360 Q100 392 58 360 Z" fill="url(#g-magenta)"/>
+          <g id="franc-tip" opacity="0">
+            <path d="M0 0 H200 V108 Q100 182 0 108 Z" fill="url(#g-tipw)"/>
+            <path d="M0 0 H200 V108 Q100 182 0 108 Z" fill="url(#p-glit)" opacity=".7"/>
+            <path d="M0 108 Q100 182 200 108" fill="none" stroke="#efb0c3" stroke-width="7" opacity=".55"/>
+            <path d="M0 108 Q100 182 200 108" fill="none" stroke="#fff" stroke-width="2.4" stroke-dasharray=".1 3" stroke-linecap="round"/>
+          </g>
+          <g id="filigree" fill="none" stroke="#e2bd6a" stroke-width="1.6" stroke-linecap="round" opacity="1">
+            <path d="M84 330 C70 300 96 290 92 262 C88 236 66 240 74 214 C82 190 108 198 104 170 C100 146 84 148 92 120 C98 100 104 92 102 72"/>
+            <path d="M118 320 C132 296 112 280 120 256 C128 232 138 222 126 200 C116 182 104 178 112 152"/>
+            <path d="M96 262 c8 -6 16 -2 14 6 c-2 6 -10 4 -8 -2"/><path d="M76 214 c-8 -4 -12 6 -6 10"/><path d="M112 152 c8 -2 10 8 4 10"/>
+          </g>
+          <rect id="shine" x="-80" y="0" width="60" height="440" fill="url(#g-shine)" opacity="0" transform="skewX(-14)"/>
+          <ellipse cx="82" cy="200" rx="9" ry="90" fill="#fff" opacity=".22"/>
+        </g>
+        <path id="nail-edge" d="M58 360 C58 250 74 120 100 18 L100 18 C126 120 142 250 142 360 Q100 392 58 360 Z" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="1.2"/>
+        <g id="items"></g>
+      </svg>
+      <div class="tb" id="tb" hidden role="toolbar" aria-label="Detalhe seleccionado">
+        <button type="button" data-a="rot" aria-label="Rodar 30 graus">↻ Rodar</button>
+        <button type="button" data-a="dup" aria-label="Duplicar">⧉ Duplicar</button>
+        <button type="button" data-a="del" aria-label="Apagar" class="del">✕ Apagar</button>
+      </div>
+      <p class="st-out" id="st-out" role="status" aria-live="polite"></p>
+    </div>
+
+    <aside class="st-res">
+      <p class="k">Já fiz parecido</p>
+      <figure class="res-ph"><img id="res-img" src="assets/magenta-filigrana.webp" width="840" height="1110" alt="Stiletto cromado magenta com filigrana dourada, set real" loading="lazy"></figure>
+      <p class="res-cap" id="res-cap">Cromado magenta com filigrana · 8 fev 2026</p>
+      <div class="msg">
         <p class="msg-l">A tua mensagem para mim</p>
         <p class="msg-t" id="msg-t"></p>
         <button type="button" class="btn btn-acc btn-xl send-b" id="send"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-wa"/></svg>Enviar a minha unha no WhatsApp</button>
-        <p class="msg-n" id="msg-n">Vai a foto da tua unha montada e a mensagem, prontas a enviar.</p>
+        <p class="msg-n">Vai a imagem da tua unha e a mensagem, prontas a enviar.</p>
       </div>
-
-      <figure class="res">
-        <img id="res-img" src="assets/magenta-filigrana.webp" width="840" height="1110" alt="Stiletto cromado magenta com filigrana dourada, set real" loading="lazy">
-        <figcaption><span>Já fiz parecido</span><b id="res-cap">Cromado magenta com filigrana · 8 fev 2026</b></figcaption>
-      </figure>
-    </div>
+    </aside>
   </div>
 
   <div class="st-nojs">
@@ -359,6 +399,6 @@
 
 <script src="assets/js/gsap.min.js?v=3125" defer></script>
 <script src="assets/js/ScrollTrigger.min.js?v=3125" defer></script>
-<script src="ds.js?v=9" defer></script>
+<script src="ds.js?v=11" defer></script>
 </body>
 </html>
