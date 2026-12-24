@@ -158,3 +158,6 @@ html.js .reveal.is-in{opacity:1;transform:translateY(0);transition:opacity .7s e
   .belt-track{animation:none}
   html.js .reveal{opacity:1;transform:none}
 }
+
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } }
+

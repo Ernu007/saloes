@@ -195,3 +195,6 @@ html:not(.js) .mesa-static{display:grid;gap:18px;grid-template-columns:repeat(au
   section{padding:80px 6vw}
   .menu-grid{gap:16px}
 }
+
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } }
+

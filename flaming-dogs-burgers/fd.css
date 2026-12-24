@@ -177,3 +177,15 @@ footer.foot{background:#070405;padding:70px 6vw 30px;font-size:14px}
   .pre-flame{animation:none}
   *{transition:none!important}
 }
+
+/* telemovel: o nome cabe numa linha e o botao nao sai do ecra */
+.brand{white-space:nowrap}
+header.top .btn{white-space:nowrap}
+@media (max-width:860px){header.top{backdrop-filter:none;gap:10px}.brand{gap:5px}}
+@media (max-width:560px){header.top{padding:14px 4vw}.brand{font-size:clamp(10px,3vw,14px);gap:4px}header.top .btn{padding:9px 11px;font-size:12px}}
+
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } }
+
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } .brand{font-size:clamp(9px,2.6vw,13px)} header.top .btn{margin-left:auto} header.top .nav-toggle{padding:4px;font-size:20px} }

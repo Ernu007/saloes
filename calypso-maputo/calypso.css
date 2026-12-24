@@ -110,3 +110,6 @@ html:not(.js) .ticker-track{animation:none}
 .f-base{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:20px 7vw 34px;font-size:12px;opacity:.6;border-top:1px solid rgba(201,162,75,.12)}
 @media (max-width:980px){.f-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.f-grid{grid-template-columns:1fr}}
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } .hero-body{width:100%;box-sizing:border-box} .count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px} .count div{min-width:0;padding:12px 4px} .count strong{font-size:24px} .count small{font-size:9px;letter-spacing:.08em} }

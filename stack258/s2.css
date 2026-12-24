@@ -150,3 +150,6 @@ footer.foot{background:var(--ink);color:var(--cream);padding:70px 6vw 30px;font-
   .pre-stack span{animation:none;opacity:1}
   *{transition:none!important}
 }
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; }  }

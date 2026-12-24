@@ -225,3 +225,15 @@ footer.site{ background:#15110b; color:#cfc3a8; padding:3.4rem 0 1.6rem; }
 .legal-links a{ color:inherit; }
 
 @media (max-width:900px){ .foot-grid{ grid-template-columns:1fr 1fr; } }
+
+/* telemovel: cabecalho sem sobreposicao e titulo fora dos cartoes das lojas */
+.cta-pill,.brand{ white-space:nowrap; }
+@media (max-width:900px){ header.site nav.main{ display:none; } }
+@media (max-width:760px){
+  .hero .seam-word{ position:static; transform:none; order:-1; background:var(--ink); padding:2rem 1rem 1.6rem; }
+  .hero .seam-word h1{ font-size:clamp(2.1rem,12vw,3.6rem); white-space:nowrap; }
+  .hero .half{ min-height:34vh; padding:1.8rem 1.4rem; }
+}
+
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } }
+header.site .bar{ padding-inline:1rem; }

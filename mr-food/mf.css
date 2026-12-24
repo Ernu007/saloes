@@ -130,3 +130,6 @@ footer.foot{background:#05070e;color:var(--cream);padding:70px 6vw 30px;font-siz
   .clock-badge24{animation:none}
   *{transition:none!important}
 }
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; }  }

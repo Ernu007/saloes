@@ -139,3 +139,6 @@ section{padding:108px 0}
 
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease}
 .reveal.is-in{opacity:1;transform:none}
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } .hero h1{font-size:9.4vw} }

@@ -182,3 +182,14 @@ footer.site{ background:#0e0806; color:#cdbfa0; padding:3.4rem 0 1.6rem; }
   .meat-grid, .combo-grid{ grid-template-columns:1fr; }
   .config-step{ padding:2rem 1.3rem; }
 }
+
+/* telemovel: cabecalho sem sobreposicao */
+.brand,.cta-pill{ white-space:nowrap; }
+@media (max-width:900px){ header.site nav.main{ display:none; } }
+@media (max-width:480px){ .brand{ font-size:.86rem; } header.site .cta-pill{ padding:.6rem .75rem; font-size:.72rem; } .brand .mark{ width:30px; height:30px; } }
+
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } }
+@media (max-width:900px){ header.site .bar{ padding-inline:1rem; } }
+
+/* ajuste telemovel 25/12 */
+@media (max-width:560px){ .so-largo{ display:none; } header .brand{ white-space:nowrap; } .hero h1{font-size:9.6vw} .hero-inner{padding-inline:1rem} }
