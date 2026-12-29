@@ -39,7 +39,7 @@ mf.reset();mf.addEventListener('change',e=>{if(e.target.name==='dia')dia=e.targe
 /* ---------- mesa em 3D: entra se o aparelho aguentar; senão fica a versão em camadas ---------- */
 const forca=location.hash==='#gl',pode=!calmo&&(forca||!(navigator.connection&&navigator.connection.saveData)&&(navigator.deviceMemory||4)>2&&(navigator.hardwareConcurrency||4)>2);let G=null;
 const junta=s=>new Promise((o,n)=>{const e=document.createElement('script');e.src=s;e.onload=o;e.onerror=n;document.head.append(e)});
-const liga3d=async()=>{await junta('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');await junta('flaming3d.js?v=4');const g=Flaming3D($('#toalha'),mesa,M,forca);if(!g)return;await Promise.all(seq.map(g.forma));G=g;g.caiu(()=>{G=null;arruma()});if(location.search.includes('medir'))window.__g=g;ped.forEach(o=>o.el&&G.poe(o,0,true));if(ped.length)G.rapido();arruma();scroll();
+const liga3d=async()=>{await junta('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');await junta('flaming3d.js?v=5');const g=Flaming3D($('#toalha'),mesa,M,forca);if(!g)return;await Promise.all(seq.map(g.forma));G=g;g.caiu(()=>{G=null;arruma()});if(location.search.includes('medir'))window.__g=g;ped.forEach(o=>o.el&&G.poe(o,0,true));if(ped.length)G.rapido();arruma();scroll();
  $('.gl3').addEventListener('click',e=>{if(G.mexeu()>4)return;const i=G.toca(e);if(!i)return;if(limpaDemo())return;const o=ped.find(o=>o.id===i);o&&tira(o.k,o.id)})};
 
 /* ---------- cada secção é uma cena: muda a câmara e, sem pedido feito, o que está na mesa ---------- */
