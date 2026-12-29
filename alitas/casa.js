@@ -12,11 +12,13 @@ const avisa=(t,o,fora)=>ouv.forEach(f=>tryd(()=>f(t,o,fora)));
 /* ---- junta duas versões: ganha a mais nova ---- */
 const junta=(t,o)=>{if(!st[t]||!o||typeof o.id!=='string')return false;const a=st[t][o.id];if(a&&a.u>=o.u)return false;st[t][o.id]=o;return true};
 const limpa=o=>{const s=JSON.stringify(o);return s.length>9000?null:JSON.parse(s.replace(/[<>]/g,''))};
+/* ---- conferir: digo o que tenho, os outros mandam só o que me falta ---- */
+const rec=k=>Object.values(st[k]).sort((a,b)=>b.u-a.u).slice(0,30),ola=c=>{const v={};for(const k in st){v[k]={};rec(k).forEach(o=>v[k][o.id]=o.u)}manda({t:'ola',q:cf.papel,c,v})};
 /* ---- correio entre separadores ---- */
 const bc=tryd(()=>new BroadcastChannel('casa-'+cf.slug),null);if(bc)bc.onmessage=e=>e.data.s===(sala||'')&&chega(e.data.m,true);
 const vistos=new Set;
 function chega(m){if(!m||m.de===eu0||vistos.has(m.n))return;vistos.add(m.n);if(vistos.size>400)vistos.delete(vistos.values().next().value);
- if(m.t==='ola'){avisa('ola',m,true);const c={};for(const k in st)c[k]=Object.values(st[k]).sort((a,b)=>b.u-a.u).slice(0,30);manda({t:'tudo',o:c});return}
+ if(m.t==='ola'){if(!m.c)avisa('ola',m,true);const c={},v=m.v||{};let n=0;for(const k in st){c[k]=rec(k).filter(o=>!(v[k]&&v[k][o.id]>=o.u));n+=c[k].length}if(n)manda({t:'tudo',o:c});return}
  if(m.t==='tudo'){let n=0;for(const k in m.o||{})for(const x of m.o[k]||[]){const y=limpa(x);if(y&&junta(k,y))n++}if(n){gr(K(),st);avisa('tudo',null,true)}return}
  const o=limpa(m.o);if(o&&junta(m.t,o)){gr(K(),st);avisa(m.t,o,true)}}
 function manda(m){m.de=eu0;m.n=eu0+Date.now().toString(36)+Math.random().toString(36).slice(2,6);if(bc)tryd(()=>bc.postMessage({s:sala||'',m}));redes.forEach(r=>r.envia(m))}
@@ -24,16 +26,16 @@ function manda(m){m.de=eu0;m.n=eu0+Date.now().toString(36)+Math.random().toStrin
 const enc=new TextEncoder,dec=new TextDecoder;let redes=[],chave,topico;
 const str=s=>{const b=enc.encode(s);return[b.length>>8,b.length&255,...b]},pac=(h,b)=>{const L=[];let n=b.length;do{let d=n%128;n=Math.floor(n/128);L.push(n?d|128:d)}while(n);return new Uint8Array([h,...L,...b])};
 function rede(url){let w=null,ok=false,tp=0,es=1500,fila=[],fim=false;
- const abre=()=>{if(fim)return;w=tryd(()=>new WebSocket(url,'mqtt'),null);if(!w)return;w.binaryType='arraybuffer';let buf=new Uint8Array(0);
+ const abre=()=>{if(fim)return;w=tryd(()=>new WebSocket(url,'mqtt'),null);if(!w)return;w.binaryType='arraybuffer';const eu1=w;setTimeout(()=>{if(!ok&&w===eu1&&!fim)eu1.close()},7000);let buf=new Uint8Array(0);
   w.onopen=()=>w.send(pac(0x10,[...str('MQTT'),4,2,0,40,...str('casa'+Math.random().toString(36).slice(2,12))]));
   w.onmessage=async e=>{const a=new Uint8Array(e.data),j=new Uint8Array(buf.length+a.length);j.set(buf);j.set(a,buf.length);buf=j;for(;;){if(buf.length<2)return;let n=0,mu=1,i=1,d;do{if(i>=buf.length)return;d=buf[i++];n+=(d&127)*mu;mu*=128}while(d&128);if(buf.length<i+n)return;const h=buf[0]>>4,c=buf.slice(i,i+n);buf=buf.slice(i+n);
-   if(h===2&&c[1]===0)w.send(pac(0x82,[0,1,...str(topico),0]));else if(h===9){ok=true;es=1500;clearInterval(tp);tp=setInterval(()=>w.readyState===1&&w.send(new Uint8Array([0xc0,0])),25000);fila.splice(0).forEach(envia);manda({t:'ola',q:cf.papel});avisa('rede',estado(),true)}else if(h===3){const t=c[0]*256+c[1],b=c.slice(2+t);tryd(()=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},chave,b.slice(12)).then(x=>chega(JSON.parse(dec.decode(x)))).catch(()=>0))}}};
-  w.onclose=()=>{const era=ok;ok=false;clearInterval(tp);if(era)avisa('rede',estado(),true);if(!fim)setTimeout(abre,es=Math.min(es*1.7,20000))}};
+   if(h===2&&c[1]===0)w.send(pac(0x82,[0,1,...str(topico),0]));else if(h===9){ok=true;es=1500;clearInterval(tp);tp=setInterval(()=>w.readyState===1&&w.send(new Uint8Array([0xc0,0])),25000);fila.splice(0).forEach(envia);ola(0);avisa('rede',estado(),true)}else if(h===3){const t=c[0]*256+c[1],b=c.slice(2+t);tryd(()=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},chave,b.slice(12)).then(x=>chega(JSON.parse(dec.decode(x)))).catch(()=>0))}}};
+  w.onclose=()=>{const era=ok;ok=false;clearInterval(tp);if(era)avisa('rede',estado(),true);if(!fim)setTimeout(abre,es=Math.min(es*1.5,8000))}};
  const envia=async m=>{if(!ok){if(m.t!=='ola'&&fila.length<20)fila.push(m);return}const iv=crypto.getRandomValues(new Uint8Array(12)),x=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},chave,enc.encode(JSON.stringify(m))));tryd(()=>w.send(pac(0x30,[...str(topico),...iv,...x])))};
  abre();return{envia,ok:()=>ok,fecha(){fim=true;w&&w.close()}}}
 const estado=()=>redes.some(r=>r.ok());
 async function liga(){if(!sala||!window.crypto||!crypto.subtle||!window.WebSocket)return;const h=await crypto.subtle.digest('SHA-256',enc.encode('t'+sala));topico='gbs/casa/'+hex(h).slice(0,32);chave=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',enc.encode('k'+sala)),'AES-GCM',false,['encrypt','decrypt']);redes=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'].map(rede)}
-if(sala)liga();
+if(sala)liga();setInterval(()=>{if(sala&&!document.hidden&&estado())ola(1)},8000);addEventListener('visibilitychange',()=>{if(sala&&!document.hidden&&estado())ola(1)});
 /* ---- o cliente ---- */
 const KE='casa:'+cf.slug+':eu',eu=Object.assign({nome:'',tel:'',ruas:[],ped:[],res:[],fav:[]},le(KE,{}));const guarda=o=>{Object.assign(eu,o);gr(KE,eu)};
 const mt=n=>String(n).replace(/\B(?=(\d{3})+$)/,'.')+' MT',hora=t=>new Date(t).toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'}),MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],SD=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],dia=d=>{const x=new Date(d+'T12:00');return`${SD[x.getDay()]}, ${x.getDate()} de ${MS[x.getMonth()]}`};
