@@ -9,12 +9,12 @@ const lin=h=>new T.Color(h).convertSRGBToLinear(),lim=(a,b,x)=>Math.max(a,Math.m
 const ha=(x,y,z)=>{const s=Math.sin(x*127.1+y*311.7+z*74.7)*43758.5453;return s-Math.floor(s)},ru=(x,y,z)=>{const i=Math.floor(x),j=Math.floor(y),k=Math.floor(z),f=sua(x-i),g=sua(y-j),h=sua(z-k),m=(a,b,t)=>a+(b-a)*t;return m(m(m(ha(i,j,k),ha(i+1,j,k),f),m(ha(i,j+1,k),ha(i+1,j+1,k),f),g),m(m(ha(i,j,k+1),ha(i+1,j,k+1),f),m(ha(i,j+1,k+1),ha(i+1,j+1,k+1),f),g),h)*2-1};
 /* luz de estúdio: brilho na gordura e no metal */
 {const e=new T.Scene();e.background=new T.Color(.012,.01,.012);const cx=(w,h,c,i,x,y,z)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);e.add(m)};cx(5,2.2,0xffffff,4.2,-3,5,4);cx(1.4,6,0xffe6cf,1.5,6,1,2);cx(12,3,0xff6a14,1.5,0,-5,1.5);const g=new T.PMREMGenerator(R);cena.environment=g.fromScene(e,.05).texture;g.dispose()}
-const hemi=new T.HemisphereLight(0xffffff,0x40160a,.1),chave=new T.DirectionalLight(0xfff4e6,.1);chave.position.set(-4,6,7);const lu1=new T.PointLight(0xff7a1e,0,14,1.6),lu2=new T.PointLight(0xff4a10,0,14,1.6),lum=new T.PointLight(0xffb45a,0,9,1.8);cena.add(hemi,chave,lu1,lu2,lum);
+const hemi=new T.HemisphereLight(0xffffff,0x40160a,.1),chave=new T.DirectionalLight(0xffe3c2,.1);chave.position.set(-4,6,7);const lu1=new T.PointLight(0xff7a1e,0,14,1.6),lu2=new T.PointLight(0xff4a10,0,14,1.6),lum=new T.PointLight(0xffb45a,0,9,1.8);cena.add(hemi,chave,lu1,lu2,lum);
 const nz=(()=>{const n=128,d=new Uint8Array(n*n);const q=(x,y)=>ha(x&15,y&15,2),o=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),f=sua(x-i),g=sua(y-j);return mis(mis(q(i,j),q(i+1,j),f),mis(q(i,j+1),q(i+1,j+1),f),g)};for(let y=0;y<n;y++)for(let x=0;x<n;x++)d[y*n+x]=o(x/8,y/8)*255;const t=new T.DataTexture(d,n,n,T.LuminanceFormat);t.wrapS=t.wrapT=T.RepeatWrapping;t.magFilter=t.minFilter=T.LinearFilter;t.needsUpdate=true;return t})();
 /* ---------- carne ---------- */
 const tl=new T.TextureLoader(),carrega=n=>new Promise((o,r)=>tl.load('assets/'+n+'.webp?v='+V,t=>{t.encoding=T.sRGBEncoding;t.wrapS=t.wrapT=T.MirroredRepeatWrapping;t.anisotropy=4;o(t)},0,r));
 const peles={};[peles.porco,peles.alcatra]=await Promise.all([carrega('pele-porco'),carrega('pele-alcatra')]);
-const NB=64,calor=new Float32Array(NB),cb=new Uint8Array(NB),ct=new T.DataTexture(cb,NB,1,T.LuminanceFormat);ct.wrapS=T.RepeatWrapping;ct.magFilter=ct.minFilter=T.LinearFilter;ct.needsUpdate=true;
+const NB=64,calor=new Float32Array(NB).map((_,i)=>.4+.17*Math.sin(i*.42)+.09*Math.sin(i*1.3)),cb=new Uint8Array(NB),ct=new T.DataTexture(cb,NB,1,T.LuminanceFormat);ct.wrapS=T.RepeatWrapping;ct.magFilter=ct.minFilter=T.LinearFilter;ct.needsUpdate=true;
 const uC={uCal:{value:ct},uPig:{value:1},uN:{value:nz}};
 const mCarne=new T.MeshStandardMaterial({map:peles.porco,bumpMap:peles.porco,bumpScale:.05,roughness:.46,metalness:0,envMapIntensity:.55});
 mCarne.onBeforeCompile=s=>{Object.assign(s.uniforms,uC);s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nattribute float aO;varying vec3 vL;varying float vO;').replace('#include <begin_vertex>','#include <begin_vertex>\nvL=position;vO=aO;');
@@ -23,10 +23,10 @@ uniform sampler2D uCal;uniform float uPig;varying vec3 vL;varying float vO;float
 float hh(vec3 p){return fract(sin(dot(p,vec3(127.1,311.7,74.7)))*43758.5453);}uniform sampler2D uN;float vr(vec3 p){return texture2D(uN,(p.xy+p.z*vec2(.73,.61))*.0625).r;}`)
 .replace('#include <map_fragment>',`#include <map_fragment>
 {float a=atan(vL.z,vL.y)/6.2831853;float c=texture2D(uCal,vec2(a,.5)).r*1.5;float n=vr(vL*3.1)*.6+vr(vL*9.)*.4;float l=dot(diffuseColor.rgb,vec3(.3,.5,.2));
-vec3 cru=mix(mix(vec3(.21,.026,.02),vec3(.34,.085,.055),uPig),mix(vec3(.44,.17,.12),vec3(.56,.29,.19),uPig),smoothstep(.25,.75,vr(vL*vec3(1.6,5.,2.4)+3.)*.7+l*.5));
-diffuseColor.b=min(diffuseColor.b,diffuseColor.g*.8);diffuseColor.r=max(diffuseColor.r,diffuseColor.g*1.12);float k=smoothstep(.12,.82,c+(n-.5)*.45);vec3 coz=mix(mix(vec3(l)*vec3(1.75,1.0,.58),diffuseColor.rgb,.38)*1.12,diffuseColor.rgb*1.3,uPig);diffuseColor.rgb=mix(cru,coz,k);
+vec3 cru=mix(mix(vec3(.13,.012,.007),vec3(.21,.026,.006),uPig),mix(vec3(.27,.052,.026),vec3(.4,.085,.018),uPig)/*marinada*/,smoothstep(.25,.75,vr(vL*vec3(1.6,5.,2.4)+3.)*.7+l*.5));
+diffuseColor.b=min(diffuseColor.b,diffuseColor.g*.8);diffuseColor.r=max(diffuseColor.r,diffuseColor.g*1.12);float k=smoothstep(.12,.82,c+(n-.5)*.45);vec3 coz=mix(mix(vec3(l)*vec3(1.7,.86,.42),diffuseColor.rgb,.38)*.8,pow(diffuseColor.rgb,vec3(1.,1.18,1.5))*.92,uPig);diffuseColor.rgb=mix(cru,coz,k);
 float q=smoothstep(.62,1.3,c*.9+(n-.5)*.9+vO*.75-.3);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.026,.014,.009),q*.74);gCz=k;}`)
-.replace('#include <roughnessmap_fragment>','float roughnessFactor=mix(.6,.4,gCz);')};
+.replace('#include <roughnessmap_fragment>','float roughnessFactor=mix(.46,.4,gCz);')};
 const NP=6,PASSO=1.02;
 /* cubo mole e irregular, com a torção já dentro da malha */
 function cubo(i,alc){const sg=mob?14:18,g=new T.BoxBufferGeometry(1,1,1,sg,sg,sg),p=g.attributes.position,n=g.attributes.normal,o=new Float32Array(p.count),tw=ha(i,3,alc?9:1)*6.28,ex=alc?3.6:5.2,sx=.47+.05*ha(i,1,2),sy=.62+.1*ha(i,2,alc?5:3),sz=.6+.1*ha(i,7,1),so=i*7.3+(alc?40:0),v=new T.Vector3,d=new T.Vector3,a=new T.Vector3,b=new T.Vector3,q=new T.Vector3,t1=new T.Vector3,t2=new T.Vector3,c=Math.cos(tw),s=Math.sin(tw);
@@ -65,7 +65,7 @@ const prato=new T.Group;cena.add(prato);{const p=[[0,0],[1.5,0],[1.62,.03],[1.75
 const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,4,64,64,62);g.addColorStop(0,'rgba(40,14,4,.85)');g.addColorStop(.5,'rgba(40,14,4,.4)');g.addColorStop(1,'rgba(40,14,4,0)');x.fillStyle=g;x.fillRect(0,0,128,128);const t=new T.CanvasTexture(c);pc.forEach(o=>{const s=new T.Mesh(new T.PlaneBufferGeometry(1.7,1.7),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,opacity:0}));s.rotation.x=-Math.PI/2;s.position.y=.085;prato.add(s);o.som=s})}
 const SL=[[.72,.5,.12],[-.72,.5,.2],[-.02,.5,-.62],[.05,.5,.78],[.36,1.2,.02],[-.42,1.22,.28]];
 /* ---------- estado ---------- */
-let cx=0,ligado=false,ult=0,lig=false,rot=0,vr1=.0,fogo=0,fogoA=0,lab=0,A=null,B=null,visA=0,visB=0,tr=0,antes=null,caiu=null,meia=null,agarra=false,preso=0,sol=null,ftm=0,fn=0,lento=0,med=0,mini=0,queda=null,tipo='porco',prx=0,puxo=0,chv=.1;
+let cx=0,ligado=false,ult=0,lig=false,rot=0,vr1=.0,fogo=0,fogoA=0,lab=0,A=null,B=null,visA=0,visB=0,tr=0,antes=null,caiu=null,meia=null,agarra=false,preso=0,sol=null,ftm=0,fn=0,lento=0,med=0,mini=0,queda=null,tipo='porco',prx=0,puxo=0,chv=1.;
 const mede=()=>{W=innerWidth;H=innerHeight;R.setPixelRatio(pr);R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();U=2*Math.tan(6.5*Math.PI/180)*30.6/H;mG.uniforms.uP.value=pr*H/420};mede();addEventListener('resize',()=>{mede();passo(performance.now())});
 const mx=x=>(x-W/2)*U,my=y=>-(y-H/2)*U;
 function conta(){let s=0,m=9;for(let i=0;i<NB;i++){s+=Math.min(1,calor[i]);m=Math.min(m,calor[i]);cb[i]=lim(0,255,calor[i]/1.5*255)}med=s/NB;mini=m;ct.needsUpdate=true}conta();
@@ -83,7 +83,7 @@ const s=mis(A.w,B.h,sua(tr))*U/9.3,x=mis(mx(A.x),mx(B.x),sua(tr)),y=mis(my(A.y),
 const sa=A.w*U/9.3;cama.position.set(mx(A.x),my(A.b),0);cama.scale.setScalar(sa);cama.rotation.x=.42;cama.visible=visA>0;
 prato.position.set(mx(B.x+(B.px||0)),my(B.b),0);prato.scale.setScalar(B.h*U/9.3*(mob?1.0:1.06));prato.rotation.x=.5;prato.visible=visB>0;
 /* luzes */
-const noA=visA*(1-tr);chv+=((tr>.5?1.25:.1+.72*fogoA)-chv)*(1-Math.exp(-dt*4));chave.intensity=chv;hemi.intensity=.06+.16*fogoA*(1-tr)+.38*tr;lu1.position.set(mx(A.x)-1.6*sa,my(A.b)+.55*sa,1.1);lu2.position.set(mx(A.x)+2*sa,my(A.b)+.5*sa,1);lu1.intensity=(1.15+lab*1.1)*fogoA*tm*noA*sa*1.6;lu2.intensity=(.95+lab*1.1)*fogoA*(1.7-tm)*noA*sa*1.6;mCarne.envMapIntensity=.1+.3*Math.max(fogoA,tr);mMet.envMapIntensity=.2+.8*Math.max(fogoA,tr);
+const noA=visA*(1-tr);chv+=((tr>.5?1.35:1.0+.15*fogoA)-chv)*(1-Math.exp(-dt*4));chave.intensity=chv;hemi.intensity=.16+.1*fogoA*(1-tr)+.4*tr;lu1.position.set(mx(A.x)-1.6*sa,my(A.b)+.55*sa,1.1);lu2.position.set(mx(A.x)+2*sa,my(A.b)+.5*sa,1);lu1.intensity=(.82+lab*1.1)*fogoA*tm*noA*sa*1.6;lu2.intensity=(.66+lab*1.1)*fogoA*(1.7-tm)*noA*sa*1.6;mCarne.envMapIntensity=.2+.1*Math.max(fogoA,tr);mMet.envMapIntensity=.2+.8*Math.max(fogoA,tr);
 clar.visible=noA>0&&fogoA>.02;clar.position.set(mx(A.x),my(A.b)+.3*sa,-2.4);clar.scale.set(14.5*sa,7.6*sa,1);clar.material.uniforms.uA.value=(.34*tm+lab*.22)*fogoA*noA;
 /* chamas */
 fogos.forEach((c,i)=>{const u=c.material.uniforms,k=Math.max(0,Math.sin(t*.0011*(1+i*.13)+i*2.4))*.6+.3;u.uA.value=lim(0,1,(k*(.5+c.userData.b*.6)+lab*.9)*fogoA);c.visible=u.uA.value>.02;c.scale.y=(.7+k*1.0+lab*1.3)*(.75+c.userData.b*.5);u.uV.value=.12*Math.sin(t*.0013+i)});
@@ -106,6 +106,6 @@ fogo(v,ja){fogo=v;if(ja)fogoA=v},queda(f,d,fim){queda={f,d,t:0,fim}},pega(){agar
 puxa(px){puxo=Math.max(0,px*U/esp.scale.x);if(puxo>1.15){api.tira();return true}return false},
 tira(){let o=null;for(const z of pc)if(z.e===0)o=z;if(!o)return 0;o.e=1;o.v.x=2;puxo=0;return 1},
 repoe(){pc.forEach(o=>{giro.attach(o.m);o.m.position.set(o.x0,0,0);o.m.quaternion.identity();o.m.scale.setScalar(1);o.e=0;o.s=0;o.v.set(0,0,0)})},
-carne(k){if(k===tipo)return;tipo=k;pc.forEach((o,i)=>o.m.geometry=gs[k][i]);mCarne.map=mCarne.bumpMap=peles[k];uC.uPig.value=k==='porco'?1:0;calor.fill(fogo>.5?.12:0);conta()},
+carne(k){if(k===tipo)return;tipo=k;pc.forEach((o,i)=>o.m.geometry=gs[k][i]);mCarne.map=mCarne.bumpMap=peles[k];uC.uPig.value=k==='porco'?1:0;calor.fill(.26);conta()},
 assa(v){calor.fill(v);conta()},med:()=>med,mini:()=>mini,noPrato:()=>pc.filter(o=>o.e>=1).length,tr:()=>tr,tempo:()=>lento,gl:()=>R.info.render.triangles};
 try{R.compile(cena,cam)}catch(e){}return api};
