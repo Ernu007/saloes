@@ -4,6 +4,8 @@ const N='https://wa.me/258875710190?text=',wa=t=>N+encodeURIComponent(t),suave=m
 const FIM=Date.parse('2026-12-31T21:00:00+02:00'),falta=FIM-Date.now();
 if(falta<=0)document.documentElement.classList.add('passou');
 else{const d=Math.floor(falta/864e5),h=Math.floor(falta/36e5);$('#faltam').textContent=d>1?`faltam ${d} dias`:h>1?`faltam ${h} horas`:'é hoje'}
+/* Dia dos Namorados: sai sozinho do site no dia 15 */
+const NAM=Date.parse('2027-02-15T00:00:00+02:00'),dn=Math.ceil((Date.parse('2027-02-14T00:00:00+02:00')-Date.now())/864e5);if(Date.now()>=NAM)document.documentElement.classList.add('semnam');else $('#namF').textContent=dn>1?`Faltam ${dn} dias, e este ano cai num domingo.`:dn===1?'É já amanhã.':'É hoje.';
 /* dia */
 const S=[{h:12.5,c:['#a9d7ea','#f7ecd8'],fg:'#0b1f3a',sol:'#f5a623',e:0,t:'Almoço sem pressa',p:'Cozido à portuguesa na travessa de cobre, com carnes, enchidos, legumes e caldo bem quente.',m:'almoço'},
 {h:16,c:['#8cc4d8','#fbd9a0'],fg:'#0b1f3a',sol:'#f08a24',e:0,t:'Tarde de sushi',p:'Uma travessa no meio da mesa, pauzinhos na mão e a conversa a render. O sushi é enrolado na hora.',m:'uma tarde de sushi'},
@@ -31,8 +33,9 @@ const L2=new Set;$$('.quero').forEach(b=>b.onclick=()=>{const p=b.dataset.prato,
 /* entradas */
 $$('h2,.dia-topo p,.rev-cab p,.rev-form,.prog li,.mar-cab p,.terra figcaption,.sushi-t p,.sexta p,.fim h3,.onde dl').forEach(e=>e.classList.add('ap'));
 const io=new IntersectionObserver(x=>x.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});$$('.ap,.arco').forEach(e=>io.observe(e));
-const hd=$('#hd'),br=$('.barra'),sc=()=>{hd.classList.toggle('sol',scrollY>40);br.classList.toggle('on',scrollY>innerHeight*.8)};addEventListener('scroll',sc,{passive:true});sc();
+const nam=$('#namorados'),cer=$('#cer'),hd=$('#hd'),br=$('.barra'),sc=()=>{hd.classList.toggle('sol',scrollY>40);br.classList.toggle('on',scrollY>innerHeight*.8);const q=nam.getBoundingClientRect();cer.classList.toggle('on',scrollY>innerHeight*.8&&(q.bottom<80||q.top>innerHeight*.9))};addEventListener('scroll',sc,{passive:true});sc();
 if(!window.gsap||!window.ScrollTrigger)return;gsap.registerPlugin(ScrollTrigger);
+if(!suave){gsap.fromTo('.nam-c path',{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.nam',start:'top 78%',end:'top 18%',scrub:true}});gsap.fromTo('.nam-c .bg',{scale:0,transformOrigin:'50% 0%'},{scale:1,ease:'back.out(2)',scrollTrigger:{trigger:'.nam',start:'top 74%',end:'top 40%',scrub:true}})}
 const m=$('#mani');m.setAttribute('aria-label',m.textContent);m.innerHTML=m.textContent.split(' ').map(w=>`<span class="w" aria-hidden="true">${w}</span>`).join(' ');
 gsap.to('#mani .w',{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:m,start:'top 82%',end:'bottom 45%',scrub:true}});
 if(!suave)$$('.terra img,.sushi-f img,.sexta img').forEach(i=>{i.parentElement.style.overflow='hidden';gsap.fromTo(i,{scale:1.14},{scale:1,ease:'none',scrollTrigger:{trigger:i,start:'top bottom',end:'bottom 30%',scrub:true}})});
