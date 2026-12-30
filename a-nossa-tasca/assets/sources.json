@@ -1,58 +1,122 @@
+[
 {
-  "negocio": "A Nossa Tasca",
-  "instagram": "https://www.instagram.com/a.nossa.taska/",
-  "metodo_captura": "screenshot (zoom + save_to_disk), nunca download directo do CDN",
-  "ficheiros": [
-    {
-      "ficheiro": "assets/espetada-porco.webp",
-      "origem": "https://www.instagram.com/p/DhC9onuSBAS/",
-      "data_post": "2026-12-18",
-      "dimensoes_originais": "1536x674 (captura de ecrã com interface do Instagram)",
-      "processamento": "recorte manual da area do post (500x622) + remocao de icone residual da interface + upscaling Lanczos 1200x1493 + unsharp mask leve + webp q88",
-      "descricao": "Espetada de Porco grelhada em espeto, still de video",
-      "seccao": "mecanismo (mesa giratoria) + menu",
-      "direitos": "material publicado pela propria A Nossa Tasca no Instagram"
-    },
-    {
-      "ficheiro": "assets/tarte-caju.webp",
-      "origem": "https://www.instagram.com/p/Dghrtr5uLf4/",
-      "data_post": "2026-12-04",
-      "dimensoes_originais": "1536x674 (captura de ecrã com interface do Instagram)",
-      "processamento": "recorte manual da area do post (500x622) + remocao de icone residual da interface + upscaling Lanczos 1200x1493 + unsharp mask leve + webp q88",
-      "descricao": "Tarte de Caju com bola de gelado",
-      "seccao": "mecanismo (mesa giratoria) + menu",
-      "direitos": "material publicado pela propria A Nossa Tasca no Instagram"
-    },
-    {
-      "ficheiro": "assets/bifinho-frango.webp",
-      "origem": "https://www.instagram.com/p/DguRvXTO4ME/",
-      "data_post": "2026-12-09",
-      "dimensoes_originais": "351x463",
-      "processamento": "upscaling Lanczos 1200x1583 + unsharp mask leve + webp q88",
-      "descricao": "Bifinho de Frango grelhado com legumes salteados",
-      "seccao": "mecanismo (mesa giratoria) + menu",
-      "direitos": "material publicado pela propria A Nossa Tasca no Instagram"
-    },
-    {
-      "ficheiro": "assets/milho-frito.webp",
-      "origem": "grid do perfil @a.nossa.taska, dezembro de 2026",
-      "data_post": "2026-12",
-      "dimensoes_originais": "351x463",
-      "processamento": "upscaling Lanczos 1200x1583 + unsharp mask leve + webp q88",
-      "descricao": "Milho Frito servido em tigela branca",
-      "seccao": "mecanismo (mesa giratoria) + menu",
-      "direitos": "material publicado pela propria A Nossa Tasca no Instagram"
-    },
-    {
-      "ficheiro": "assets/baba-camelo.webp",
-      "origem": "grid do perfil @a.nossa.taska, dezembro de 2026",
-      "data_post": "2026-12",
-      "dimensoes_originais": "351x381",
-      "processamento": "upscaling Lanczos 1200x1303 + unsharp mask leve + webp q88",
-      "descricao": "Baba de Camelo servida em taca de vidro",
-      "seccao": "mecanismo (mesa giratoria) + menu",
-      "direitos": "material publicado pela propria A Nossa Tasca no Instagram"
-    }
-  ],
-  "nota": "Carne de Porco a Alentejana e mencionada no menu por ser prato confirmado nos factos, mas sem foto propria recolhida; aparece so como texto/icone, nunca com foto fabricada."
+"ficheiro": "milho-frito.webp",
+"origem": "https://www.instagram.com/p/Dgpf4BSundE/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "alentejana.webp",
+"origem": "https://www.instagram.com/p/DgFCyq7Mted/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "chourico-assado.webp",
+"origem": "https://www.instagram.com/p/DfUTvt-MfnK/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "favas-entrecosto.webp",
+"origem": "https://www.instagram.com/p/DfrgwCMs7tb/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "prego-bolo-do-caco.webp",
+"origem": "https://www.instagram.com/p/De1N2gCMEwx/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "bacalhau-assado.webp",
+"origem": "https://www.instagram.com/p/DXHOYF6DEXj/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "camarao-alhinho.webp",
+"origem": "https://www.instagram.com/p/DZUr7VasUMo/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "arroz-de-pato.webp",
+"origem": "https://www.instagram.com/p/DdYyZWfso9D/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "ovos-farinheira.webp",
+"origem": "https://www.instagram.com/p/Dc0gP9kM1tb/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "franguinho.webp",
+"origem": "https://www.instagram.com/p/De9P7_dskj6/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "baba-de-camelo.webp",
+"origem": "https://www.instagram.com/p/DfzDfC9MD8V/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "tarte-de-caju.webp",
+"origem": "https://www.instagram.com/p/Dghrtr5uLf4/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "fachada.webp",
+"origem": "https://www.instagram.com/p/DfkZoJGM7u1/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "maminha-assada.webp",
+"origem": "https://www.instagram.com/p/DgZ7tcQMzoV/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "bitoque.webp",
+"origem": "https://www.instagram.com/p/DcI6_2ts608/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "pudim-de-veludo.webp",
+"origem": "https://www.instagram.com/p/DfPXGu0MoMq/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "espetada-porco.webp",
+"origem": "https://www.instagram.com/p/DhC9onuSBAS/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "pele-porco.webp",
+"origem": "https://www.instagram.com/p/DhC9onuSBAS/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "espetada-alcatra.webp",
+"origem": "https://www.instagram.com/p/Dd9J8J4sX6O/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
+},
+{
+"ficheiro": "pele-alcatra.webp",
+"origem": "https://www.instagram.com/p/Dd9J8J4sX6O/",
+"visto": "2026-12-30",
+"direitos": "A Nossa Tasca"
 }
+]
