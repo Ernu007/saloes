@@ -1,34 +1,41 @@
 (()=>{
-const NUM='258847448818';
-const TABELA=[['Unhas de gel','750MT'],['Overlay com gelish','500MT'],['Overlay com pó a cor','400MT'],['Pedicure com gelish','500MT'],['Manicure com gelish','400MT']];
-const D={
-  seg:{promo:false,title:'Dia normal',txt:'Serviços ao preço de tabela.'},
-  ter:{promo:false,title:'Dia normal',txt:'Serviços ao preço de tabela.'},
-  qua:{promo:true,title:'Promoção das quartas',txt:'Só às quartas feiras: pintar gelish e unhas acrílicas com desconto.'},
-  qui:{promo:false,title:'Dia normal',txt:'Serviços ao preço de tabela.'},
-  sex:{promo:false,title:'Dia normal',txt:'Serviços ao preço de tabela.'},
-  sab:{promo:false,title:'Dia normal',txt:'Serviços ao preço de tabela.'},
-  dom:{promo:false,title:'Horário a confirmar',txt:'Fala connosco pelo WhatsApp para confirmar se abrimos neste dia.'}
-};
-const days=[...document.querySelectorAll('.day')],info=document.getElementById('dinfo'),go=document.getElementById('go'),bt=document.getElementById('bt');
-
-function tblHtml(){
-  return '<ul class="tbl">'+TABELA.map(r=>'<li><span>'+r[0]+'</span><b>'+r[1]+'</b></li>').join('')+'</ul>';
-}
-function promoHtml(){
-  return '<ul class="tbl"><li><span>Pintar gelish</span><b>200MT</b></li><li><span>Unhas acrílicas</span><b>600MT</b></li></ul>';
-}
-
-function pick(k){
-  days.forEach(d=>d.setAttribute('aria-pressed', d.dataset.k===k ? 'true':'false'));
-  const d=D[k];
-  info.innerHTML='<p class="tag">'+(d.promo?'Promoção':'Tabela')+'</p><h3>'+d.title+'</h3><p>'+d.txt+'</p>'+(d.promo?promoHtml():tblHtml());
-  bt.textContent=d.promo?'Marcar na promoção das quartas':'Marcar na tabela normal';
-  const msg=d.promo
-    ? 'Olá! Vi o site da Top Nail Studio e quero marcar na promoção das quartas (gelish 200MT ou acrílicas 600MT).'
-    : 'Olá! Vi o site da Top Nail Studio e quero marcar um horário.';
-  go.href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
-}
-days.forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k)));
-pick('qua');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],raiz=document.documentElement,calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,q=location.search,forca=/[?&]gl/.test(q),peq=innerWidth<901,lim=(a,b,x)=>Math.max(a,Math.min(b,x)),D=window.TN,wa=t=>'https://wa.me/258847448818?text='+encodeURIComponent(t),DEDOS=['Polegar','Indicador','Médio','Anelar','Mindinho'],FORMAS={amendoa:'amêndoa',quadrada:'quadrada',bailarina:'bailarina',stiletto:'bico fino'};
+/* a mão inteira, como saiu nas fotografias deles */
+const MAOS={cereja:['cereja','cereja','marmore','cereja','cereja'],folha:['vermelho','vermelho','vermelho','folha','vermelho']},NM=k=>({marmore:'Mármore cereja',vermelho:'Vermelho vivo'})[k]||D[k][0];
+let G=null,abriu=false,de='onda',forma='amendoa',mao=['strass','leopardo','onda','verde','cereja'],limpo=false,mexeu=false;
+const NUA=['nua','nua','nua','nua','nua'],minu=s=>s[0].toLowerCase()+s.slice(1),junta=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+const semGL=()=>{G=null;raiz.classList.add('sem');limpo=true;mao=[...NUA];$('#dica').textContent='Escolhe o desenho que queres.';conta()};
+function resumo(){const g={};mao.forEach((k,i)=>{if(k!=='nua')(g[k]=g[k]||[]).push(DEDOS[i])});const ks=Object.keys(g);if(!ks.length)return'';if(ks.length===1&&g[ks[0]].length===5)return NM(ks[0])+' nos cinco dedos';return ks.map(k=>junta(g[k].map((d,i)=>i?minu(d):d))+': '+minu(NM(k))).join('. ')}
+function conta(){const r=limpo?resumo():'';$('#rT').textContent=r?r+'.':(G||!raiz.classList.contains('sem')?'Cinco unhas limpas, à espera.':'Ainda não escolheste.');$('#rA').href=wa(r?`Olá Top Nail Studio! Pintei estas unhas no vosso site:\n${r}\nFormato: ${FORMAS[forma]}\nQuanto fica e que dia têm vaga?`:'Olá Top Nail Studio! Quero marcar as minhas unhas.');marca()}
+function escolhe(k){de=k;$$('#des button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===k));const f=$('#polF'),[n,d,a]=D[k];f.src='assets/'+k+'.webp';f.alt=a;$('#polN').textContent=n;$('#polD').textContent='Feita aqui, '+d;if(!calmo&&$('#pol').animate)$('#pol').animate([{rotate:'-7deg',translate:'0 -14px'},{rotate:'2.4deg',translate:'0 0'}],{duration:380,easing:'cubic-bezier(.2,.9,.2,1)'});G&&G.desenho(k);if(!G){mao=[...(MAOS[k]||Array(5).fill(k))];conta()}}
+$('#des').addEventListener('click',e=>{const b=e.target.closest('button');if(b){escolhe(b.dataset.d);b.scrollIntoView({block:'nearest',inline:'center',behavior:calmo?'auto':'smooth'})}});
+$('.fos').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;forma=b.dataset.f;$$('.fos button').forEach(x=>x.setAttribute('aria-pressed',x===b));G&&G.forma(forma);conta()});
+const jaSei=()=>{if(!mexeu){mexeu=true;$('#dica').textContent='Troca de desenho e pinta outra.'}};
+$('#b5').addEventListener('click',()=>{if(!G)return;jaSei();mao=[...(MAOS[de]||Array(5).fill(de))];G.mao(mao);conta()});
+$('#bL').addEventListener('click',()=>{mao=[...NUA];G&&G.mao(mao);conta()});
+/* ---------- pintar ---------- */
+const area=$('#area');let baixo=false,sx=0,sy=0,and=0,ini=-1;
+area.addEventListener('pointerdown',e=>{if(!G||e.button)return;e.preventDefault();try{area.setPointerCapture(e.pointerId)}catch(x){}baixo=true;and=0;sx=e.clientX;sy=e.clientY;area.classList.add('pinta');const i=G.pinta(sx,sy,true);if(i>=0){jaSei();mao[i]=de;conta()}});
+area.addEventListener('pointermove',e=>{if(!G||!baixo)return;const L=e.getCoalescedEvents?e.getCoalescedEvents():[];(L.length>1?L:[e]).forEach(p=>{const i=G.pinta(p.clientX,p.clientY);if(i>=0){jaSei();if(mao[i]!==de){mao[i]=de;conta()}}});and+=Math.hypot(e.clientX-sx,e.clientY-sy);sx=e.clientX;sy=e.clientY});
+const larga=()=>{if(!baixo)return;baixo=false;area.classList.remove('pinta');G&&G.larga()};area.addEventListener('pointerup',larga);area.addEventListener('pointercancel',larga);area.addEventListener('lostpointercapture',larga);
+if(!calmo&&matchMedia('(pointer:fine)').matches)addEventListener('pointermove',e=>G&&G.rato(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2),{passive:true});
+$('#bF').addEventListener('click',()=>{if(!G)return;const f=G.foto(),c=document.createElement('canvas');c.width=1080;c.height=1080;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,1080,1080);x.drawImage(f,0,230);const l=new Image;l.onload=()=>{x.drawImage(l,400,22,280,280*l.height/l.width);x.fillStyle='#24101d';x.textAlign='center';let z=46;const r=resumo()||'As minhas unhas';x.font=`800 ${z}px "Bricolage Grotesque",sans-serif`;const ps=r.split(' '),ls=[''];ps.forEach(p=>{const t=ls[ls.length-1]+(ls[ls.length-1]?' ':'')+p;if(x.measureText(t).width>940){ls.push(p)}else ls[ls.length-1]=t});if(ls.length>3){z=32;x.font=`700 ${z}px "Bricolage Grotesque",sans-serif`;ls.length=0;ls.push('');ps.forEach(p=>{const t=ls[ls.length-1]+(ls[ls.length-1]?' ':'')+p;if(x.measureText(t).width>960)ls.push(p);else ls[ls.length-1]=t})}ls.slice(0,4).forEach((t,i)=>x.fillText(t,540,914+i*(z+8)));x.font='500 25px Figtree,sans-serif';x.fillStyle='#66505d';x.fillText('Formato '+FORMAS[forma]+'. Av. Malhangalene, 507',540,1056);
+c.toBlob(async b=>{const F=new File([b],'as-minhas-unhas-top.jpg',{type:'image/jpeg'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[F]})){try{await navigator.share({files:[F],text:r});return}catch(e){if(e.name==='AbortError')return}}const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=F.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)},'image/jpeg',.92)};l.src='assets/logo.webp'});
+/* ---------- quarta-feira ---------- */
+const hj=new Date,falta=(3-hj.getDay()+7)%7;$('#qT').textContent=falta===0?'Hoje é quarta.':falta===1?'Amanhã é quarta.':'Quarta é dia de unhas.';$('#qP').textContent=falta===0?'Hoje os preços descem. Pergunta se ainda há vaga.':falta===1?'Os preços descem amanhã. Marca já a tua vez.':`Faltam ${falta} dias para os preços de quarta-feira.`;$('#qA').textContent=falta===0?'Ver se há vaga hoje':'Marcar para quarta';$$('#se li')[(hj.getDay()+6)%7].classList.add('h');
+/* ---------- marcação ---------- */
+const fm=$('#fm'),DL=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'],DS=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+$('#di').innerHTML=Array.from({length:8},(_,i)=>{const d=new Date;d.setDate(d.getDate()+i);const w=d.getDay();return`<label class="${w===3?'q':''}"><input type="radio" name="dia" data-w="${w}" value="${(i===0?'hoje, ':i===1?'amanhã, ':'')+DL[w]+' '+d.getDate()+' de '+MS[d.getMonth()]}"${i===falta?' checked':''}><span><small>${i===0?'Hoje':i===1?'Amanhã':DS[w]}</small>${d.getDate()}</span></label>`}).join('');
+function marca(){const v=n=>fm.querySelector(`[name=${n}]:checked`),s=v('serv').value,d=v('dia'),h=v('hora').value,no=$('#nome').value.trim(),qa=d&&d.dataset.w==='3',p=qa?{Gelish:'200\u00a0MT',Acrílicas:'600\u00a0MT'}[s]:'',r=limpo?resumo():'';$('#fR').textContent=(s==='Ainda não sei'?'Escolhes no salão':s)+', '+d.value+', '+h+'. '+(p?'Preço de quarta-feira: '+p+'.':'O preço vai na resposta.');
+$('#fA').href=wa(`Olá Top Nail Studio!${no?' Sou '+no+'.':''} Quero marcar:\n${s==='Ainda não sei'?'Ainda não sei o quê, ajudem-me a escolher':s}${p?' ('+p+', preço de quarta-feira)':''}\n${d.value}, ${h}${r?'\nUnhas que pintei no site: '+r+' (formato '+FORMAS[forma]+')':''}\nTêm vaga?`)}
+fm.addEventListener('input',marca);fm.addEventListener('change',marca);fm.addEventListener('submit',e=>{e.preventDefault();$('#fA').click()});$('#qA').addEventListener('click',()=>{const w=fm.querySelector('.q input');if(w)w.checked=true;marca()});conta();
+/* ---------- faixa de fotografias ---------- */
+const fi=$('#fi');let fx=0,fs=0,fd=false,mv=0;fi.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;fd=true;fx=e.clientX;fs=fi.scrollLeft;mv=0});addEventListener('pointermove',e=>{if(!fd)return;mv=Math.max(mv,Math.abs(e.clientX-fx));if(mv>6)fi.classList.add('ag');fi.scrollLeft=fs-(e.clientX-fx)});addEventListener('pointerup',()=>{fd=false;fi.classList.remove('ag')});fi.addEventListener('click',e=>{if(mv>6){e.preventDefault();mv=0}});
+/* ---------- barra e rolagem ---------- */
+const to=$('#to'),pal=$('#palco'),pi=$('#pintar');let ys=scrollY;function rola(){const y=scrollY,r=pal.getBoundingClientRect(),no=pi.getBoundingClientRect().top<innerHeight*.5&&r.bottom>innerHeight*.55&&!raiz.classList.contains('sem');to.classList.toggle('fun',y>40&&!no);to.classList.toggle('sobe',no||(y>ys+3&&y>300?true:y<ys-3?false:to.classList.contains('sobe')&&y>300));ys=y;if(G){const c=lim(0,1,1-pi.getBoundingClientRect().top/innerHeight);G.cena(c,r.top<innerHeight&&r.bottom>0?1:0);if(c>.55&&!limpo){limpo=true;mao=[...NUA];G.mao(mao);conta()}}}
+addEventListener('scroll',rola,{passive:true});addEventListener('resize',rola);rola();
+/* ---------- 3D e abertura ---------- */
+const traz=s=>new Promise((o,r)=>{const e=document.createElement('script');e.src=s;e.onload=o;e.onerror=r;document.head.append(e)}),pode=!calmo&&(forca||!(navigator.connection&&navigator.connection.saveData)&&(navigator.deviceMemory||4)>1&&(navigator.hardwareConcurrency||4)>2),arranca=async()=>{await traz('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');await traz('unhas3d.js?v=6');const g=await Unhas3D($('#tela'),forca);if(!g)throw 0;G=g;g.poe(limpo?NUA:mao);g.desenho(de);if(forma!=='amendoa')g.forma(forma);g.antes(rola);g.caiu(semGL);if(q.includes('medir'))window.__g=g;rola();g.cena(0,1);g.passo(performance.now());rola()};
+const letras=new Promise(r=>{const l=$('#letras');if(!l||l.media==='all')return r();l.addEventListener('load',r);setTimeout(r,2600)}).then(()=>document.fonts.ready),pre=$('#pre');if(!pode)semGL();if(!calmo){const t0=performance.now(),max=pode?5000:1400;let f=0,p=0;letras.then(()=>f++);(pode?arranca().then(()=>{if(abriu)G.comeca()}).catch(semGL):Promise.resolve()).then(()=>f++);const ve=()=>{const t=performance.now()-t0;p+=((f>=2||t>max?1:Math.min(.8,t/2200))-p)*.22;pre.style.setProperty('--p',p.toFixed(3));if(p<.985)return setTimeout(ve,30);abriu=true;pre.classList.add('fim');G&&G.comeca();setTimeout(()=>pre.style.display='none',550)};ve()}
+const rua=$('.rua');if('IntersectionObserver'in window)new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){rua.classList.add('vto');$('.ca').classList.add('vai');o.disconnect()}}),{threshold:.35}).observe(rua);else rua.classList.add('vto');
 })();
