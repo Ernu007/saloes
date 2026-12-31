@@ -25,17 +25,19 @@ function manda(m){m.de=eu0;m.n=eu0+Date.now().toString(36)+Math.random().toStrin
 /* ---- rede: MQTT mínimo sobre WebSocket, duas centrais ao mesmo tempo, corpo em AES-GCM ---- */
 const enc=new TextEncoder,dec=new TextDecoder;let redes=[],chave,topico;
 const str=s=>{const b=enc.encode(s);return[b.length>>8,b.length&255,...b]},pac=(h,b)=>{const L=[];let n=b.length;do{let d=n%128;n=Math.floor(n/128);L.push(n?d|128:d)}while(n);return new Uint8Array([h,...L,...b])};
-function rede(url){let w=null,ok=false,tp=0,es=1500,fila=[],fim=false;
- const abre=()=>{if(fim)return;w=tryd(()=>new WebSocket(url,'mqtt'),null);if(!w)return;w.binaryType='arraybuffer';const eu1=w;setTimeout(()=>{if(!ok&&w===eu1&&!fim)eu1.close()},7000);let buf=new Uint8Array(0);
+function rede(url){let w=null,ok=false,tp=0,es=900,fila=[],fim=false,vi=0,tr=0;
+ const cai=x=>{if(x!==w)return;w=null;x.onopen=x.onmessage=x.onclose=x.onerror=null;tryd(()=>x.close());const era=ok;ok=false;clearInterval(tp);if(era)avisa('rede',estado(),true);if(!fim){clearTimeout(tr);tr=setTimeout(abre,es=Math.min(es*1.5,6000))}};
+ const vivo=()=>{if(!w){if(!fim){clearTimeout(tr);es=900;abre()}return}if(!ok)return;const x=w,d=Date.now();tryd(()=>x.send(new Uint8Array([0xc0,0])));setTimeout(()=>{if(x===w&&vi<d)cai(x)},4500)};
+ const abre=()=>{if(fim||w)return;w=tryd(()=>new WebSocket(url,'mqtt'),null);if(!w){tr=setTimeout(abre,4000);return}w.binaryType='arraybuffer';const eu1=w;setTimeout(()=>{if(!ok&&w===eu1&&!fim)cai(eu1)},5000);let buf=new Uint8Array(0);
   w.onopen=()=>w.send(pac(0x10,[...str('MQTT'),4,2,0,40,...str('casa'+Math.random().toString(36).slice(2,12))]));
-  w.onmessage=async e=>{const a=new Uint8Array(e.data),j=new Uint8Array(buf.length+a.length);j.set(buf);j.set(a,buf.length);buf=j;for(;;){if(buf.length<2)return;let n=0,mu=1,i=1,d;do{if(i>=buf.length)return;d=buf[i++];n+=(d&127)*mu;mu*=128}while(d&128);if(buf.length<i+n)return;const h=buf[0]>>4,c=buf.slice(i,i+n);buf=buf.slice(i+n);
-   if(h===2&&c[1]===0)w.send(pac(0x82,[0,1,...str(topico),0]));else if(h===9){ok=true;es=1500;clearInterval(tp);tp=setInterval(()=>w.readyState===1&&w.send(new Uint8Array([0xc0,0])),25000);fila.splice(0).forEach(envia);ola(0);avisa('rede',estado(),true)}else if(h===3){const t=c[0]*256+c[1],b=c.slice(2+t);tryd(()=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},chave,b.slice(12)).then(x=>chega(JSON.parse(dec.decode(x)))).catch(()=>0))}}};
-  w.onclose=()=>{const era=ok;ok=false;clearInterval(tp);if(era)avisa('rede',estado(),true);if(!fim)setTimeout(abre,es=Math.min(es*1.5,8000))}};
+  w.onmessage=async e=>{vi=Date.now();const a=new Uint8Array(e.data),j=new Uint8Array(buf.length+a.length);j.set(buf);j.set(a,buf.length);buf=j;for(;;){if(buf.length<2)return;let n=0,mu=1,i=1,d;do{if(i>=buf.length)return;d=buf[i++];n+=(d&127)*mu;mu*=128}while(d&128);if(buf.length<i+n)return;const h=buf[0]>>4,c=buf.slice(i,i+n);buf=buf.slice(i+n);
+   if(h===2&&c[1]===0)w.send(pac(0x82,[0,1,...str(topico),0]));else if(h===9){ok=true;es=900;clearInterval(tp);tp=setInterval(vivo,12000);fila.splice(0).forEach(envia);ola(0);avisa('rede',estado(),true)}else if(h===3){const t=c[0]*256+c[1],b=c.slice(2+t);tryd(()=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},chave,b.slice(12)).then(x=>chega(JSON.parse(dec.decode(x)))).catch(()=>0))}}};
+  w.onclose=()=>cai(eu1)};
  const envia=async m=>{if(!ok){if(m.t!=='ola'&&fila.length<20)fila.push(m);return}const iv=crypto.getRandomValues(new Uint8Array(12)),x=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},chave,enc.encode(JSON.stringify(m))));tryd(()=>w.send(pac(0x30,[...str(topico),...iv,...x])))};
- abre();return{envia,ok:()=>ok,fecha(){fim=true;w&&w.close()}}}
+ abre();return{envia,ok:()=>ok,vivo,fecha(){fim=true;clearTimeout(tr);w&&cai(w)}}}
 const estado=()=>redes.some(r=>r.ok());
 async function liga(){if(!sala||!window.crypto||!crypto.subtle||!window.WebSocket)return;const h=await crypto.subtle.digest('SHA-256',enc.encode('t'+sala));topico='gbs/casa/'+hex(h).slice(0,32);chave=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',enc.encode('k'+sala)),'AES-GCM',false,['encrypt','decrypt']);redes=['wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'].map(rede)}
-if(sala)liga();setInterval(()=>{if(sala&&!document.hidden&&estado())ola(1)},8000);addEventListener('visibilitychange',()=>{if(sala&&!document.hidden&&estado())ola(1)});
+if(sala)liga();setInterval(()=>{if(sala&&!document.hidden&&estado())ola(1)},8000);addEventListener('visibilitychange',()=>{if(sala&&!document.hidden){redes.forEach(r=>r.vivo());if(estado())ola(1)}});addEventListener('online',()=>redes.forEach(r=>r.vivo()));
 /* ---- o cliente ---- */
 const KE='casa:'+cf.slug+':eu',eu=Object.assign({nome:'',tel:'',ruas:[],ped:[],res:[],fav:[]},le(KE,{}));const guarda=o=>{Object.assign(eu,o);gr(KE,eu)};
 const mt=n=>String(n).replace(/\B(?=(\d{3})+$)/,'.')+' MT',hora=t=>new Date(t).toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'}),MS=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],SD=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],dia=d=>{const x=new Date(d+'T12:00');return`${SD[x.getDay()]}, ${x.getDate()} de ${MS[x.getMonth()]}`};
