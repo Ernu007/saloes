@@ -1,140 +1,44 @@
 [
- {
-  "ficheiro": "brasa.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "capulana.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "chimi.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "coentros.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "copo-chimi.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "copo-sweet.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "copo-yummy.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "cru-d.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "cru-e.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "dourado-d.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "dourado-e.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "fritas.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "grelha.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "logo.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "maos.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "marinada.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "mesa.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "sweet.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "torrado-d.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "torrado-e.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "torrado.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "verter.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "yummy.webp",
-  "origem": "https://www.instagram.com/gostinhocaseiromz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- }
+{
+"ficheiro": "fr-*.webp, i-inteiro*, i-metade*, i-dose, asa.webp",
+"origem": "Instagram @gostinhocaseiromz, DgdK-KYss-H, DhNv1KmgAYX e DRUUfnwjKh5, recortadas; cru e torrado são a mesma fotografia com outras cores",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+},
+{
+"ficheiro": "brasas.webp",
+"origem": "Instagram @gostinhocaseiromz, DTsSIs_jN2B, tecida a partir da mesma fotografia",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+},
+{
+"ficheiro": "copo-*, i-m-*, i-a-*, i-batata",
+"origem": "Instagram @gostinhocaseiromz, DWCDex9jGYS, DhNv1KmgAYX, Dg2qrW6gM3x, DT25cYbDMau; os tabuleiros são ilustração GBS",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+},
+{
+"ficheiro": "sinal-*.webp",
+"origem": "Instagram @gostinhocaseiromz, DgFpTe9jH74, sem o texto",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+},
+{
+"ficheiro": "grelha, maos2, capulana-m, capulana-d, logo, icone",
+"origem": "Instagram @gostinhocaseiromz, publicações da casa",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+},
+{
+"ficheiro": "mesa.webp, i-cru.webp, asa-yummy, asa-chimi, asa-sweet, og.jpg",
+"origem": "ilustração e montagem GBS sobre fotografias da casa",
+"visto": "2027-01-02",
+"direitos": "GBS"
+},
+{
+"ficheiro": "restantes",
+"origem": "site anterior, já não usadas",
+"visto": "2027-01-02",
+"direitos": "Gostinho Caseiro"
+}
 ]
