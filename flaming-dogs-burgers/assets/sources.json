@@ -1,98 +1,50 @@
 [
- {
-  "ficheiro": "batata.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "chimi.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "classic.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "corte.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "duplo.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "express.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "furioso.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "grand.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "grande.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "lite.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "logo.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "malta.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "mesa.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "mozza.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "queijo.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- },
- {
-  "ficheiro": "trio.webp",
-  "origem": "https://www.instagram.com/flamingdogsmz/",
-  "captura": "2026-12-29",
-  "nota": "fotografia publicada pelo próprio negócio"
- }
+{
+"ficheiro": "puxa.webp",
+"origem": "Instagram @flamingdogsmz, Dcsn8W4uHT2, recortado",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+},
+{
+"ficheiro": "bd-*.webp",
+"origem": "Instagram @flamingdogsmz, DeOgGsdjuU4",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+},
+{
+"ficheiro": "arma-cena, arma-prato",
+"origem": "Instagram @flamingdogsmz, Dd3PREIuMfv, sem o texto",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+},
+{
+"ficheiro": "arma-caixa.webp",
+"origem": "montagem GBS com o cartão da mesma fotografia",
+"visto": "2027-01-02",
+"direitos": "GBS"
+},
+{
+"ficheiro": "lata9, cartao9, i-lata, i-batata",
+"origem": "Instagram @flamingdogsmz, Dcx3r54u5gG",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+},
+{
+"ficheiro": "i-lite, i-classic, i-grand, i-mozza, i-express, i-furioso, malta, logo",
+"origem": "Instagram @flamingdogsmz, publicações e menu da casa",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+},
+{
+"ficheiro": "tabuleiro, i-agua, i-sumo, i-combo, og.jpg",
+"origem": "ilustração e montagem GBS",
+"visto": "2027-01-02",
+"direitos": "GBS"
+},
+{
+"ficheiro": "restantes",
+"origem": "site anterior, já não usadas",
+"visto": "2027-01-02",
+"direitos": "Flaming Dogs & Burgers"
+}
 ]
